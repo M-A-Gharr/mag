@@ -1,3 +1,4 @@
+import ServiceScope from '@/components/ServiceScope';
 // An area of expertise on its own page: the problems I solve, what I build, how I work, the
 // case studies that prove it, a call to action and the other areas. Its HTML, meta tags
 // and structured data are also written at build time (build/pagesPlugin.ts).
@@ -143,7 +144,8 @@ const ServicePage = () => {
                 </section>
 
                 <section>
-                  <ArticleReveal as="h2" className="text-2xl font-semibold md:text-3xl">{text.offer.heading}</ArticleReveal>
+                  <ServiceScope serviceKey={entry.key} />
+                  <ArticleReveal as="h2" className="mt-10 text-2xl font-semibold md:text-3xl">{text.offer.heading}</ArticleReveal>
                   {text.offer.levels && (
                     <div className="mt-6 space-y-5">
                       {text.offer.levels.map((level, index) => (

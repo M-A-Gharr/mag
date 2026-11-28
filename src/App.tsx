@@ -1,3 +1,4 @@
+import JourneyAnalytics from './components/JourneyAnalytics';
 import { Suspense } from "react";
 import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
@@ -21,6 +22,7 @@ const App = () => (
         <Sonner />
         <FloatingContact />
         <BrowserRouter>
+          <JourneyAnalytics />
           <Suspense fallback={<div className="flex items-center justify-center min-h-screen">
             <span className="animate-spin rounded-full border-4 border-gray-300 border-t-blue-500 h-8 w-8"></span>
           </div>}>

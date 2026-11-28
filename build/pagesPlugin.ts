@@ -1,3 +1,4 @@
+import { serviceScopes } from '../src/content/serviceScopes';
 // Build step that writes every page of the site as its own HTML file, from the built English
 // home page, so that Google, LinkedIn and WhatsApp (which may not run JavaScript) read each
 // page in its language with its own title, description, canonical address and structured data:
@@ -158,6 +159,11 @@ const videoFigure = (video: CaseStudyVideo, title: string, l: any, caption?: str
   );
 };
 
+const scopeHtml = (lng: CaseStudyLang, key?: Service['key']) => {
+  const copy = serviceScopes[lng];
+  return `<section><h2>${esc(copy.title)}</h2><p>${esc(copy.intro)}</p><dl>${copy.items.filter((item) => !key || item.keys.includes(key)).map((item) => `<dt>${esc(item.title)}</dt><dd>${esc(item.text)}</dd>`).join('')}</dl><p>${esc(copy.note)}</p></section>`;
+};
+
 const contactHref = (lng: CaseStudyLang, topic: string) => `${pathFor(lng)}?topic=${encodeURIComponent(topic)}#contact`;
 
 const conversionHtml = (lng: CaseStudyLang, topic: string, key?: Service['key']) => {
@@ -240,6 +246,7 @@ const serviceHtml = (
     `<div class="prerender mt-14">`,
   ];
   parts.push(`<h2>${esc(t.audience.heading)}</h2>`, list(t.audience.items));
+  parts.push(scopeHtml(lng, service.key));
   parts.push(`<h2>${esc(t.offer.heading)}</h2>`, list(t.offer.items));
   for (const level of t.offer.levels ?? []) {
     parts.push(`<h3>${esc(level.heading)}</h3>`, `<p>${esc(level.description)}</p>`, list(level.items));
@@ -329,7 +336,7 @@ const homeHtml = (lng: CaseStudyLang, dir: 'ltr' | 'rtl', l: any) => {
       `<li><p>${esc(l.about.services[s.key].title)}</p><h3><a href="${servicePath(lng, s.slug)}">${esc(l.services.needs[s.key].title)}</a></h3><p>${esc(l.services.needs[s.key].description)}</p><a href="${servicePath(lng, s.slug)}">${esc(l.services.needsCta)}</a></li>`
     );
   }
-  parts.push(`</ul></section>`);
+  parts.push(`</ul>${scopeHtml(lng)}</section>`);
 
   parts.push(`<section id="projects"><h2>${esc(l.bonus.caseStudies.title)}</h2><ul>`);
   for (const c of CASE_STUDIES) {

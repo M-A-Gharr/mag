@@ -1,3 +1,4 @@
+import ServiceScope from './ServiceScope';
 // Expertise, right after the hero: the three areas I work in, each with what it covers and a
 // link to its own page (where the case studies that prove it are listed).
 import { useTranslation } from 'react-i18next';
@@ -65,6 +66,7 @@ const ServicesSection = () => {
         ))}
       </Stagger>
 
+      <ServiceScope />
     </section>
   );
 };

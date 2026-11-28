@@ -1,7 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <script defer src="https://t.contentsquare.net/uxa/d982538e979a4.js"></script>
+    <!-- Production analytics only: exclude local servers and preview hosts. -->
+    <script>
+      if (location.protocol === 'https:' && ['maminegh.com', 'www.maminegh.com'].includes(location.hostname)) {
+        var contentsquare = document.createElement('script');
+        contentsquare.async = true;
+        contentsquare.src = 'https://t.contentsquare.net/uxa/d982538e979a4.js';
+        document.head.appendChild(contentsquare);
+      }
+    </script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Mohamed Amine Gharrab · Full-Stack & AI Developer</title>
@@ -83,8 +91,11 @@
     <!-- Google tag (gtag.js): calls are queued right away (no visit is lost); the 190 KB script
          itself loads once the page has finished loading, so it never delays the first paint. -->
     <script>
+      (function () {
+      if (location.protocol !== 'https:' || !['maminegh.com', 'www.maminegh.com'].includes(location.hostname)) return;
       window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
+      window.gtag = function () { window.dataLayer.push(arguments); };
+      var gtag = window.gtag;
       gtag('js', new Date());
       gtag('config', 'G-WJ17T7CYTE');
       window.addEventListener('load', function () {
@@ -97,6 +108,7 @@
         if ('requestIdleCallback' in window) requestIdleCallback(load, { timeout: 3000 });
         else setTimeout(load, 1500);
       });
+      })();
     </script>
   </head>
 

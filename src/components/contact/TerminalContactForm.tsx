@@ -1,3 +1,4 @@
+import { useContactJourney } from '@/hooks/useContactJourney';
 import { useRef, useState } from 'react';
 import { Check, ChevronDown, Loader2, Pencil, Terminal } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
@@ -18,6 +19,7 @@ const labels = { from_name: 'name', reply_to: 'email', need: 'need', timeframe: 
 export default function TerminalContactForm({ data, status, context, onChange, onSubmit, onRestart }: Props) {
   const { t } = useTranslation();
   const [step, setStep] = useState(0);
+  const startJourney = useContactJourney(step, status);
   const [editing, setEditing] = useState(false);
   const [invalid, setInvalid] = useState(false);
   const form = useRef<HTMLFormElement>(null);
@@ -39,6 +41,7 @@ export default function TerminalContactForm({ data, status, context, onChange, o
   };
   const advance = (event: React.FormEvent<HTMLFormElement>) => {
     event.preventDefault();
+    startJourney();
     if (busy || status === 'sent') return;
     if (review) { onSubmit(event); return; }
     if (!form.current?.reportValidity()) return;
@@ -68,7 +71,7 @@ export default function TerminalContactForm({ data, status, context, onChange, o
         </div>
         {context && <p className="mt-4 border-s-2 border-violet-500 dark:border-violet-400 ps-3 text-sm text-violet-800 dark:text-violet-200">{context}</p>}
 
-        <form ref={form} onSubmit={advance} className="mt-7" aria-label={t('contact.form.title')}>
+        <form ref={form} onChangeCapture={startJourney} onSubmit={advance} className="mt-7" aria-label={t('contact.form.title')}>
           <div className="space-y-5">
             {fields.slice(0, review ? fields.length : step).map((key, index) => (
               <div key={key} className="group border-s border-slate-300 dark:border-white/15 ps-4">
