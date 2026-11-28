@@ -38,7 +38,7 @@ const ProjectsSection = () => {
   useLayoutEffect(() => {
     if (navigationType !== 'POP' && location.hash !== '#projects') return;
     const id = saved.current?.projectId;
-    if (!id || (navigationType === 'POP' && location.key === 'default' && location.hash !== '#projects')) return;
+    if (!id || (location.hash && location.hash !== '#projects')) return;
     const frame = requestAnimationFrame(() => {
       const card = sectionRef.current?.querySelector<HTMLElement>(`[data-project-id="${id}"]`);
       card?.scrollIntoView({ block: 'center', behavior: 'instant' });
