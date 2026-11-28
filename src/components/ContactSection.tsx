@@ -1,5 +1,6 @@
+import { useInView } from 'framer-motion';
 
-import { lazy, Suspense, useEffect, useState } from 'react';
+import { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import { Contact as ContactIcon, Download, MapPin, Mail, Phone, Linkedin } from 'lucide-react';
 import { Element } from 'react-scroll';
 import { toast } from 'sonner';
@@ -24,6 +25,8 @@ const BookingCalendar = lazy(() => import('./BookingCalendar'));
 
 const ContactSection = () => {
   const { t, i18n } = useTranslation();
+  const bookingRef = useRef<HTMLDivElement>(null);
+  const bookingNear = useInView(bookingRef, { once: true, margin: '400px' });
   const { search } = useLocation();
   const topic = new URLSearchParams(search).get('topic') ?? '';
   const project = topic.startsWith('project:') ? CASE_STUDY_PAGES.find((p) => p.slug === topic.slice(8)) : undefined;
@@ -235,11 +238,13 @@ const ContactSection = () => {
 
         {/* Scheduling a call: target of the "#book" links */}
         <Element name="book" id="book" className="mt-12 scroll-mt-24">
-          <Reveal>
-            <Suspense fallback={<div className="h-[520px] animate-pulse rounded-2xl bg-secondary/20" />}>
-              <BookingCalendar />
-            </Suspense>
-          </Reveal>
+          <div ref={bookingRef} className="min-h-[520px]">
+            {bookingNear && <Reveal>
+              <Suspense fallback={<div className="h-[520px] animate-pulse rounded-2xl bg-secondary/20" />}>
+                <BookingCalendar />
+              </Suspense>
+            </Reveal>}
+          </div>
         </Element>
       </section>
   );

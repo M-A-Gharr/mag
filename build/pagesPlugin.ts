@@ -286,8 +286,6 @@ const PROFILES = [
 // Entrance states of HeroSection's animations (framer-motion "hidden" variants), so the app takes
 // over without a jump: these elements animate in from there. The subtitle, the page's largest
 // text, is not animated and is visible from the first paint.
-const FADE_UP_HIDDEN = 'opacity:0;transform:translateY(20px);filter:blur(6px)';
-const LINE_HIDDEN = 'transform:translateY(110%)';
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 const heroHtml = (l: any) => {
@@ -295,7 +293,7 @@ const heroHtml = (l: any) => {
   const word = (w: string) =>
     `<span class="inline-flex whitespace-nowrap"><span class="relative -mb-[0.1em] -mt-[0.2em] inline-flex overflow-hidden"><span class="relative block pb-[0.22em] pt-[0.2em]">${esc(w)}</span></span></span>`;
   const title = lines
-    .map((line) => `<span aria-hidden="true" class="-mt-[0.2em] block overflow-hidden pt-[0.2em]"><span class="block" style="${LINE_HIDDEN}">${line.split(' ').filter(Boolean).map(word).join(' ')}</span></span>`)
+    .map((line) => `<span aria-hidden="true" class="-mt-[0.2em] block overflow-hidden pt-[0.2em]"><span class="block">${line.split(' ').filter(Boolean).map(word).join(' ')}</span></span>`)
     .join('');
   const button = 'relative cursor-pointer inline-flex items-center justify-center px-6 py-3 overflow-hidden font-medium rounded-md';
   return (
@@ -304,11 +302,11 @@ const heroHtml = (l: any) => {
     `<div aria-hidden="true" class="absolute top-40 left-20 w-72 h-72 bg-[#483dfb]/20 rounded-full blur-3xl z-10"></div>` +
     `<div aria-hidden="true" class="absolute bottom-40 right-20 w-72 h-72 bg-[#9b87f5]/20 rounded-full blur-3xl z-10"></div>` +
     `<div class="container mx-auto px-4 text-center relative z-10">` +
-    `<p class="text-xl md:text-2xl font-semibold text-foreground mb-3" style="${FADE_UP_HIDDEN}">Mohamed Amine Gharrab</p>` +
-    `<p class="text-sm md:text-base font-medium text-foreground/70 mb-7" style="${FADE_UP_HIDDEN}">${esc(l.hero.eyebrow)}</p>` +
+    `<p class="text-xl md:text-2xl font-semibold text-foreground mb-3">Mohamed Amine Gharrab</p>` +
+    `<p class="text-sm md:text-base font-medium text-foreground/70 mb-7">${esc(l.hero.eyebrow)}</p>` +
     `<h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6 text-foreground"><span class="inline-block"><span class="sr-only">${esc(lines.join(' '))}</span>${title}</span></h1>` +
     `<p class="text-lg md:text-xl leading-relaxed text-foreground/80 max-w-3xl mx-auto mb-10 whitespace-pre-line">${esc(l.hero.subtitle)}</p>` +
-    `<div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-16" style="${FADE_UP_HIDDEN}">` +
+    `<div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-16">` +
     `<a href="#contact" class="${button} text-white bg-[#261bfb] shadow-lg shadow-[#261bfb]/25">${esc(l.hero.cta.discover)}</a>` +
     `<a href="#projects" class="${button} border border-[#261bfb] text-[#261bfb] bg-transparent">${esc(l.hero.cta.projects)}</a>` +
     `</div></div></header>`
@@ -599,7 +597,13 @@ export function pagesPlugin(): Plugin {
       outDir = path.resolve(config.root, config.build.outDir);
     },
     closeBundle() {
-      const source = fs.readFileSync(path.join(outDir, 'index.html'), 'utf8');
+      let source = fs.readFileSync(path.join(outDir, 'index.html'), 'utf8');
+      // Start the detected locale download before the application bundle discovers it.
+      const localeAssets = Object.fromEntries(fs.readdirSync(path.join(outDir, 'assets'))
+        .flatMap((file) => /^(fr|ar|es|it|ru|hi)-[^/]+\.js$/.test(file) ? [[file.split('-')[0], `/assets/${file}`]] : []));
+      const localePreload = `<script>(function(){try{var assets=${JSON.stringify(localeAssets)};var segment=location.pathname.split('/')[1];var lng=['fr','ar'].includes(segment)?segment:(localStorage.getItem('mag-lang')||navigator.language||'en').split('-')[0];if(assets[lng]){var link=document.createElement('link');link.rel='modulepreload';link.href=assets[lng];document.head.appendChild(link);}}catch(e){}})();</script>`;
+      source = source.replace('</head>', `${localePreload}</head>`);
+
       const locales = Object.fromEntries(
         LANGS.map(({ lng }) => [lng, JSON.parse(fs.readFileSync(path.resolve(__dirname, `../src/i18n/locales/${lng}.json`), 'utf8'))])
       );

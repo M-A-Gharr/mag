@@ -113,7 +113,7 @@ const HeroSection = () => {
         className="container mx-auto px-4 text-center relative z-10"
         style={{ y: contentY, opacity: contentOpacity }}
         variants={intro}
-        initial="hidden"
+        initial={false}
         animate="show"
       >
         <motion.p variants={fadeUp} className="text-xl md:text-2xl font-semibold text-foreground mb-3">
