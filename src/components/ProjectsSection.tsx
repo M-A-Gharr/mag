@@ -93,7 +93,7 @@ const ProjectsSection = () => {
       id: 12,
       icon: <Handshake className="h-8 w-8 text-[#483dfb]" />,
       images: [],
-      video: { src: '/videos/projects/export-showroom-crm.mp4', poster: '/videos/projects/export-showroom-crm-poster.webp' }
+      video: { src: '/videos/projects/export-showcase-2026.mp4', poster: '/videos/projects/export-showcase-2026-poster.webp', cardPosterSrcSet: '/videos/projects/export-showcase-2026-poster-400.webp 400w, /videos/projects/export-showcase-2026-poster-800.webp 800w, /videos/projects/export-showcase-2026-poster.webp 1280w', cardPosterSizes: '(min-width: 768px) 50vw, 100vw' }
     },
     {
       id: 8,
@@ -128,7 +128,7 @@ const ProjectsSection = () => {
       id: 14,
       icon: <Globe className="h-8 w-8 text-[#483dfb]" />,
       images: [],
-      video: { src: '/videos/projects/wordpress-store-redesign.mp4', poster: '/videos/projects/wordpress-store-redesign-poster.webp' }
+      video: { src: '/videos/projects/industrial-showcase-2026.mp4', poster: '/videos/projects/industrial-showcase-2026-poster.webp', cardPosterSrcSet: '/videos/projects/industrial-showcase-2026-poster-400.webp 400w, /videos/projects/industrial-showcase-2026-poster-800.webp 800w, /videos/projects/industrial-showcase-2026-poster.webp 1280w', cardPosterSizes: '(min-width: 768px) 50vw, 100vw' }
     },
     {
       id: 1,

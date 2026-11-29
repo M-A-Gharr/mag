@@ -214,6 +214,9 @@ const articleHtml = (
       );
     }
   }
+  if (study.secondaryVideo && t.secondaryVideoTitle) {
+    parts.push(`<h2>${esc(t.secondaryVideoTitle)}</h2>`, videoFigure(study.secondaryVideo, t.secondaryVideoTitle, l));
+  }
   parts.push(`<p>${esc(t.result)}</p>`);
   const services = SERVICES.filter((service) => service.caseStudies.includes(slug));
   parts.push(`<nav><h2>${esc(conversionCopy[lng].related)}</h2><ul>${services.map((service) => `<li><a href="${servicePath(lng, service.slug)}">${esc(service.text[lng].title)}</a></li>`).join('')}</ul></nav>`);

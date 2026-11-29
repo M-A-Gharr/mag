@@ -257,6 +257,14 @@ const CaseStudyPage = () => {
                 ))}
               </div>
 
+              {study?.secondaryVideo && text.secondaryVideoTitle && (
+                <section className="mt-12">
+                  <h2 className="mb-5 text-2xl font-semibold">{text.secondaryVideoTitle}</h2>
+                  <ProjectVideo src={study.secondaryVideo.src} poster={study.secondaryVideo.poster} label={text.secondaryVideoTitle} playLabel={t('projects.playVideo')} />
+                  <p className="mt-3 text-sm text-muted-foreground">{formatDuration(study.secondaryVideo.duration)}</p>
+                </section>
+              )}
+
               {/* Result */}
               <ArticleReveal className="mt-14 rounded-2xl border border-[#483dfb]/25 bg-gradient-to-br from-[#483dfb]/10 to-[#9b87f5]/5 p-6 md:p-8">
                 <div className="mb-3 flex items-center gap-2 text-sm font-semibold uppercase tracking-wider text-[#483dfb] dark:text-[#9b87f5]">

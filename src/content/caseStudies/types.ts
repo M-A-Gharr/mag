@@ -26,6 +26,7 @@ export type CaseStudyText = {
   delivery?: string;
   /** Context for the existing anonymised presentation, when applicable. */
   mediaCaption?: string;
+  secondaryVideoTitle?: string;
   brief: { mission: string; result: string };
   technical?: {
     heading: string;
@@ -57,5 +58,6 @@ export type CaseStudy = {
   /** Explicitly related work, before general service recommendations. */
   relatedSlugs?: string[];
   video?: CaseStudyVideo;
+  secondaryVideo?: CaseStudyVideo;
   text: Record<CaseStudyLang, CaseStudyText>;
 };

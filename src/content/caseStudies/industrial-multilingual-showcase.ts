@@ -1,4 +1,4 @@
-// Company identities are omitted; the presentation video is anonymised.
+// Company identities are omitted; presentation captures use demonstration identities.
 import type { CaseStudy } from './types';
 
 const study: CaseStudy = {
@@ -10,12 +10,12 @@ const study: CaseStudy = {
     "export-showcase-site-b2b-crm"
   ],
   "video": {
-    "src": "/videos/projects/wordpress-store-redesign.mp4",
-    "poster": "/videos/projects/wordpress-store-redesign-poster.webp",
-    "width": 1280,
-    "height": 720,
-    "duration": 100,
-    "uploadDate": "2026-11-15"
+    "src": "/videos/projects/industrial-showcase-2026.mp4",
+    "poster": "/videos/projects/industrial-showcase-2026-poster.webp",
+    "width": 1920,
+    "height": 1080,
+    "duration": 50,
+    "uploadDate": "2026-11-29"
   },
   "text": {
     "fr": {
@@ -24,7 +24,7 @@ const study: CaseStudy = {
       "metaDescription": "Refonte WordPress pour un fabricant de non-tissés : gammes, catalogue, personnalisation et demandes de devis en français, anglais et espagnol.",
       "sector": "Industrie textile · B2B",
       "lead": "Un catalogue B2B en trois langues pour explorer les gammes, personnaliser un produit et préparer une demande de devis.",
-      "mediaCaption": "Présentation anonymisée du site : accueil, catalogue et parcours de demande de devis.",
+      "mediaCaption": "Nouvelle direction artistique : montage de captures du site actuel, avec identités et données de démonstration. Accueil, catalogue, produit, formulaire et mobile.",
       "brief": {
         "mission": "Refonte du site vitrine, organisation du catalogue et parcours de devis FR / EN / ES",
         "result": "Un parcours de la gamme au produit, puis à la demande commerciale"
@@ -99,7 +99,7 @@ const study: CaseStudy = {
       "metaDescription": "A WordPress redesign for a nonwoven manufacturer: product ranges, catalogue, customisation and quote requests in French, English and Spanish.",
       "sector": "Textile manufacturing · B2B",
       "lead": "A B2B catalogue in three languages for exploring ranges, customising a product and preparing a quote request.",
-      "mediaCaption": "Anonymised website presentation: homepage, catalogue and quote request journey.",
+      "mediaCaption": "Updated art direction: an animated presentation of current website captures, using fictional identities and demonstration data. Home, catalogue, product, enquiry form and mobile.",
       "brief": {
         "mission": "Website redesign, catalogue structure and quote journey in FR / EN / ES",
         "result": "A journey from product range to product details and a business enquiry"
@@ -174,7 +174,7 @@ const study: CaseStudy = {
       "metaDescription": "إعادة تصميم موقع WordPress لمصنّع أقمشة غير منسوجة: مجموعات المنتجات والكتالوج والتخصيص وطلبات الأسعار بالفرنسية والإنجليزية والإسبانية.",
       "sector": "صناعة النسيج · أعمال بين الشركات",
       "lead": "كتالوج للشركات بثلاث لغات لاستكشاف المجموعات وتخصيص المنتج وإعداد طلب عرض سعر.",
-      "mediaCaption": "عرض للموقع مع إخفاء الهوية: الصفحة الرئيسية والكتالوج ومسار طلب عرض السعر.",
+      "mediaCaption": "التوجه البصري الجديد: مونتاج لقطات من الموقع الحالي بهويات وبيانات توضيحية، يشمل الرئيسية والكتالوج والمنتج والنموذج والهاتف.",
       "brief": {
         "mission": "إعادة تصميم الموقع وتنظيم الكتالوج ومسار طلب السعر بالفرنسية والإنجليزية والإسبانية",
         "result": "مسار من مجموعة المنتجات إلى تفاصيل المنتج ثم الطلب التجاري"

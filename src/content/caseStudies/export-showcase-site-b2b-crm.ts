@@ -1,4 +1,4 @@
-// Company identities are omitted; the presentation video is anonymised.
+// Company identities are omitted; presentation captures use demonstration identities.
 import type { CaseStudy } from './types';
 
 const study: CaseStudy = {
@@ -10,12 +10,12 @@ const study: CaseStudy = {
     "b2b-lead-intelligence-platform"
   ],
   "video": {
-    "src": "/videos/projects/export-showroom-crm.mp4",
-    "poster": "/videos/projects/export-showroom-crm-poster.webp",
-    "width": 1280,
-    "height": 720,
-    "duration": 111,
-    "uploadDate": "2026-11-15"
+    "src": "/videos/projects/export-showcase-2026.mp4",
+    "poster": "/videos/projects/export-showcase-2026-poster.webp",
+    "width": 1920,
+    "height": 1080,
+    "duration": 50,
+    "uploadDate": "2026-11-29"
   },
   "text": {
     "fr": {
@@ -24,7 +24,7 @@ const study: CaseStudy = {
       "metaDescription": "Un site de collections en anglais, arabe et russe, associé à un CRM de prospection, de validation des candidats et de suivi commercial.",
       "sector": "Textile · Site export & CRM B2B",
       "lead": "Un site de collections en trois langues, associé à un CRM pour examiner les candidats et organiser le suivi des acheteurs professionnels.",
-      "mediaCaption": "Présentation anonymisée en deux volets : le site multilingue, puis le CRM de prospection.",
+      "mediaCaption": "Nouvelle direction artistique : montage de captures du site actuel, avec identités et données de démonstration. Accueil, catalogue, produit, formulaire et mobile.",
       "brief": {
         "mission": "Conception du site international et du CRM de prospection B2B",
         "result": "Des collections accessibles en trois langues et un espace de suivi des demandes"
@@ -111,7 +111,8 @@ const study: CaseStudy = {
         "Revue humaine des candidats",
         "Opportunités, tâches et relances"
       ],
-      "delivery": "Conception, développement et mise en production, de bout en bout."
+      "delivery": "Conception, développement et mise en production, de bout en bout.",
+      "secondaryVideoTitle": "Le CRM B2B — extrait de la démonstration précédente"
     },
     "en": {
       "title": "An international website and its B2B CRM",
@@ -119,7 +120,7 @@ const study: CaseStudy = {
       "metaDescription": "A collections website in English, Arabic and Russian, paired with a CRM for prospecting, candidate review and sales follow-up.",
       "sector": "Textiles · Export website & B2B CRM",
       "lead": "A collections website in three languages, paired with a CRM for reviewing candidates and organising trade buyer follow-up.",
-      "mediaCaption": "Anonymised presentation in two parts: the multilingual website, then the prospecting CRM.",
+      "mediaCaption": "Updated art direction: an animated presentation of current website captures, using fictional identities and demonstration data. Home, catalogue, product, enquiry form and mobile.",
       "brief": {
         "mission": "Design of the international website and B2B prospecting CRM",
         "result": "Collections in three languages and a workspace for enquiry follow-up"
@@ -206,7 +207,8 @@ const study: CaseStudy = {
         "Human review of candidates",
         "Opportunities, tasks and follow-ups"
       ],
-      "delivery": "End-to-end design, development and production deployment."
+      "delivery": "End-to-end design, development and production deployment.",
+      "secondaryVideoTitle": "The B2B CRM — excerpt from the previous walkthrough"
     },
     "ar": {
       "title": "موقع دولي ونظام CRM للشركات",
@@ -214,7 +216,7 @@ const study: CaseStudy = {
       "metaDescription": "موقع مجموعات بالإنجليزية والعربية والروسية، مرتبط بنظام CRM للتنقيب ومراجعة المرشحين والمتابعة التجارية.",
       "sector": "النسيج · موقع للتصدير ونظام CRM",
       "lead": "موقع مجموعات بثلاث لغات مع نظام CRM لمراجعة المرشحين وتنظيم متابعة المشترين المحترفين.",
-      "mediaCaption": "عرض مع إخفاء الهوية من جزأين: الموقع متعدد اللغات ثم نظام CRM للتنقيب.",
+      "mediaCaption": "التوجه البصري الجديد: مونتاج لقطات من الموقع الحالي بهويات وبيانات توضيحية، يشمل الرئيسية والكتالوج والمنتج والنموذج والهاتف.",
       "brief": {
         "mission": "تصميم الموقع الدولي ونظام CRM للتنقيب بين الشركات",
         "result": "مجموعات بثلاث لغات ومساحة لمتابعة الطلبات"
@@ -301,8 +303,17 @@ const study: CaseStudy = {
         "مراجعة بشرية للمرشحين",
         "فرص ومهام ومتابعات"
       ],
-      "delivery": "التصميم والتطوير والإطلاق في بيئة الإنتاج، من البداية إلى النهاية."
+      "delivery": "التصميم والتطوير والإطلاق في بيئة الإنتاج، من البداية إلى النهاية.",
+      "secondaryVideoTitle": "نظام CRM للشركات — مقتطف من العرض السابق"
     }
+  },
+  "secondaryVideo": {
+    "src": "/videos/projects/export-crm-excerpt.mp4",
+    "poster": "/videos/projects/export-crm-excerpt-poster.webp",
+    "width": 1280,
+    "height": 720,
+    "duration": 45,
+    "uploadDate": "2026-11-29"
   }
 };
 
