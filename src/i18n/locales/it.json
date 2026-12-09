@@ -248,7 +248,8 @@
       "11": "Immagini indossate, fedeli al marchio, in pochi clic invece di un servizio fotografico, pronte per il sito, i social e i cataloghi clienti.",
       "12": "Collezioni in tre lingue e un CRM per esaminare i candidati e organizzare le prossime azioni.",
       "13": "Un passaggio pulito: i totali degli ordini corrispondono alla fonte, ogni vecchio link funziona ancora e il team ha le guide di deploy.",
-      "14": "Catalogo industriale in tre lingue, gamme chiare e percorso dal prodotto alla richiesta di preventivo."
+      "14": "Catalogo industriale in tre lingue, gamme chiare e percorso dal prodotto alla richiesta di preventivo.",
+      "19": "Un unico codice TypeScript (React Native, Expo) per iPhone e Android, collegato a PrestaShop: ordine, pagamento e carta fedeltà. Presto sugli store."
     },
     "title": "Progetti",
     "meta": {
@@ -530,6 +531,26 @@
           "Prezzo di acquisto delle azioni stabilito dall’azienda",
           "Limiti al numero di azioni acquistabili da ciascun cliente"
         ]
+      },
+      "19": {
+        "title": "App mobile iOS e Android per PrestaShop",
+        "description": "Un’app per iPhone e Android collegata a un negozio di moda su PrestaShop: gli stessi prodotti, prezzi e ordini del sito, pagamento alla consegna o con carta, e carta fedeltà scansionata in cassa. Sviluppo completato, presto su App Store e Google Play.",
+        "technologies": [
+          "React Native",
+          "Expo",
+          "TypeScript",
+          "PrestaShop",
+          "PHP",
+          "CMI",
+          "Sendit"
+        ],
+        "features": [
+          "Catalogo, ricerca e schede prodotto con disponibilità in negozio",
+          "Ordini ricevuti nel back office PrestaShop come quelli del sito",
+          "Pagamento alla consegna o con carta sulla pagina sicura della banca (CMI)",
+          "Carta fedeltà con codice a barre scansionato in negozio e saldo punti",
+          "Francese, inglese e arabo (da destra a sinistra)"
+        ]
       }
     },
     "swipeHint": "Trascina la scheda in alto per vedere lo screenshot successivo, o cliccala per ingrandirla.",
@@ -545,7 +566,8 @@
     "caseStudiesSubtitle": "Com'è andata con alcuni di questi progetti, dal problema al risultato.",
     "delivery": "Realizzazione completa · In produzione",
     "filterCount": "{{count}} progetti mostrati",
-    "projectDetails": "Vedi i dettagli del progetto"
+    "projectDetails": "Vedi i dettagli del progetto",
+    "comingSoon": "Prossimamente"
   },
   "certificates": {
     "title": "Certificati e formazione",

@@ -248,7 +248,8 @@
       "11": "Imágenes con modelo, fieles a la marca, en pocos clics en lugar de una sesión de fotos, listas para la web, las redes y los catálogos de clientes.",
       "12": "Colecciones en tres idiomas y un CRM para revisar candidatos y organizar las próximas acciones.",
       "13": "Un cambio limpio: los totales de pedidos coinciden con el origen, todos los enlaces antiguos siguen funcionando y el equipo tiene guías de despliegue.",
-      "14": "Un catálogo industrial en tres idiomas, gamas claras y un recorrido del producto a la solicitud de presupuesto."
+      "14": "Un catálogo industrial en tres idiomas, gamas claras y un recorrido del producto a la solicitud de presupuesto.",
+      "19": "Un único código TypeScript (React Native, Expo) para iPhone y Android, conectado a PrestaShop: pedido, pago y tarjeta de fidelidad. Próximamente en las tiendas."
     },
     "title": "Proyectos",
     "meta": {
@@ -530,6 +531,26 @@
           "Precio de compra de las acciones fijado por la empresa",
           "Límites al número de acciones que puede adquirir cada cliente"
         ]
+      },
+      "19": {
+        "title": "App móvil iOS y Android para PrestaShop",
+        "description": "Una app para iPhone y Android conectada a una tienda de moda en PrestaShop: los mismos productos, precios y pedidos que la web, pago contra reembolso o con tarjeta, y tarjeta de fidelidad escaneada en caja. Desarrollo terminado, pronto en App Store y Google Play.",
+        "technologies": [
+          "React Native",
+          "Expo",
+          "TypeScript",
+          "PrestaShop",
+          "PHP",
+          "CMI",
+          "Sendit"
+        ],
+        "features": [
+          "Catálogo, búsqueda y fichas de producto con disponibilidad en tienda",
+          "Pedidos recibidos en el back office de PrestaShop como los de la web",
+          "Pago contra reembolso o con tarjeta en la página segura del banco (CMI)",
+          "Tarjeta de fidelidad con código de barras escaneado en tienda y saldo de puntos",
+          "Francés, inglés y árabe (de derecha a izquierda)"
+        ]
       }
     },
     "swipeHint": "Arrastra la tarjeta superior para ver la siguiente captura, o haz clic para ampliarla.",
@@ -545,7 +566,8 @@
     "caseStudiesSubtitle": "Cómo fueron algunos de estos proyectos, del problema al resultado.",
     "delivery": "Realización integral · En producción",
     "filterCount": "{{count}} proyectos mostrados",
-    "projectDetails": "Ver detalles del proyecto"
+    "projectDetails": "Ver detalles del proyecto",
+    "comingSoon": "Próximamente"
   },
   "certificates": {
     "title": "Certificados y educación",

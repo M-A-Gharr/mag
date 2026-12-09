@@ -248,7 +248,8 @@
       "11": "Des visuels portés, fidèles à la marque, en quelques clics au lieu d'une séance photo, prêts pour le site, les réseaux sociaux et les catalogues clients.",
       "12": "Un site de collections en trois langues et un CRM pour valider les candidats et organiser les prochaines actions.",
       "13": "Une bascule propre : les totaux des commandes correspondent à la source, chaque ancien lien fonctionne toujours, et l'équipe dispose de guides de déploiement.",
-      "14": "Un catalogue industriel en trois langues, des gammes lisibles et un parcours du produit à la demande de devis."
+      "14": "Un catalogue industriel en trois langues, des gammes lisibles et un parcours du produit à la demande de devis.",
+      "19": "Une seule base TypeScript (React Native, Expo) pour iPhone et Android, branchée sur PrestaShop : commande, paiement et carte de fidélité. Bientôt sur les stores."
     },
     "title": "Projets",
     "meta": {
@@ -530,6 +531,26 @@
           "Prix d’achat des actions fixé par l’entreprise",
           "Limites sur le nombre d’actions qu’un client peut acquérir"
         ]
+      },
+      "19": {
+        "title": "Application mobile iOS et Android pour PrestaShop",
+        "description": "Une application iPhone et Android branchée sur une boutique PrestaShop de mode : mêmes produits, prix et commandes que le site, paiement à la livraison ou par carte, et carte de fidélité lue en caisse. Développement terminé, bientôt sur l’App Store et Google Play.",
+        "technologies": [
+          "React Native",
+          "Expo",
+          "TypeScript",
+          "PrestaShop",
+          "PHP",
+          "CMI",
+          "Sendit"
+        ],
+        "features": [
+          "Catalogue, recherche et fiche produit avec disponibilité en magasin",
+          "Commandes reçues dans le back-office PrestaShop comme celles du site",
+          "Paiement à la livraison ou par carte sur la page sécurisée de la banque (CMI)",
+          "Carte de fidélité avec code-barres scanné en magasin et solde de points",
+          "Français, anglais et arabe (de droite à gauche)"
+        ]
       }
     },
     "swipeHint": "Faites glisser la carte du dessus pour voir la capture suivante, ou cliquez pour l’agrandir.",
@@ -545,7 +566,8 @@
     "caseStudiesSubtitle": "Comment se sont passés certains de ces projets, du problème au résultat.",
     "delivery": "Réalisation complète · En production",
     "filterCount": "{{count}} projets affichés",
-    "projectDetails": "Voir les détails du projet"
+    "projectDetails": "Voir les détails du projet",
+    "comingSoon": "Bientôt disponible"
   },
   "certificates": {
     "title": "Certificats & Formation",

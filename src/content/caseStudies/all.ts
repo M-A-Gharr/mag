@@ -6,6 +6,7 @@ import added15 from './ai-linkedin-content-planner';
 // pages, their meta tags and the sitemap. The app loads them one by one instead (see ./index.ts).
 import aiStudio from './ai-fashion-visuals-studio';
 import prestashop from './prestashop-redesign-multilingual-seo';
+import prestashopApp from './prestashop-mobile-app';
 import leadPlatform from './b2b-lead-intelligence-platform';
 import exportSite from './export-showcase-site-b2b-crm';
 import industrialSite from './industrial-multilingual-showcase';
@@ -18,4 +19,4 @@ import bankingAgency from './banking-agency-java-jee';
 import type { CaseStudy } from './types';
 
 /** Same order as the case studies on the home page. */
-export const CASE_STUDIES: CaseStudy[] = [aiStudio, prestashop, leadPlatform, exportSite, industrialSite, migration, bakery, vrShowroom, invoiceOcr, medicalMvp, bankingAgency, added1, added7, added9, added15];
+export const CASE_STUDIES: CaseStudy[] = [aiStudio, prestashop, prestashopApp, leadPlatform, exportSite, industrialSite, migration, bakery, vrShowroom, invoiceOcr, medicalMvp, bankingAgency, added1, added7, added9, added15];

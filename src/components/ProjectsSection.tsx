@@ -1,7 +1,7 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { useLocation, useNavigationType, Link as RouterLink, useNavigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import { ArrowRightLeft, Box, Cpu, FileScan, Globe, GraduationCap, Handshake, Landmark, ShoppingBag, ShoppingCart, Stethoscope, Store, Target, Wand2 } from 'lucide-react';
+import { ArrowRightLeft, Box, Cpu, FileScan, Globe, GraduationCap, Handshake, Landmark, ShoppingBag, ShoppingCart, Smartphone, Stethoscope, Store, Target, Wand2 } from 'lucide-react';
 import { SectionHeading } from './motion';
 import { caseStudyForProject } from '@/content/caseStudies';
 import { caseStudyPath } from '@/i18n/paths';
@@ -15,6 +15,10 @@ type Project = {
   link?: string;
   demo?: string;
   images: string[]; // tableau pour les url des images
+  /** Card image for a project without a video yet. */
+  cover?: { src: string; srcSet?: string; sizes?: string };
+  /** Built but not released yet: the card carries a "Coming soon" badge. */
+  comingSoon?: boolean;
   captions?: string[]; // tableau pour les légendes des images
   /** Presentation video, shown instead of the screenshot stack. */
   video?: {
@@ -100,6 +104,23 @@ const ProjectsSection = () => {
       icon: <ShoppingCart className="h-8 w-8 text-[#483dfb]" />,
       images: [],
       video: { src: '/videos/projects/prestashop-redesign.mp4', poster: '/videos/projects/prestashop-redesign-poster.webp' }
+    },
+    {
+      id: 19,
+      icon: <Smartphone className="h-8 w-8 text-[#483dfb]" />,
+      images: [],
+      video: {
+        src: '/videos/projects/prestashop-mobile-app.mp4',
+        poster: '/videos/projects/prestashop-mobile-app-poster.webp',
+        cardPosterSrcSet: '/videos/projects/prestashop-mobile-app-poster-400.webp 400w, /videos/projects/prestashop-mobile-app-poster-800.webp 800w, /videos/projects/prestashop-mobile-app-poster.webp 1280w',
+        cardPosterSizes: '(min-width: 768px) 50vw, 100vw',
+      },
+      cover: {
+        src: '/images/prestashop-mobile-app/app-screens.webp',
+        srcSet: '/images/prestashop-mobile-app/app-screens-400.webp 400w, /images/prestashop-mobile-app/app-screens-800.webp 800w, /images/prestashop-mobile-app/app-screens.webp 1328w',
+        sizes: '(min-width: 768px) 50vw, 100vw',
+      },
+      comingSoon: true
     },
     {
       id: 13,
@@ -193,8 +214,9 @@ const ProjectsSection = () => {
               onClick={() => saveProjectNavigation({ filter, projectId: project.id })}
               className="group flex h-full flex-col overflow-hidden rounded-2xl border border-border bg-secondary/20 transition-[border-color,box-shadow] hover:border-[#483dfb]/60 hover:shadow-lg hover:shadow-[#483dfb]/5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#483dfb] focus-visible:ring-offset-4 focus-visible:ring-offset-background">
               <div className="relative flex aspect-video items-center justify-center overflow-hidden bg-gradient-to-br from-[#483dfb]/15 to-[#9b87f5]/5">
-                {project.video ? <img src={project.video.poster} srcSet={project.video.cardPosterSrcSet} sizes={project.video.cardPosterSizes} alt="" loading="lazy" decoding="async" className="h-full w-full object-contain transition-transform duration-500 motion-safe:group-hover:scale-[1.02]" /> :
+                {project.video || project.cover ? <img src={project.video?.poster ?? project.cover?.src} srcSet={project.video ? project.video.cardPosterSrcSet : project.cover?.srcSet} sizes={project.video ? project.video.cardPosterSizes : project.cover?.sizes} alt="" loading="lazy" decoding="async" className="h-full w-full object-contain transition-transform duration-500 motion-safe:group-hover:scale-[1.02]" /> :
                   <div className="flex flex-col items-center gap-4 p-6 text-center"><div className="rounded-2xl bg-background/80 p-5" aria-hidden>{project.icon}</div><span className="text-xl font-semibold">{t(`projects.items.${project.id}.technologies.0`)}</span></div>}
+                {project.comingSoon && <span className="absolute end-3 top-3 rounded-full bg-[#483dfb] px-3 py-1 text-xs font-semibold uppercase tracking-wider text-white shadow-sm">{t('projects.comingSoon')}</span>}
               </div>
               <div className="flex flex-1 flex-col p-6 md:p-8">
                 <h3 className="mb-3 text-xl font-semibold leading-snug">{t(`projects.items.${project.id}.title`)}</h3>

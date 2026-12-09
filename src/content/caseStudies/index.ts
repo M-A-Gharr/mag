@@ -8,6 +8,7 @@ export type { CaseStudy, CaseStudyLang } from './types';
 export const CASE_STUDY_PAGES: { slug: string; projectId: number; load: () => Promise<{ default: CaseStudy }> }[] = [
   { slug: 'ai-fashion-visuals-studio', projectId: 11, load: () => import('./ai-fashion-visuals-studio') },
   { slug: 'prestashop-redesign-multilingual-seo', projectId: 8, load: () => import('./prestashop-redesign-multilingual-seo') },
+  { slug: 'prestashop-mobile-app', projectId: 19, load: () => import('./prestashop-mobile-app') },
   { slug: 'b2b-lead-intelligence-platform', projectId: 6, load: () => import('./b2b-lead-intelligence-platform') },
   { slug: 'export-showcase-site-b2b-crm', projectId: 12, load: () => import('./export-showcase-site-b2b-crm') },
   { slug: 'industrial-multilingual-showcase', projectId: 14, load: () => import('./industrial-multilingual-showcase') },

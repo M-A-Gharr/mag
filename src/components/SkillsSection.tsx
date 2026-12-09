@@ -29,7 +29,7 @@ type SkillCategory = {
 
 // Links between related skills across categories, drawn in the constellation.
 const CROSS_LINKS: [string, string][] = [
-  ['js', 'react'], ['ts', 'react'], ['js', 'node'], ['ts', 'node'], ['react', 'vite'], ['react', 'tailwind'],
+  ['js', 'react'], ['ts', 'react'], ['js', 'node'], ['ts', 'node'], ['react', 'vite'], ['react', 'reactnative'], ['ts', 'reactnative'], ['reactnative', 'expo'], ['reactnative', 'prestashop'], ['react', 'tailwind'],
   ['php', 'prestashop'], ['php', 'wordpress'], ['csharp', 'aspnet'], ['aspnet', 'mssql'], ['node', 'postgres'],
   ['node', 'restapi'], ['python', 'workflow'], ['claude', 'contentgen'], ['workflow', 'processauto'],
   ['crm', 'restapi'], ['leadintel', 'react'], ['seo', 'multilingual'], ['i18n', 'multilingual'],
@@ -107,6 +107,8 @@ const SkillsSection = () => {
       skills: [
         { id: 'react', name: 'React.js', level: 'expert' },
         { id: 'vite', name: 'Vite', level: 'advanced' },
+        { id: 'reactnative', name: 'React Native', level: 'advanced' },
+        { id: 'expo', name: 'Expo', level: 'advanced' },
         { id: 'tailwind', name: 'Tailwind CSS', level: 'expert' },
         { id: 'responsive', name: t('skills.responsive'), level: 'expert' },
         { id: 'i18n', name: 'i18n', level: 'expert' },

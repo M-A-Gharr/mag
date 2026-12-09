@@ -144,6 +144,11 @@ const formatDuration = (seconds: number) => `${Math.floor(seconds / 60)}:${Strin
 
 /** The case study video with its poster, as ProjectVideo shows it before the first play. */
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
+const imageFigure = (image: NonNullable<CaseStudy['image']>, alt: string) =>
+  `<figure class="relative mt-10"><div aria-hidden="true" class="pointer-events-none absolute -inset-4 -z-10 rounded-[1.75rem] bg-gradient-to-br from-[#261bfb]/25 via-[#9b87f5]/15 to-transparent blur-2xl"></div>` +
+  `<div class="rounded-2xl border border-[#483dfb]/20 bg-background/40 p-1.5 shadow-2xl shadow-[#483dfb]/10 backdrop-blur-sm md:p-2">` +
+  `<img src="${image.src}"${image.srcSet ? ` srcset="${image.srcSet}" sizes="(min-width: 768px) 736px, 100vw"` : ''} width="${image.width}" height="${image.height}" alt="${esc(alt)}" fetchpriority="high" decoding="async" class="h-auto w-full rounded-xl"></div></figure>`;
+
 const videoFigure = (video: CaseStudyVideo, title: string, l: any, caption?: string) => {
   const portrait = video.height > video.width;
   const label = String(l.projects.videoOf).replace('{{title}}', title);
@@ -185,7 +190,8 @@ const articleHtml = (
   const t = study.text[lng];
   const slug = study.slug;
   const compact = !!t.highlights;
-  const video = study.video ? videoFigure(study.video, l.projects.items[study.projectId]?.title ?? t.title, l, t.mediaCaption) : '';
+  const video = study.video ? videoFigure(study.video, l.projects.items[study.projectId]?.title ?? t.title, l, t.mediaCaption)
+    : study.image ? imageFigure(study.image, t.imageAlt ?? '') : '';
   const role = t.delivery ? `<p class="mt-3 text-sm leading-relaxed text-muted-foreground"><strong class="font-semibold text-foreground">${esc(l.caseStudyPage.role)} : </strong>${esc(t.delivery)}</p>` : '';
   const highlights = t.highlights ? `<ul class="mt-5 grid gap-3 sm:grid-cols-3" aria-label="${esc(l.caseStudyPage.highlights)}">${t.highlights.map((item) => `<li class="rounded-xl border border-border bg-secondary/20 p-4 text-sm leading-relaxed">${esc(item)}</li>`).join('')}</ul>` : '';
   const media = role + video + highlights;

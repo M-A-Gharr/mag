@@ -79,6 +79,16 @@ const CaseStudyPage = () => {
   const raw = study ? t(`projects.items.${study.projectId}.technologies`, { returnObjects: true }) : [];
   const technologies = Array.isArray(raw) ? (raw as string[]) : [];
 
+  const presentationImage = !study?.video && study?.image && (
+    <figure className="relative mt-10">
+      <div aria-hidden className="pointer-events-none absolute -inset-4 -z-10 rounded-[1.75rem] bg-gradient-to-br from-[#261bfb]/25 via-[#9b87f5]/15 to-transparent blur-2xl" />
+      <div className="rounded-2xl border border-[#483dfb]/20 bg-background/40 p-1.5 shadow-2xl shadow-[#483dfb]/10 backdrop-blur-sm md:p-2">
+        <img src={study.image.src} srcSet={study.image.srcSet} sizes="(min-width: 768px) 736px, 100vw" width={study.image.width} height={study.image.height}
+          alt={text?.imageAlt ?? ''} fetchPriority="high" decoding="async" className="h-auto w-full rounded-xl" />
+      </div>
+    </figure>
+  );
+
   const presentationVideo = (
     study?.video && (
       <figure className="relative mt-10">
@@ -145,12 +155,18 @@ const CaseStudyPage = () => {
                 <span className="rounded-full bg-[#483dfb]/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-[#483dfb] dark:text-[#9b87f5]">
                   {text.sector}
                 </span>
+                {study?.comingSoon && (
+                  <span className="ms-2 rounded-full bg-[#483dfb] px-3 py-1 text-xs font-semibold uppercase tracking-wider text-white">
+                    {t('projects.comingSoon')}
+                  </span>
+                )}
                 <h1 className="mt-5 text-3xl font-bold leading-tight md:text-5xl">{text.title}</h1>
               </div>
 
               {compact && <p className="mt-4 text-lg leading-relaxed text-foreground/80">{text.lead}</p>}
               {text.delivery && <p className="mt-3 text-sm leading-relaxed text-muted-foreground"><strong className="font-semibold text-foreground">{t('caseStudyPage.role')} : </strong>{text.delivery}</p>}
               {presentationVideo}
+              {presentationImage}
               {!compact && <p className="mt-6 text-lg leading-relaxed text-foreground/80 md:text-xl">{text.lead}</p>}
               {text.highlights && (
                 <ul className="mt-5 grid gap-3 sm:grid-cols-3" aria-label={t('caseStudyPage.highlights')}>

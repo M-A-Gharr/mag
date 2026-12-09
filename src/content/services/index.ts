@@ -24,7 +24,7 @@ export const SERVICE_PAGES: ServiceEntry[] = [
   {
     slug: 'ecommerce-seo',
     key: 'ecommerce',
-    caseStudies: ['prestashop-redesign-multilingual-seo', 'migration-woocommerce-prestashop-9', 'shopify-home-comfort-store'],
+    caseStudies: ['prestashop-redesign-multilingual-seo', 'prestashop-mobile-app', 'migration-woocommerce-prestashop-9', 'shopify-home-comfort-store'],
     load: () => import('./ecommerce-seo'),
   },
 ];
@@ -43,7 +43,7 @@ export const servicesForProject = (projectId: number) => {
     1: ['webapps', 'ai'], 2: ['webapps'], 6: ['webapps', 'ai'], 7: ['ai'],
     8: ['ecommerce'], 9: ['ecommerce'], 10: ['webapps'], 11: ['ai'],
     12: ['webapps'], 13: ['ecommerce'], 14: ['webapps'], 15: ['ai'],
-    16: ['ai'], 17: ['webapps'], 18: ['webapps'],
+    16: ['ai'], 17: ['webapps'], 18: ['webapps'], 19: ['webapps', 'ecommerce'],
   };
   return SERVICE_PAGES.filter((service) => keys[projectId]?.includes(service.key));
 };

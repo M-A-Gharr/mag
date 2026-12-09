@@ -248,7 +248,8 @@
       "11": "On-brand model shots in a few clicks instead of a photo shoot, ready for the website, social media and customer catalogues.",
       "12": "A collections website in three languages and a CRM for reviewing candidates and planning next actions.",
       "13": "A clean switch: order totals match the source, every old link still works, and the team has deployment guides.",
-      "14": "An industrial catalogue in three languages, clear product ranges and a journey from product to quote request."
+      "14": "An industrial catalogue in three languages, clear product ranges and a journey from product to quote request.",
+      "19": "One TypeScript codebase (React Native, Expo) for iPhone and Android, connected to PrestaShop: checkout, payment and loyalty card. Coming soon to the stores."
     },
     "title": "Projects",
     "meta": {
@@ -530,6 +531,26 @@
           "Share purchase price set by the company",
           "Limits on the number of shares each client can acquire"
         ]
+      },
+      "19": {
+        "title": "iOS and Android app for PrestaShop",
+        "description": "An iPhone and Android app connected to a fashion PrestaShop store: the same products, prices and orders as the site, cash-on-delivery or card payment, and a loyalty card scanned at the till. Development complete, coming soon to the App Store and Google Play.",
+        "technologies": [
+          "React Native",
+          "Expo",
+          "TypeScript",
+          "PrestaShop",
+          "PHP",
+          "CMI",
+          "Sendit"
+        ],
+        "features": [
+          "Catalogue, search and product pages with in-store availability",
+          "Orders received in the PrestaShop back office like site orders",
+          "Cash on delivery or card payment on the bank’s secure page (CMI)",
+          "Loyalty card with a barcode scanned in store and points balance",
+          "French, English and Arabic (right to left)"
+        ]
       }
     },
     "swipeHint": "Drag the top card to see the next screenshot, or click it to enlarge.",
@@ -545,7 +566,8 @@
     "caseStudiesSubtitle": "How some of these projects went, from the problem to the result.",
     "delivery": "End-to-end delivery · In production",
     "filterCount": "{{count}} projects shown",
-    "projectDetails": "View project details"
+    "projectDetails": "View project details",
+    "comingSoon": "Coming soon"
   },
   "certificates": {
     "title": "Certificates & Education",

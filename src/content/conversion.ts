@@ -38,7 +38,7 @@ export const conversionCopy = {
 export const projectContactLabel = (lang: keyof typeof conversionCopy, projectId: number) => {
   const kind = projectId === 7 ? 'training' : projectId === 14 ? 'website'
     : [6, 10, 12].includes(projectId) ? 'crm'
-    : [8, 9, 13].includes(projectId) ? 'store'
+    : [8, 9, 13, 19].includes(projectId) ? 'store'
     : [1, 11, 15, 16].includes(projectId) ? 'ai' : 'app';
   const labels = {
     fr: { training: 'Discuter de votre formation IA', website: 'Discuter de votre site vitrine', crm: 'Discuter de votre projet CRM', store: 'Discuter de votre boutique', ai: 'Discuter de votre projet IA', app: 'Discuter de votre application' },

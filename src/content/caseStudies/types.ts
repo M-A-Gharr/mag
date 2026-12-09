@@ -26,6 +26,8 @@ export type CaseStudyText = {
   delivery?: string;
   /** Context for the existing anonymised presentation, when applicable. */
   mediaCaption?: string;
+  /** Alt text of the case study's image, when it has one. */
+  imageAlt?: string;
   secondaryVideoTitle?: string;
   brief: { mission: string; result: string };
   technical?: {
@@ -57,7 +59,11 @@ export type CaseStudy = {
   published: string;
   /** Explicitly related work, before general service recommendations. */
   relatedSlugs?: string[];
+  /** Built but not released yet: shown with a "Coming soon" badge. */
+  comingSoon?: boolean;
   video?: CaseStudyVideo;
+  /** Screenshot shown at the top of the page while there is no video. */
+  image?: { src: string; srcSet?: string; width: number; height: number };
   secondaryVideo?: CaseStudyVideo;
   text: Record<CaseStudyLang, CaseStudyText>;
 };
