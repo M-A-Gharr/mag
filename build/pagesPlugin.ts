@@ -142,13 +142,14 @@ const pageHeader = (chip: string, title: string, lead: string, ctaHref: string, 
 
 const formatDuration = (seconds: number) => `${Math.floor(seconds / 60)}:${String(Math.round(seconds % 60)).padStart(2, '0')}`;
 
-/** The case study video with its poster, as ProjectVideo shows it before the first play. */
-// eslint-disable-next-line @typescript-eslint/no-explicit-any
+/** The case study screenshot, shown when there is no video. */
 const imageFigure = (image: NonNullable<CaseStudy['image']>, alt: string) =>
   `<figure class="relative mt-10"><div aria-hidden="true" class="pointer-events-none absolute -inset-4 -z-10 rounded-[1.75rem] bg-gradient-to-br from-[#261bfb]/25 via-[#9b87f5]/15 to-transparent blur-2xl"></div>` +
   `<div class="rounded-2xl border border-[#483dfb]/20 bg-background/40 p-1.5 shadow-2xl shadow-[#483dfb]/10 backdrop-blur-sm md:p-2">` +
   `<img src="${image.src}"${image.srcSet ? ` srcset="${image.srcSet}" sizes="(min-width: 768px) 736px, 100vw"` : ''} width="${image.width}" height="${image.height}" alt="${esc(alt)}" fetchpriority="high" decoding="async" class="h-auto w-full rounded-xl"></div></figure>`;
 
+/** The case study video with its poster, as ProjectVideo shows it before the first play. */
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
 const videoFigure = (video: CaseStudyVideo, title: string, l: any, caption?: string) => {
   const portrait = video.height > video.width;
   const label = String(l.projects.videoOf).replace('{{title}}', title);
