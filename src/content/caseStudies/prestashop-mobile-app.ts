@@ -114,7 +114,7 @@ const study: CaseStudy = {
         {
           "heading": "Mon rôle, du socle technique au parcours mobile",
           "paragraphs": [
-            "Développeur mobile, full-stack et intégrateur e-commerce : j’ai pris en charge les différentes couches du produit, de l’interface aux modules métier, ainsi que les tests, le débogage et la préparation à la publication.",
+            "Conception de l’architecture mobile, développement des modules PrestaShop sur mesure et intégration des comptes, commandes et règles de fidélité dans un écosystème reliant web, mobile et magasins. Développeur mobile, full-stack et intégrateur e-commerce : j’ai pris en charge les différentes couches du produit, de l’interface aux modules métier, ainsi que les tests, le débogage et la préparation à la publication.",
             "Le système central du groupe et les systèmes de caisse existaient déjà : mon travail porte sur l’application, les modules PrestaShop et leur intégration à cet environnement."
           ],
           "contributions": {
@@ -173,7 +173,7 @@ const study: CaseStudy = {
       "highlights": [
         "Un même compte client sur le site et dans l’application, avec les mêmes produits, prix et promotions.",
         "Modules PrestaShop développés sur mesure · API REST / PHP et règles de fidélité",
-        "Développeur mobile, full-stack et intégrateur e-commerce "
+        "Full-Stack & Mobile Developer - Omnichannel E-commerce Platform"
       ],
       "mediaCaption": "Vidéo de présentation existante, conservée avec son habillage anonymisé. La marque et le groupe ne sont pas divulgués.",
       "status": "Statut du projet : développement terminé, derniers tests avant publication."
@@ -268,7 +268,7 @@ const study: CaseStudy = {
         {
           "heading": "My role & ownership",
           "paragraphs": [
-            "As a mobile developer, full-stack developer and e-commerce systems integrator, I worked across the product’s layers, from the interface to business modules, including testing, debugging and preparation for publication.",
+            "Mobile architecture design, custom PrestaShop module development and integration of accounts, orders and loyalty rules across an ecosystem connecting web, mobile and stores. As a mobile developer, full-stack developer and e-commerce systems integrator, I worked across the product’s layers, from the interface to business modules, including testing, debugging and preparation for publication.",
             "The group’s central system and store tills were already in place. My work covers the app, PrestaShop modules and integration with that environment."
           ],
           "contributions": {
@@ -327,7 +327,7 @@ const study: CaseStudy = {
       "highlights": [
         "One customer account across the website and app, with the same products, prices and promotions.",
         "Custom PrestaShop modules I developed · REST API / PHP and loyalty rules",
-        "Mobile development · Full-stack · E-commerce integration"
+        "Full-Stack & Mobile Developer - Omnichannel E-commerce Platform"
       ],
       "mediaCaption": "Existing presentation video, preserved with its anonymized visual identity. The brand and group remain confidential.",
       "status": "Project status: development complete, final testing before publication."
@@ -422,7 +422,7 @@ const study: CaseStudy = {
         {
           "heading": "دوري ومسؤولياتي",
           "paragraphs": [
-            "بصفتي مطور تطبيقات جوال ومطور Full-stack ومتكامل أنظمة التجارة الإلكترونية، عملت على طبقات المنتج من الواجهة إلى وحدات العمل، مع الاختبار وتصحيح الأخطاء والتحضير للنشر.",
+            "تصميم بنية التطبيق وتطوير وحدات PrestaShop مخصصة ودمج الحسابات والطلبات وقواعد الوفاء ضمن منظومة تربط الويب والجوال والمتاجر. بصفتي مطور تطبيقات جوال ومطور Full-stack ومتكامل أنظمة التجارة الإلكترونية، عملت على طبقات المنتج من الواجهة إلى وحدات العمل، مع الاختبار وتصحيح الأخطاء والتحضير للنشر.",
             "كان النظام المركزي للمجموعة وأنظمة الصناديق موجودين مسبقاً. يشمل عملي التطبيق ووحدات PrestaShop وتكاملها مع هذه البيئة."
           ],
           "contributions": {
@@ -481,7 +481,7 @@ const study: CaseStudy = {
       "highlights": [
         "حساب عميل واحد على الموقع والتطبيق، مع المنتجات والأسعار والعروض نفسها.",
         "وحدات PrestaShop التي طورتها · REST API / PHP وقواعد الوفاء",
-        "تطوير الجوال · Full-stack · تكامل التجارة الإلكترونية"
+        "Full-Stack & Mobile Developer - Omnichannel E-commerce Platform"
       ],
       "mediaCaption": "فيديو العرض الحالي محفوظ بهويته المجهّلة. لا يُكشف عن اسم العلامة أو المجموعة.",
       "status": "حالة المشروع: اكتمل التطوير، والاختبارات النهائية جارية قبل النشر."

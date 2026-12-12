@@ -249,7 +249,7 @@
       "12": "Un site de collections en trois langues et un CRM pour valider les candidats et organiser les prochaines actions.",
       "13": "Une bascule propre : les totaux des commandes correspondent à la source, chaque ancien lien fonctionne toujours, et l'équipe dispose de guides de déploiement.",
       "14": "Un catalogue industriel en trois langues, des gammes lisibles et un parcours du produit à la demande de devis.",
-      "19": "Une seule base TypeScript (React Native, Expo) pour iPhone et Android, branchée sur PrestaShop : commande, paiement et carte de fidélité. Bientôt sur les stores."
+      "19": "Conception de l’architecture mobile, développement des modules PrestaShop sur mesure et intégration des comptes, commandes et règles de fidélité dans un écosystème reliant web, mobile et magasins."
     },
     "title": "Projets",
     "meta": {
@@ -533,8 +533,8 @@
         ]
       },
       "19": {
-        "title": "Application mobile iOS et Android pour PrestaShop",
-        "description": "Une application iPhone et Android branchée sur une boutique PrestaShop de mode : mêmes produits, prix et commandes que le site, paiement à la livraison ou par carte, et carte de fidélité lue en caisse. Développement terminé, bientôt sur l’App Store et Google Play.",
+        "title": "Application mobile e-commerce et fidélité omnicanale",
+        "description": "Conception de l’architecture mobile, développement des modules PrestaShop sur mesure et intégration des comptes, commandes et règles de fidélité dans un écosystème reliant web, mobile et magasins.",
         "technologies": [
           "React Native",
           "Expo",

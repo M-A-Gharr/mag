@@ -249,7 +249,7 @@
       "12": "Collezioni in tre lingue e un CRM per esaminare i candidati e organizzare le prossime azioni.",
       "13": "Un passaggio pulito: i totali degli ordini corrispondono alla fonte, ogni vecchio link funziona ancora e il team ha le guide di deploy.",
       "14": "Catalogo industriale in tre lingue, gamme chiare e percorso dal prodotto alla richiesta di preventivo.",
-      "19": "Un unico codice TypeScript (React Native, Expo) per iPhone e Android, collegato a PrestaShop: ordine, pagamento e carta fedeltà. Presto sugli store."
+      "19": "Progettazione dell’architettura mobile, sviluppo di moduli PrestaShop su misura e integrazione di account, ordini e regole di fedeltà in un ecosistema che collega web, mobile e negozi."
     },
     "title": "Progetti",
     "meta": {
@@ -533,8 +533,8 @@
         ]
       },
       "19": {
-        "title": "App mobile iOS e Android per PrestaShop",
-        "description": "Un’app per iPhone e Android collegata a un negozio di moda su PrestaShop: gli stessi prodotti, prezzi e ordini del sito, pagamento alla consegna o con carta, e carta fedeltà scansionata in cassa. Sviluppo completato, presto su App Store e Google Play.",
+        "title": "App mobile e-commerce e fedeltà omnicanale",
+        "description": "Progettazione dell’architettura mobile, sviluppo di moduli PrestaShop su misura e integrazione di account, ordini e regole di fedeltà in un ecosistema che collega web, mobile e negozi.",
         "technologies": [
           "React Native",
           "Expo",

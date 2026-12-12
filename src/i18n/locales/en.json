@@ -249,7 +249,7 @@
       "12": "A collections website in three languages and a CRM for reviewing candidates and planning next actions.",
       "13": "A clean switch: order totals match the source, every old link still works, and the team has deployment guides.",
       "14": "An industrial catalogue in three languages, clear product ranges and a journey from product to quote request.",
-      "19": "One TypeScript codebase (React Native, Expo) for iPhone and Android, connected to PrestaShop: checkout, payment and loyalty card. Coming soon to the stores."
+      "19": "Mobile architecture design, custom PrestaShop module development and integration of accounts, orders and loyalty rules across an ecosystem connecting web, mobile and stores."
     },
     "title": "Projects",
     "meta": {
@@ -533,8 +533,8 @@
         ]
       },
       "19": {
-        "title": "iOS and Android app for PrestaShop",
-        "description": "An iPhone and Android app connected to a fashion PrestaShop store: the same products, prices and orders as the site, cash-on-delivery or card payment, and a loyalty card scanned at the till. Development complete, coming soon to the App Store and Google Play.",
+        "title": "Mobile e-commerce app & omnichannel loyalty",
+        "description": "Mobile architecture design, custom PrestaShop module development and integration of accounts, orders and loyalty rules across an ecosystem connecting web, mobile and stores.",
         "technologies": [
           "React Native",
           "Expo",

@@ -1,0 +1,550 @@
+{
+  "EN": [
+    {
+      "kind": "title",
+      "text": "Mohamed Amine Gharrab"
+    },
+    {
+      "kind": "text",
+      "text": "Full-Stack Developer | AI Automation | E-commerce"
+    },
+    {
+      "kind": "heading",
+      "text": "Contact"
+    },
+    {
+      "kind": "text",
+      "text": "Casablanca, Morocco"
+    },
+    {
+      "kind": "text",
+      "text": "Email: contact.maminegh@gmail.com"
+    },
+    {
+      "kind": "text",
+      "text": "Phone: +212 6 44 58 92 07"
+    },
+    {
+      "kind": "text",
+      "text": "LinkedIn: linkedin.com/in/m-amine-gharrab"
+    },
+    {
+      "kind": "text",
+      "text": "GitHub: github.com/M-A-Gharr"
+    },
+    {
+      "kind": "text",
+      "text": "Portfolio: www.maminegh.com"
+    },
+    {
+      "kind": "heading",
+      "text": "Professional Summary"
+    },
+    {
+      "kind": "text",
+      "text": "Full-Stack Developer specializing in web applications, AI-powered automation, e-commerce and digital transformation. Builds custom platforms, integrates CRM systems and optimizes business workflows. Also supports teams in adopting generative AI (Claude training and Skills)."
+    },
+    {
+      "kind": "heading",
+      "text": "Skills"
+    },
+    {
+      "kind": "text",
+      "text": "Languages: JavaScript, TypeScript, Python, Java, C#, PHP, HTML, CSS"
+    },
+    {
+      "kind": "text",
+      "text": "Frameworks and tools: React.js, React Native, Expo, Node.js, ASP.NET, Vite"
+    },
+    {
+      "kind": "text",
+      "text": "E-commerce and CMS: PrestaShop, WordPress, Shopify"
+    },
+    {
+      "kind": "text",
+      "text": "Databases: PostgreSQL, MSSQL"
+    },
+    {
+      "kind": "text",
+      "text": "AI and automation: Claude (Skills, training), Make, workflow automation, AI content generation"
+    },
+    {
+      "kind": "text",
+      "text": "Domains: CRM integration, lead intelligence, business process automation"
+    },
+    {
+      "kind": "heading",
+      "text": "Professional Experience"
+    },
+    {
+      "kind": "job",
+      "text": "Full-Stack Developer & Digital Solutions - SIMTIS"
+    },
+    {
+      "kind": "text",
+      "text": "Casablanca | 2026 - Present"
+    },
+    {
+      "kind": "bullet",
+      "text": "Designed and built a B2B lead intelligence platform (SLI) integrated with the CRM: prospect and contact identification, plus tracking of the sales teams' daily activity."
+    },
+    {
+      "kind": "bullet",
+      "text": "Built Simtis Studio, an in-house AI studio that turns product photos into model visuals (OpenAI, FASHN AI): shared generation queue with store quotas, approval workflow, product sheets in 3 languages and a French / English / Arabic interface."
+    },
+    {
+      "kind": "bullet",
+      "text": "Built a multilingual export showcase website connected to a B2B prospecting CRM: prospect search on social networks, rule-based scoring, duplicate detection, a 7-stage pipeline and follow-ups."
+    },
+    {
+      "kind": "bullet",
+      "text": "Led the group-wide AI training program (Claude): shared sessions, department-specific workshops, and custom Skills created from each department's needs assessment."
+    },
+    {
+      "kind": "bullet",
+      "text": "Developed and maintained e-commerce websites on PrestaShop and WordPress: custom modules, new features, updates and ongoing support."
+    },
+    {
+      "kind": "bullet",
+      "text": "Developed 20+ custom PrestaShop modules (upsell, cart rewards, tiered discounts, affiliate tracking, sales insights) and an automated stock synchronisation from the ERP."
+    },
+    {
+      "kind": "bullet",
+      "text": "Migrated a fashion store from WooCommerce to PrestaShop 9: catalogue, customers and order history, 301 redirects, a replayable import and automated browser tests."
+    },
+    {
+      "kind": "bullet",
+      "text": "Led the complete redesign of a multilingual PrestaShop website (new theme and user experience, custom back-office modules, daily maintenance and security) and its SEO: from page 10 of Google to page 1 in all 3 of the site's languages, with limited resources."
+    },
+    {
+      "kind": "bullet",
+      "text": "Customized themes and websites and improved user experience (UX)."
+    },
+    {
+      "kind": "bullet",
+      "text": "Built AI automation workflows for content generation."
+    },
+    {
+      "kind": "bullet",
+      "text": "Contributed to the SIMTIS promotional video (script, structure and communication content)."
+    },
+    {
+      "kind": "text",
+      "text": "Technologies: PrestaShop, PHP, WordPress, React, TanStack Start, Supabase, Python, OpenAI, FASHN AI, Make, Claude"
+    },
+    {
+      "kind": "job",
+      "text": "Full-Stack & Mobile Developer - Omnichannel E-commerce Platform"
+    },
+    {
+      "kind": "text",
+      "text": "Confidential brand project | Mobile e-commerce and omnichannel loyalty"
+    },
+    {
+      "kind": "bullet",
+      "text": "Designed the architecture and developed an iOS and Android app with React Native, Expo and TypeScript, sharing customer accounts and orders with the PrestaShop store."
+    },
+    {
+      "kind": "bullet",
+      "text": "Developed custom PHP PrestaShop modules: business APIs and loyalty with points, history, a barcode card and points redemption."
+    },
+    {
+      "kind": "bullet",
+      "text": "Integrated omnichannel loyalty through the group’s existing central system connecting to store tills. Centralized business rules without duplicating them in the app."
+    },
+    {
+      "kind": "bullet",
+      "text": "Integrated CMI payments and Sendit shipping; testing, debugging and preparation for publication. Reusable technical foundation for other brands in the group."
+    },
+    {
+      "kind": "text",
+      "text": "Status: development complete, final testing before publication. Push notifications in development."
+    },
+    {
+      "kind": "job",
+      "text": "Founder - M.A.G Store (Shopify store)"
+    },
+    {
+      "kind": "text",
+      "text": "Casablanca | Personal project"
+    },
+    {
+      "kind": "bullet",
+      "text": "Built, developed and maintain a Shopify store focused on home comfort (cocooning), with delivery across Morocco and cash on delivery."
+    },
+    {
+      "kind": "bullet",
+      "text": "Developed the brand's visual identity (logo, positioning)."
+    },
+    {
+      "kind": "text",
+      "text": "Technologies: Shopify"
+    },
+    {
+      "kind": "job",
+      "text": "Creator - VR Showroom (immersive real estate platform)"
+    },
+    {
+      "kind": "text",
+      "text": "Casablanca | Personal project"
+    },
+    {
+      "kind": "bullet",
+      "text": "Designed and built a web-based immersive real estate showroom: project catalogue, interactive floor plans, 3D models, immersive walkthroughs and 360° panoramas."
+    },
+    {
+      "kind": "bullet",
+      "text": "Integrated a built-in CRM: automatic lead scoring and assignment, sales pipeline, and analytics on visits and leads."
+    },
+    {
+      "kind": "text",
+      "text": "Technologies: React, Three.js, WebGL"
+    },
+    {
+      "kind": "job",
+      "text": "Full-Stack Developer - SaaS Inventory Platform"
+    },
+    {
+      "kind": "text",
+      "text": "Casablanca | Oct - Dec 2024"
+    },
+    {
+      "kind": "bullet",
+      "text": "Developed an inventory, order and sales management platform."
+    },
+    {
+      "kind": "bullet",
+      "text": "Created dashboards and automated alerts."
+    },
+    {
+      "kind": "bullet",
+      "text": "Improved business workflows through automation."
+    },
+    {
+      "kind": "text",
+      "text": "Technologies: React.js, Node.js, Vite, PostgreSQL"
+    },
+    {
+      "kind": "job",
+      "text": "Web Developer - Responsive Business Website"
+    },
+    {
+      "kind": "text",
+      "text": "Casablanca | Aug - Sep 2024"
+    },
+    {
+      "kind": "bullet",
+      "text": "Developed a multilingual, responsive website."
+    },
+    {
+      "kind": "bullet",
+      "text": "Integrated analytics and social media tools."
+    },
+    {
+      "kind": "text",
+      "text": "Technologies: React.js, HTML, CSS, JavaScript"
+    },
+    {
+      "kind": "heading",
+      "text": "Education"
+    },
+    {
+      "kind": "text",
+      "text": "Cybersecurity & Cloud Computing - Global Business Studies, Dubai | 2022 - 2024"
+    },
+    {
+      "kind": "text",
+      "text": "Information Systems Engineering - International University of Casablanca | 2018 - 2020"
+    },
+    {
+      "kind": "heading",
+      "text": "Languages"
+    },
+    {
+      "kind": "text",
+      "text": "French: fluent"
+    },
+    {
+      "kind": "text",
+      "text": "English: fluent"
+    },
+    {
+      "kind": "text",
+      "text": "Arabic: native"
+    }
+  ],
+  "FR": [
+    {
+      "kind": "title",
+      "text": "Mohamed Amine Gharrab"
+    },
+    {
+      "kind": "text",
+      "text": "Développeur Full-Stack | Automatisation IA | E-commerce"
+    },
+    {
+      "kind": "heading",
+      "text": "Contact"
+    },
+    {
+      "kind": "text",
+      "text": "Casablanca, Maroc"
+    },
+    {
+      "kind": "text",
+      "text": "Email : contact.maminegh@gmail.com"
+    },
+    {
+      "kind": "text",
+      "text": "Téléphone : +212 6 44 58 92 07"
+    },
+    {
+      "kind": "text",
+      "text": "LinkedIn : linkedin.com/in/m-amine-gharrab"
+    },
+    {
+      "kind": "text",
+      "text": "GitHub : github.com/M-A-Gharr"
+    },
+    {
+      "kind": "text",
+      "text": "Portfolio : www.maminegh.com"
+    },
+    {
+      "kind": "heading",
+      "text": "Profil professionnel"
+    },
+    {
+      "kind": "text",
+      "text": "Développeur Full-Stack spécialisé dans les applications web, l'automatisation par l'IA, l'e-commerce et la transformation digitale. Conçoit des plateformes sur mesure, intègre des systèmes CRM et optimise les processus métier. Accompagne également les équipes dans l'adoption de l'IA générative (formation et Skills Claude)."
+    },
+    {
+      "kind": "heading",
+      "text": "Compétences"
+    },
+    {
+      "kind": "text",
+      "text": "Langages : JavaScript, TypeScript, Python, Java, C#, PHP, HTML, CSS"
+    },
+    {
+      "kind": "text",
+      "text": "Frameworks et outils : React.js, React Native, Expo, Node.js, ASP.NET, Vite"
+    },
+    {
+      "kind": "text",
+      "text": "E-commerce et CMS : PrestaShop, WordPress, Shopify"
+    },
+    {
+      "kind": "text",
+      "text": "Bases de données : PostgreSQL, MSSQL"
+    },
+    {
+      "kind": "text",
+      "text": "IA et automatisation : Claude (Skills, formation), Make, workflows d'automatisation, génération de contenu par IA"
+    },
+    {
+      "kind": "text",
+      "text": "Domaines : intégration CRM, Lead Intelligence, automatisation des processus métier"
+    },
+    {
+      "kind": "heading",
+      "text": "Expérience professionnelle"
+    },
+    {
+      "kind": "job",
+      "text": "Développeur Full-Stack et Solutions Digitales - SIMTIS"
+    },
+    {
+      "kind": "text",
+      "text": "Casablanca | 2026 - Présent"
+    },
+    {
+      "kind": "bullet",
+      "text": "Conçu et développé une plateforme de lead intelligence B2B (SLI) intégrée au CRM : identification des prospects et de leurs contacts, suivi de l'activité quotidienne des équipes commerciales."
+    },
+    {
+      "kind": "bullet",
+      "text": "Conçu et développé Simtis Studio, studio IA interne qui transforme des photos produit en visuels mannequin (OpenAI, FASHN AI) : file de génération partagée avec quotas par magasin, circuit de validation, fiches produits en 3 langues et interface en français, anglais et arabe."
+    },
+    {
+      "kind": "bullet",
+      "text": "Conçu un site vitrine export multilingue relié à un CRM de prospection B2B : recherche de prospects sur les réseaux sociaux, scoring par règles, détection des doublons, pipeline en 7 étapes et relances."
+    },
+    {
+      "kind": "bullet",
+      "text": "Piloté la formation des collaborateurs du groupe à l'IA (Claude) : sessions communes, ateliers par service et création de Skills personnalisés à partir du recueil des besoins de chaque département."
+    },
+    {
+      "kind": "bullet",
+      "text": "Développement et maintenance de sites e-commerce sous PrestaShop et WordPress : modules sur mesure, nouvelles fonctionnalités, mises à jour et support continu."
+    },
+    {
+      "kind": "bullet",
+      "text": "Développé plus de 20 modules PrestaShop sur mesure (upsell, récompenses panier, remises par palier, suivi d'affiliation, statistiques de ventes) et une synchronisation automatique du stock depuis l'ERP."
+    },
+    {
+      "kind": "bullet",
+      "text": "Migré une boutique de mode de WooCommerce vers PrestaShop 9 : catalogue, clients et historique des commandes, redirections 301, import rejouable et tests navigateur automatisés."
+    },
+    {
+      "kind": "bullet",
+      "text": "Pilotage de la refonte complète d'un site PrestaShop multilingue (nouveau thème et nouvelle expérience utilisateur, modules back-office sur mesure, maintenance quotidienne et sécurité) et de son SEO : de la 10e page de Google à la 1re page dans les 3 langues du site, avec des moyens limités."
+    },
+    {
+      "kind": "bullet",
+      "text": "Personnalisé des thèmes et des sites et amélioré l'expérience utilisateur (UX)."
+    },
+    {
+      "kind": "bullet",
+      "text": "Conçu des workflows d'automatisation IA pour la génération de contenu."
+    },
+    {
+      "kind": "bullet",
+      "text": "Participé à la création de la vidéo promotionnelle SIMTIS (script, structure, contenu de communication)."
+    },
+    {
+      "kind": "text",
+      "text": "Technologies : PrestaShop, PHP, WordPress, React, TanStack Start, Supabase, Python, OpenAI, FASHN AI, Make, Claude"
+    },
+    {
+      "kind": "job",
+      "text": "Full-Stack & Mobile Developer - Omnichannel E-commerce Platform"
+    },
+    {
+      "kind": "text",
+      "text": "Projet de marque confidentiel | Application mobile e-commerce et fidélité omnicanale"
+    },
+    {
+      "kind": "bullet",
+      "text": "Conception de l’architecture et développement iOS et Android avec React Native, Expo et TypeScript, en partageant les comptes clients et les commandes de la boutique PrestaShop."
+    },
+    {
+      "kind": "bullet",
+      "text": "Développement en PHP de modules PrestaShop sur mesure : API métier et fidélité avec points, historique, carte à code-barres et utilisation des points."
+    },
+    {
+      "kind": "bullet",
+      "text": "Intégration de la fidélité omnicanale via le système central préexistant du groupe, qui assure la liaison avec les caisses des magasins. Règles métier centralisées sans duplication dans l’application."
+    },
+    {
+      "kind": "bullet",
+      "text": "Intégration du paiement CMI et de la livraison Sendit, tests, débogage et préparation à la publication. Base technique réutilisable pour d’autres marques du groupe."
+    },
+    {
+      "kind": "text",
+      "text": "Statut : développement terminé, derniers tests avant publication. Notifications push en cours de développement."
+    },
+    {
+      "kind": "job",
+      "text": "Fondateur - M.A.G Store (boutique Shopify)"
+    },
+    {
+      "kind": "text",
+      "text": "Casablanca | Projet personnel"
+    },
+    {
+      "kind": "bullet",
+      "text": "Création, développement et maintenance d'une boutique Shopify dédiée à l'univers cocooning, avec livraison au Maroc et paiement à la livraison."
+    },
+    {
+      "kind": "bullet",
+      "text": "Travail sur l'identité visuelle de la marque (logo, positionnement)."
+    },
+    {
+      "kind": "text",
+      "text": "Technologies : Shopify"
+    },
+    {
+      "kind": "job",
+      "text": "Créateur - VR Showroom (plateforme immobilière immersive)"
+    },
+    {
+      "kind": "text",
+      "text": "Casablanca | Projet personnel"
+    },
+    {
+      "kind": "bullet",
+      "text": "Conception et développement d'un showroom immobilier immersif sur le web : catalogue de projets, plans interactifs, maquettes 3D, visites immersives et panoramas 360°."
+    },
+    {
+      "kind": "bullet",
+      "text": "Intégration d'un CRM : scoring et attribution automatiques des leads, pipeline commercial et statistiques sur les visites et les leads."
+    },
+    {
+      "kind": "text",
+      "text": "Technologies : React, Three.js, WebGL"
+    },
+    {
+      "kind": "job",
+      "text": "Développeur Full-Stack - Plateforme SaaS de gestion de stock"
+    },
+    {
+      "kind": "text",
+      "text": "Casablanca | Oct. - Déc. 2024"
+    },
+    {
+      "kind": "bullet",
+      "text": "Développé une plateforme de gestion des stocks, des commandes et des ventes."
+    },
+    {
+      "kind": "bullet",
+      "text": "Créé des tableaux de bord et des alertes automatisées."
+    },
+    {
+      "kind": "bullet",
+      "text": "Amélioré les processus métier grâce à l'automatisation."
+    },
+    {
+      "kind": "text",
+      "text": "Technologies : React.js, Node.js, Vite, PostgreSQL"
+    },
+    {
+      "kind": "job",
+      "text": "Développeur Web - Site vitrine multilingue responsive"
+    },
+    {
+      "kind": "text",
+      "text": "Casablanca | Août - Sept. 2024"
+    },
+    {
+      "kind": "bullet",
+      "text": "Développé un site web multilingue et responsive."
+    },
+    {
+      "kind": "bullet",
+      "text": "Intégré des outils d'analytique et de réseaux sociaux."
+    },
+    {
+      "kind": "text",
+      "text": "Technologies : React.js, HTML, CSS, JavaScript"
+    },
+    {
+      "kind": "heading",
+      "text": "Formation"
+    },
+    {
+      "kind": "text",
+      "text": "Cybersécurité et Cloud Computing - Global Business Studies, Dubaï | 2022 - 2024"
+    },
+    {
+      "kind": "text",
+      "text": "Ingénierie des systèmes d'information - Université Internationale de Casablanca | 2018 - 2020"
+    },
+    {
+      "kind": "heading",
+      "text": "Langues"
+    },
+    {
+      "kind": "text",
+      "text": "Français : courant"
+    },
+    {
+      "kind": "text",
+      "text": "Anglais : courant"
+    },
+    {
+      "kind": "text",
+      "text": "Arabe : langue maternelle"
+    }
+  ]
+}
