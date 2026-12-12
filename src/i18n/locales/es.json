@@ -246,7 +246,7 @@
       "6": "Integré la prospección asistida por IA, el seguimiento de clientes y los informes comerciales en un CRM de uso diario.",
       "8": "De la página 10 a la página 1 de Google en los tres idiomas. Sigo manteniendo y protegiendo la tienda cada día.",
       "11": "Imágenes con modelo, fieles a la marca, en pocos clics en lugar de una sesión de fotos, listas para la web, las redes y los catálogos de clientes.",
-      "12": "Colecciones en tres idiomas y un CRM para revisar candidatos y organizar las próximas acciones.",
+      "12": "Desarrollé un CRM con puntuación ajustable y costes por campaña, conectado por API a un sitio WordPress multilingüe.",
       "13": "Un cambio limpio: los totales de pedidos coinciden con el origen, todos los enlaces antiguos siguen funcionando y el equipo tiene guías de despliegue.",
       "14": "Un catálogo industrial en tres idiomas, gamas claras y un recorrido del producto a la solicitud de presupuesto.",
       "19": "Diseño de la arquitectura móvil, desarrollo de módulos PrestaShop a medida e integración de cuentas, pedidos y reglas de fidelidad en un ecosistema que conecta web, móvil y tiendas."
@@ -419,14 +419,18 @@
         ]
       },
       "12": {
-        "title": "Catálogo de exportación multilingüe y CRM de prospección",
-        "description": "Colecciones en tres idiomas y un CRM para revisar candidatos y organizar las próximas acciones.",
+        "title": "Prospección en redes sociales y CRM B2B internacional",
+        "description": "Desarrollé un CRM con puntuación ajustable y costes por campaña, conectado por API a un sitio WordPress multilingüe.",
         "technologies": [
+          "React",
+          "TypeScript",
+          "TanStack Start",
+          "Supabase",
+          "PostgreSQL",
+          "Vercel",
           "WordPress",
-          "CRM",
           "Apify",
-          "Puntuación de leads",
-          "Multilingüe / RTL"
+          "OpenAI"
         ],
         "features": [
           "Colecciones, historia, fabricación y presencia internacional",

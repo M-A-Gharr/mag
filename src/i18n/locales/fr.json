@@ -246,7 +246,7 @@
       "6": "J’ai relié la prospection assistée par IA, le suivi client et les indicateurs commerciaux dans un CRM utilisé au quotidien.",
       "8": "J’ai développé plus de 20 modules et automatisé la mise à jour des stocks depuis l’ERP. Le site est passé de la page 10 à la page 1 de Google dans ses trois langues.",
       "11": "J’ai intégré OpenAI et FASHN AI dans un studio où chaque boutique peut produire des visuels, contrôler son quota et faire valider les images avant publication.",
-      "12": "J’ai relié le catalogue WordPress au CRM pour que les équipes puissent examiner les demandes du site, repérer les doublons et planifier les relances.",
+      "12": "J’ai conçu et développé seul un CRM de prospection sociale, puis un site WordPress multilingue qui lui transmet les demandes des acheteurs par API.",
       "13": "Une bascule propre : les totaux des commandes correspondent à la source, chaque ancien lien fonctionne toujours, et l'équipe dispose de guides de déploiement.",
       "14": "J’ai structuré les gammes et les fiches produit pour guider les acheteurs vers une demande de devis en français, anglais ou espagnol.",
       "19": "Conception de l’architecture mobile, développement des modules PrestaShop sur mesure et intégration des comptes, commandes et règles de fidélité dans un écosystème reliant web, mobile et magasins."
@@ -419,14 +419,18 @@
         ]
       },
       "12": {
-        "title": "Catalogue export multilingue et CRM de prospection",
-        "description": "J’ai relié le catalogue WordPress au CRM pour que les équipes puissent examiner les demandes du site, repérer les doublons et planifier les relances.",
+        "title": "Prospection sur les réseaux sociaux et CRM B2B international",
+        "description": "J’ai conçu et développé seul un CRM de prospection sociale, puis un site WordPress multilingue qui lui transmet les demandes des acheteurs par API.",
         "technologies": [
+          "React",
+          "TypeScript",
+          "TanStack Start",
+          "Supabase",
+          "PostgreSQL",
+          "Vercel",
           "WordPress",
-          "CRM",
           "Apify",
-          "Scoring de leads",
-          "Multilingue / RTL"
+          "OpenAI"
         ],
         "features": [
           "Collections, histoire, savoir-faire et présence internationale",

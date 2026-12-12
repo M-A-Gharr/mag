@@ -246,7 +246,7 @@
       "6": "I combined AI-assisted prospecting, customer follow-up and sales reporting in a CRM used daily.",
       "8": "I developed over 20 modules and automated ERP stock updates. The store moved from page 10 to page 1 of Google in all three languages.",
       "11": "I integrated OpenAI and FASHN AI into a studio where stores generate images, track quotas and submit visuals for approval before publication.",
-      "12": "I connected the WordPress catalogue to a CRM so teams can review website enquiries, spot duplicates and schedule follow-ups.",
+      "12": "I independently built a social prospecting CRM, then a multilingual WordPress site that sends buyer enquiries to the CRM via an API.",
       "13": "A clean switch: order totals match the source, every old link still works, and the team has deployment guides.",
       "14": "I structured product ranges and specifications so buyers can request quotes in French, English or Spanish.",
       "19": "Mobile architecture design, custom PrestaShop module development and integration of accounts, orders and loyalty rules across an ecosystem connecting web, mobile and stores."
@@ -419,14 +419,18 @@
         ]
       },
       "12": {
-        "title": "Multilingual export catalogue and prospecting CRM",
-        "description": "I connected the WordPress catalogue to a CRM so teams can review website enquiries, spot duplicates and schedule follow-ups.",
+        "title": "Social prospecting and international B2B CRM",
+        "description": "I independently built a social prospecting CRM, then a multilingual WordPress site that sends buyer enquiries to the CRM via an API.",
         "technologies": [
+          "React",
+          "TypeScript",
+          "TanStack Start",
+          "Supabase",
+          "PostgreSQL",
+          "Vercel",
           "WordPress",
-          "CRM",
           "Apify",
-          "Lead scoring",
-          "Multilingual / RTL"
+          "OpenAI"
         ],
         "features": [
           "Collections, history, manufacturing expertise and international presence",

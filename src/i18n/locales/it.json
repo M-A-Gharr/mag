@@ -246,7 +246,7 @@
       "6": "Ho integrato ricerca con IA, gestione clienti e report commerciali in un CRM utilizzato ogni giorno.",
       "8": "Dalla pagina 10 alla pagina 1 di Google in tutte e tre le lingue. Mi occupo ancora ogni giorno della manutenzione e della sicurezza del negozio.",
       "11": "Immagini indossate, fedeli al marchio, in pochi clic invece di un servizio fotografico, pronte per il sito, i social e i cataloghi clienti.",
-      "12": "Collezioni in tre lingue e un CRM per esaminare i candidati e organizzare le prossime azioni.",
+      "12": "Ho sviluppato un CRM con punteggi configurabili e costi per campagna, collegato via API a un sito WordPress multilingue.",
       "13": "Un passaggio pulito: i totali degli ordini corrispondono alla fonte, ogni vecchio link funziona ancora e il team ha le guide di deploy.",
       "14": "Catalogo industriale in tre lingue, gamme chiare e percorso dal prodotto alla richiesta di preventivo.",
       "19": "Progettazione dell’architettura mobile, sviluppo di moduli PrestaShop su misura e integrazione di account, ordini e regole di fedeltà in un ecosistema che collega web, mobile e negozi."
@@ -419,14 +419,18 @@
         ]
       },
       "12": {
-        "title": "Catalogo export multilingue e CRM di prospezione",
-        "description": "Collezioni in tre lingue e un CRM per esaminare i candidati e organizzare le prossime azioni.",
+        "title": "Prospezione sui social e CRM B2B internazionale",
+        "description": "Ho sviluppato un CRM con punteggi configurabili e costi per campagna, collegato via API a un sito WordPress multilingue.",
         "technologies": [
+          "React",
+          "TypeScript",
+          "TanStack Start",
+          "Supabase",
+          "PostgreSQL",
+          "Vercel",
           "WordPress",
-          "CRM",
           "Apify",
-          "Lead scoring",
-          "Multilingue / RTL"
+          "OpenAI"
         ],
         "features": [
           "Collezioni, storia, produzione e presenza internazionale",
