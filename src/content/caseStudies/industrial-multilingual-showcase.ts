@@ -2,6 +2,7 @@
 import type { CaseStudy } from './types';
 
 const study: CaseStudy = {
+  professionalRole: 'Web Developer - Multilingual Industrial Catalogue',
   "slug": "industrial-multilingual-showcase",
   "projectId": 14,
   "published": "2026-11-28",
@@ -19,7 +20,8 @@ const study: CaseStudy = {
   },
   "text": {
     "fr": {
-      "title": "Un site industriel, du catalogue au devis",
+      title: "Site vitrine industriel multilingue et demandes de devis",
+      resultHeading: 'Résultats et valeur métier',
       "metaTitle": "Site vitrine industriel multilingue · Étude de cas",
       "metaDescription": "Refonte WordPress pour un fabricant de non-tissés : gammes, catalogue, personnalisation et demandes de devis en français, anglais et espagnol.",
       "sector": "Industrie textile · B2B",
@@ -51,6 +53,29 @@ const study: CaseStudy = {
         ]
       },
       "sections": [
+        {
+          "heading": "Mes contributions",
+          "contributions": {
+            "headers": [
+              "Domaine",
+              "Réalisation"
+            ],
+            "rows": [
+              [
+                "Catalogue",
+                "Organisation des sacs personnalisés et des rouleaux de non-tissé PP par gamme et par usage."
+              ],
+              [
+                "Devis",
+                "Conception du parcours entre les options de personnalisation, la fiche produit et le formulaire."
+              ],
+              [
+                "International",
+                "Mise en production du site WordPress en français, anglais et espagnol sur mobile et ordinateur."
+              ]
+            ]
+          }
+        },
         {
           "heading": "Le besoin",
           "paragraphs": [
@@ -94,7 +119,8 @@ const study: CaseStudy = {
       "delivery": "Conception, développement et mise en production, de bout en bout."
     },
     "en": {
-      "title": "An industrial website, from catalogue to quote",
+      title: "Multilingual industrial catalogue and quote requests",
+      resultHeading: 'Results and business value',
       "metaTitle": "Multilingual industrial website · Case study",
       "metaDescription": "A WordPress redesign for a nonwoven manufacturer: product ranges, catalogue, customisation and quote requests in French, English and Spanish.",
       "sector": "Textile manufacturing · B2B",
@@ -126,6 +152,29 @@ const study: CaseStudy = {
         ]
       },
       "sections": [
+        {
+          "heading": "My contributions",
+          "contributions": {
+            "headers": [
+              "Area",
+              "What I built"
+            ],
+            "rows": [
+              [
+                "Catalogue",
+                "Organized custom bags and nonwoven PP rolls by range and use."
+              ],
+              [
+                "Quotes",
+                "Connected customization options and product pages to the quote form."
+              ],
+              [
+                "Markets",
+                "Launched the responsive WordPress site in French, English and Spanish."
+              ]
+            ]
+          }
+        },
         {
           "heading": "The need",
           "paragraphs": [
@@ -169,7 +218,8 @@ const study: CaseStudy = {
       "delivery": "End-to-end design, development and production deployment."
     },
     "ar": {
-      "title": "موقع صناعي، من الكتالوج إلى طلب السعر",
+      title: "كتالوج صناعي متعدد اللغات وطلبات عروض الأسعار",
+      resultHeading: 'النتائج والقيمة التجارية',
       "metaTitle": "موقع صناعي متعدد اللغات · دراسة حالة",
       "metaDescription": "إعادة تصميم موقع WordPress لمصنّع أقمشة غير منسوجة: مجموعات المنتجات والكتالوج والتخصيص وطلبات الأسعار بالفرنسية والإنجليزية والإسبانية.",
       "sector": "صناعة النسيج · أعمال بين الشركات",
@@ -201,6 +251,29 @@ const study: CaseStudy = {
         ]
       },
       "sections": [
+        {
+          "heading": "مساهماتي",
+          "contributions": {
+            "headers": [
+              "المجال",
+              "ما أنجزته"
+            ],
+            "rows": [
+              [
+                "الكتالوج",
+                "نظمت الأكياس المخصصة ولفائف القماش غير المنسوج حسب الفئة والاستخدام."
+              ],
+              [
+                "عروض الأسعار",
+                "ربطت خيارات التخصيص وصفحات المنتجات بنموذج طلب السعر."
+              ],
+              [
+                "الأسواق",
+                "أطلقت موقع WordPress بالفرنسية والإنجليزية والإسبانية للجوال والحاسوب."
+              ]
+            ]
+          }
+        },
         {
           "heading": "الحاجة",
           "paragraphs": [

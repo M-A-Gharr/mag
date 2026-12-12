@@ -243,7 +243,7 @@
       "ai": "IA"
     },
     "featuredSummaries": {
-      "6": "Calificación asistida por IA, carteras de exportación y mercado local, pipeline y seguimientos en una aplicación.",
+      "6": "Integré la prospección asistida por IA, el seguimiento de clientes y los informes comerciales en un CRM de uso diario.",
       "8": "De la página 10 a la página 1 de Google en los tres idiomas. Sigo manteniendo y protegiendo la tienda cada día.",
       "11": "Imágenes con modelo, fieles a la marca, en pocos clics en lugar de una sesión de fotos, listas para la web, las redes y los catálogos de clientes.",
       "12": "Colecciones en tres idiomas y un CRM para revisar candidatos y organizar las próximas acciones.",
@@ -309,14 +309,17 @@
         }
       },
       "6": {
-        "title": "Plataforma de prospección con IA y CRM B2B",
-        "description": "Calificación asistida por IA, carteras de exportación y mercado local, pipeline y seguimientos en una aplicación.",
+        "title": "Prospección internacional, CRM B2B y gestión comercial",
+        "description": "Integré la prospección asistida por IA, el seguimiento de clientes y los informes comerciales en un CRM de uso diario.",
         "technologies": [
           "React",
+          "TypeScript",
           "TanStack Start",
           "Supabase",
+          "PostgreSQL",
           "Vercel",
-          "OpenAI",
+          "GPT-4",
+          "TailorData",
           "Hunter.io"
         ],
         "features": [
@@ -345,7 +348,7 @@
         ]
       },
       "8": {
-        "title": "Rediseño e-commerce, SEO y módulos PrestaShop a medida",
+        "title": "Rediseño PrestaShop, inventario ERP y SEO multilingüe",
         "description": "Una marca de chales y pañuelos con su propia red de tiendas tenía una tienda online que poca gente encontraba, sin conexión con el stock de sus locales. La rehíce en francés, inglés y árabe, desarrollé más de 20 módulos a medida, la conecté al stock de las tiendas y rehíce el SEO. Pasó de la página 10 a la página 1 de Google en los tres idiomas, y sigo ocupándome de ella cada día.",
         "technologies": [
           "PrestaShop",
@@ -397,7 +400,7 @@
         ]
       },
       "11": {
-        "title": "Simtis Studio - imágenes de moda con IA",
+        "title": "Plataforma de IA para crear contenidos y catálogos comerciales",
         "description": "Antes de esta herramienta, mostrar un chal nuevo puesto en una modelo exigía una sesión de fotos. Ahora una tienda sube una foto del producto y obtiene en pocos clics imágenes con modelo para la web, las redes sociales y los catálogos de clientes. Desarrollado internamente en SIMTIS.",
         "technologies": [
           "OpenAI",
@@ -416,7 +419,7 @@
         ]
       },
       "12": {
-        "title": "Sitio internacional de presentación y CRM B2B",
+        "title": "Catálogo de exportación multilingüe y CRM de prospección",
         "description": "Colecciones en tres idiomas y un CRM para revisar candidatos y organizar las próximas acciones.",
         "technologies": [
           "WordPress",
@@ -456,7 +459,7 @@
         ]
       },
       "14": {
-        "title": "Sitio industrial multilingüe",
+        "title": "Catálogo industrial multilingüe y solicitudes de presupuesto",
         "description": "Un catálogo industrial en tres idiomas, gamas claras y un recorrido del producto a la solicitud de presupuesto.",
         "technologies": [
           "WordPress"

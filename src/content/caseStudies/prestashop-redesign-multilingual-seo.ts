@@ -4,6 +4,7 @@
 import type { CaseStudy } from './types';
 
 const study: CaseStudy = {
+  professionalRole: 'E-commerce Developer - PrestaShop, ERP & Multilingual SEO',
   slug: 'prestashop-redesign-multilingual-seo',
   projectId: 8,
   published: '2026-11-10',
@@ -17,7 +18,8 @@ const study: CaseStudy = {
   },
   text: {
     fr: {
-      title: 'Refonte, SEO multilingue et modules sur mesure pour une boutique PrestaShop',
+      title: "Refonte PrestaShop, stocks ERP et SEO multilingue",
+      resultHeading: 'Résultats et valeur métier',
       metaTitle: 'Refonte PrestaShop multilingue : de la page 10 à la page 1',
       metaDescription:
         'Refonte d’une boutique PrestaShop en trois langues : plus de 20 modules sur mesure, stock relié aux magasins, et de la page 10 à la page 1 de Google.',
@@ -50,6 +52,29 @@ const study: CaseStudy = {
         ]
       },
       sections: [
+        {
+          "heading": "Mes contributions",
+          "contributions": {
+            "headers": [
+              "Domaine",
+              "Réalisation"
+            ],
+            "rows": [
+              [
+                "Boutique",
+                "Refonte du thème et développement de plus de 20 modules PrestaShop en PHP."
+              ],
+              [
+                "Stocks",
+                "Import des stocks ERP par CSV deux fois par jour et affichage de la disponibilité en magasin."
+              ],
+              [
+                "Visibilité",
+                "Optimisation du référencement dans les trois langues et maintenance quotidienne."
+              ]
+            ]
+          }
+        },
         {
           heading: 'Le contexte',
           paragraphs: [
@@ -108,7 +133,8 @@ const study: CaseStudy = {
         "La boutique est désormais visible sur Google dans ses trois langues, elle reflète le stock réel des magasins et dispose d'outils de vente conçus pour elle. L'équipe suit ses ventes par canal, et la boutique est maintenue et sécurisée au quotidien.",
     },
     en: {
-      title: 'Redesign, multilingual SEO and custom modules for a PrestaShop store',
+      title: "PrestaShop redesign, ERP inventory and multilingual SEO",
+      resultHeading: 'Results and business value',
       metaTitle: 'Multilingual PrestaShop redesign: from page 10 to page 1',
       metaDescription:
         'A three-language PrestaShop redesign: 20+ custom modules, stock connected to the physical stores, and from page 10 to page 1 of Google.',
@@ -141,6 +167,29 @@ const study: CaseStudy = {
         ]
       },
       sections: [
+        {
+          "heading": "My contributions",
+          "contributions": {
+            "headers": [
+              "Area",
+              "What I built"
+            ],
+            "rows": [
+              [
+                "Store",
+                "Redesigned the theme and developed over 20 custom PHP modules for PrestaShop."
+              ],
+              [
+                "Inventory",
+                "Imported ERP stock twice daily via CSV and displayed store availability."
+              ],
+              [
+                "Search",
+                "Optimized multilingual SEO and maintained the store daily."
+              ]
+            ]
+          }
+        },
         {
           heading: 'The context',
           paragraphs: [
@@ -199,7 +248,8 @@ const study: CaseStudy = {
         'The shop is now visible on Google in its three languages, reflects the stores’ real stock and has sales tools built for it. The team follows its sales by channel, and the shop is maintained and secured every day.',
     },
     ar: {
-      title: 'إعادة تصميم وتحسين SEO متعدد اللغات ووحدات مخصصة لمتجر PrestaShop',
+      title: "تجديد متجر PrestaShop وربط مخزون ERP وتحسين البحث بعدة لغات",
+      resultHeading: 'النتائج والقيمة التجارية',
       metaTitle: 'إعادة تصميم PrestaShop متعدد اللغات: من الصفحة 10 إلى الأولى',
       metaDescription:
         'إعادة تصميم متجر PrestaShop بثلاث لغات: أكثر من 20 وحدة مخصصة، ومخزون مرتبط بالمتاجر، ومن الصفحة 10 إلى الصفحة 1 في Google.',
@@ -232,6 +282,29 @@ const study: CaseStudy = {
         ]
       },
       sections: [
+        {
+          "heading": "مساهماتي",
+          "contributions": {
+            "headers": [
+              "المجال",
+              "ما أنجزته"
+            ],
+            "rows": [
+              [
+                "المتجر",
+                "أعدت تصميم القالب وطورت أكثر من 20 وحدة بلغة PHP على PrestaShop."
+              ],
+              [
+                "المخزون",
+                "استوردت بيانات ERP مرتين يومياً عبر CSV وعرضت التوفر في المتاجر."
+              ],
+              [
+                "البحث",
+                "حسنت الظهور في البحث بثلاث لغات وتوليت الصيانة اليومية."
+              ]
+            ]
+          }
+        },
         {
           heading: 'السياق',
           paragraphs: [

@@ -1,8 +1,8 @@
-// Case study: Simtis Studio, the in-house AI studio for model shots. No store, person or
-// internal figure is named.
+// Case study: Simtis Studio, the in-house AI studio for model shots. Store and user identities remain private.
 import type { CaseStudy } from './types';
 
 const study: CaseStudy = {
+  professionalRole: 'AI Application Developer - Fashion Visual Studio',
   slug: 'ai-fashion-visuals-studio',
   projectId: 11,
   published: '2026-11-10',
@@ -16,13 +16,13 @@ const study: CaseStudy = {
   },
   text: {
     fr: {
-      title: "Simtis Studio : des visuels portés par mannequin, créés par IA à partir d'une photo produit",
+      title: "Plateforme IA de création de contenus et de catalogues commerciaux",
+      resultHeading: 'Résultats et valeur métier',
       metaTitle: 'Studio IA de visuels mode et fiches produit',
       metaDescription:
         "Un studio IA interne qui transforme la photo d'un châle en visuels portés par mannequin, avec validation, quotas par magasin et fiches produit en trois langues.",
       sector: 'Mode & retail · IA générative',
-      lead:
-        "Pour montrer un nouveau châle porté, un groupe de magasins devait organiser une séance photo. J'ai conçu un studio interne qui produit ces visuels en quelques clics, à partir d'une simple photo du produit, sans perdre le contrôle de l'image de marque.",
+      lead: "J’ai conçu et développé seul deux outils en production, un module PrestaShop et une application interne pour les magasins. Les équipes peuvent créer des images, des vidéos et des catalogues PDF à partir des produits.",
       brief: {
         mission: "Conception et développement d'un studio IA interne, de la génération d'images à la fiche produit",
         result: "Des visuels portés en quelques clics au lieu d'une séance photo",
@@ -32,7 +32,7 @@ const study: CaseStudy = {
         "groups": [
           {
             "heading": "Stack utilisée",
-            "text": "OpenAI, FASHN AI, IA générative, Accès par rôle, FR / EN / AR (RTL)"
+            "text": "React, Node.js, PrestaShop, OpenAI, FASHN AI, IA générative, Accès par rôle, FR / EN / AR (RTL)"
           },
           {
             "heading": "Architecture et fonctionnement",
@@ -49,6 +49,39 @@ const study: CaseStudy = {
         ]
       },
       sections: [
+        {
+          "heading": "Du premier prototype aux outils en production",
+          "paragraphs": [
+            "Après un shooting, les photos arrivaient parfois une semaine plus tard, voire davantage. Les formats et les fonds variaient, puis il fallait encore associer chaque image au bon produit. J’ai donc créé trois scénarios Make avec Airtable et FASHN AI, avec validation par email après chaque génération.",
+            "Dans le back-office PrestaShop, l’utilisateur recherche une référence, compare les aperçus et choisit la photo source. Le module appelle directement les API IA et associe le visuel validé au produit. L’historique par utilisateur et par référence aide à éviter les doublons.",
+            "Pour rendre ce travail accessible aux responsables de magasin, j’ai développé une application React et Node.js avec stockage interne sur fichiers. Des modèles de consignes permettent de produire des visuels de vitrine ou des compositions à une, deux ou quatre vues.",
+            "FASHN AI et OpenAI génèrent les images. FASHN AI produit aussi les vidéos et OpenAI traduit les informations sur les produits, les marques et les catégories.",
+            "Les équipes peuvent partager un catalogue PDF par catégorie avec la présentation et les coordonnées de la marque, ou un catalogue par produit qui regroupe les coloris et leurs caractéristiques communes. L’application génère le PDF automatiquement et adapte la mise en page au nombre de produits et de variantes."
+          ]
+        },
+        {
+          "heading": "Mes contributions",
+          "contributions": {
+            "headers": [
+              "Domaine",
+              "Réalisation"
+            ],
+            "rows": [
+              [
+                "Production",
+                "Intégration d’OpenAI et de FASHN AI pour créer des visuels portés à partir des photos produit."
+              ],
+              [
+                "Gestion des boutiques",
+                "File de génération partagée, quotas par boutique et accès par rôle."
+              ],
+              [
+                "Publication",
+                "Validation humaine des images et export des fiches en trois langues."
+              ]
+            ]
+          }
+        },
         {
           heading: 'Le contexte',
           paragraphs: [
@@ -107,16 +140,16 @@ const study: CaseStudy = {
         },
       ],
       result:
-        "Les magasins obtiennent en quelques clics des visuels portés, fidèles au produit et à la marque, au lieu d'attendre une séance photo. Chaque image est validée avant d'être publiée, les coûts restent sous contrôle grâce aux quotas, et le catalogue se complète au fil de l'eau, avec des fiches prêtes à partager en trois langues.",
+        "Dans PrestaShop, il faut environ deux minutes pour sélectionner la photo source, générer le visuel, le valider et l’associer à la fiche produit. Le coût de génération varie de 0,10 à 0,50 USD par image selon la résolution et la qualité choisies.",
     },
     en: {
-      title: 'Simtis Studio: AI-generated model shots from a single product photo',
+      title: "AI platform for product content and sales catalogues",
+      resultHeading: 'Results and business value',
       metaTitle: 'AI fashion visuals studio and product listings',
       metaDescription:
         'An in-house AI studio that turns a photo of a shawl into model shots, with an approval step, quotas per store and product sheets in three languages.',
       sector: 'Fashion retail · Generative AI',
-      lead:
-        'To show a new shawl being worn, a group of stores had to organise a photo shoot. I designed an in-house studio that produces these shots in a few clicks from a simple product photo, without losing control of the brand image.',
+      lead: "I independently designed and built two production tools, a PrestaShop module and an internal store application for creating product imagery, videos and PDF catalogues.",
       brief: {
         mission: 'Design and development of an in-house AI studio, from image generation to the product sheet',
         result: 'Model shots in a few clicks instead of a photo shoot',
@@ -126,7 +159,7 @@ const study: CaseStudy = {
         "groups": [
           {
             "heading": "Technology stack",
-            "text": "OpenAI, FASHN AI, Generative AI, Role-based access, FR / EN / AR (RTL)"
+            "text": "React, Node.js, PrestaShop, OpenAI, FASHN AI, Generative AI, Role-based access, FR / EN / AR (RTL)"
           },
           {
             "heading": "Architecture and workflows",
@@ -143,6 +176,39 @@ const study: CaseStudy = {
         ]
       },
       sections: [
+        {
+          "heading": "From prototype to production",
+          "paragraphs": [
+            "Agency photos could take a week or more to arrive after a shoot. Formats and backgrounds varied, and staff still had to match images to products. I built three Make scenarios with Airtable, FASHN AI and email approval after each generation.",
+            "In PrestaShop, users look up a reference, compare previews and select a source photo. The module calls AI APIs directly and assigns approved images to the product. A history by user and reference helps prevent duplicate work.",
+            "I built a React and Node.js application with internal file storage for store managers. Prompt templates cover storefront images and single, double or four-view layouts.",
+            "FASHN AI and OpenAI generate images. FASHN AI also creates videos, while OpenAI translates product, brand and category information.",
+            "Teams can share PDF catalogues by category with a brand introduction and contact details, or show colour variants alongside shared specifications in a single-product catalogue. The application generates the PDF automatically and adjusts the layout to the number of products and variants."
+          ]
+        },
+        {
+          "heading": "My contributions",
+          "contributions": {
+            "headers": [
+              "Area",
+              "What I built"
+            ],
+            "rows": [
+              [
+                "Generation",
+                "Integrated OpenAI and FASHN AI to create model images from product photos."
+              ],
+              [
+                "Store access",
+                "Built a shared queue with store quotas and role-based access."
+              ],
+              [
+                "Publishing",
+                "Added human review and trilingual product sheet exports."
+              ]
+            ]
+          }
+        },
         {
           heading: 'The context',
           paragraphs: [
@@ -199,16 +265,16 @@ const study: CaseStudy = {
         },
       ],
       result:
-        'Stores get model shots in a few clicks, faithful to the product and the brand, instead of waiting for a photo shoot. Every image is approved before it is published, quotas keep costs under control, and the catalogue fills up as they go, with sheets ready to share in three languages.',
+        "In PrestaShop, selecting the source photo, generating the image, approving it and assigning it to the product takes about two minutes in total. Generation costs range from USD 0.10 to USD 0.50 per image depending on resolution and quality.",
     },
     ar: {
-      title: 'Simtis Studio: صور ملبوسة على عارضات يُنشئها الذكاء الاصطناعي من صورة منتج واحدة',
+      title: "منصة ذكاء اصطناعي لإنشاء محتوى المنتجات والكتالوجات التجارية",
+      resultHeading: 'النتائج والقيمة التجارية',
       metaTitle: 'استوديو ذكاء اصطناعي لصور الأزياء وبطاقات المنتجات',
       metaDescription:
         'استوديو ذكاء اصطناعي داخلي يحوّل صورة شال إلى صور ملبوسة على عارضات، مع خطوة موافقة وحصص لكل متجر وبطاقات منتجات بثلاث لغات.',
       sector: 'الأزياء والتجزئة · الذكاء الاصطناعي التوليدي',
-      lead:
-        'لعرض شال جديد ملبوساً، كان على مجموعة من المتاجر تنظيم جلسة تصوير. صمّمت استوديو داخلياً ينتج هذه الصور ببضع نقرات انطلاقاً من صورة بسيطة للمنتج، دون فقدان السيطرة على صورة العلامة.',
+      lead: "صممت وطورت بمفردي أداتين مستخدمتين فعلياً، وحدة PrestaShop وتطبيقاً داخلياً للمتاجر لإنتاج الصور والفيديو والكتالوجات بصيغة PDF.",
       brief: {
         mission: 'تصميم وتطوير استوديو ذكاء اصطناعي داخلي، من توليد الصور إلى بطاقة المنتج',
         result: 'صور ملبوسة ببضع نقرات بدل جلسة تصوير',
@@ -218,7 +284,7 @@ const study: CaseStudy = {
         "groups": [
           {
             "heading": "التقنيات المستخدمة",
-            "text": "OpenAI, FASHN AI, الذكاء الاصطناعي التوليدي, صلاحيات حسب الدور, FR / EN / AR (RTL)"
+            "text": "React, Node.js, PrestaShop, OpenAI, FASHN AI, الذكاء الاصطناعي التوليدي, صلاحيات حسب الدور, FR / EN / AR (RTL)"
           },
           {
             "heading": "البنية ومسارات العمل",
@@ -235,6 +301,39 @@ const study: CaseStudy = {
         ]
       },
       sections: [
+        {
+          "heading": "من النموذج الأولي إلى الاستخدام الفعلي",
+          "paragraphs": [
+            "كان تسليم الصور يستغرق أسبوعاً أو أكثر بعد التصوير، مع اختلاف الخلفيات والمقاسات والحاجة إلى ربط الصور بالمنتجات. أنشأت ثلاثة سيناريوهات على Make باستخدام Airtable وFASHN AI مع اعتماد النتائج عبر البريد الإلكتروني.",
+            "يبحث المستخدم في PrestaShop عن مرجع المنتج ويختار الصورة من المعاينات. تتصل الوحدة مباشرة بواجهات الذكاء الاصطناعي وتربط الصورة المعتمدة بالمنتج. يساعد سجل المستخدمين والمراجع على تجنب التكرار.",
+            "طورت تطبيقاً لمديري المتاجر باستخدام React وNode.js مع تخزين داخلي في ملفات. توفر قوالب التعليمات صوراً للواجهة وعروضاً بمنظور واحد أو اثنين أو أربعة.",
+            "تنتج FASHN AI وOpenAI الصور، وتنتج FASHN AI الفيديو، بينما تترجم OpenAI معلومات المنتجات والعلامات والفئات.",
+            "يمكن مشاركة كتالوج PDF لفئة مع تعريف بالعلامة وبيانات الاتصال، أو كتالوج لمنتج يجمع الألوان والمواصفات المشتركة. ينشئ التطبيق ملف PDF تلقائياً ويضبط تخطيط الصفحات وفق عدد المنتجات والمتغيرات."
+          ]
+        },
+        {
+          "heading": "مساهماتي",
+          "contributions": {
+            "headers": [
+              "المجال",
+              "ما أنجزته"
+            ],
+            "rows": [
+              [
+                "الإنتاج",
+                "دمجت OpenAI وFASHN AI لإنشاء صور تعرض المنتجات على عارضات."
+              ],
+              [
+                "المتاجر",
+                "طورت قائمة انتظار مشتركة وحصصاً لكل متجر وصلاحيات حسب الدور."
+              ],
+              [
+                "النشر",
+                "أضفت مراجعة بشرية وتصدير بطاقات المنتجات بثلاث لغات."
+              ]
+            ]
+          }
+        },
         {
           heading: 'السياق',
           paragraphs: [
@@ -291,7 +390,7 @@ const study: CaseStudy = {
         },
       ],
       result:
-        'تحصل المتاجر ببضع نقرات على صور ملبوسة وفية للمنتج وللعلامة، بدل انتظار جلسة تصوير. تُعتمد كل صورة قبل نشرها، وتبقى التكاليف تحت السيطرة بفضل الحصص، ويكتمل الكتالوج تدريجياً ببطاقات جاهزة للمشاركة بثلاث لغات.',
+        "يستغرق اختيار الصورة الأصلية وتوليد الصورة الجديدة واعتمادها وربطها بالمنتج في PrestaShop نحو دقيقتين إجمالاً. وتتراوح تكلفة توليد الصورة الواحدة بين 0.10 و0.50 دولار أمريكي حسب الدقة والجودة.",
     },
   },
 };

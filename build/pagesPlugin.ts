@@ -196,7 +196,8 @@ const articleHtml = (
   const role = t.delivery ? `<p class="mt-3 text-sm leading-relaxed text-muted-foreground"><strong class="font-semibold text-foreground">${esc(l.caseStudyPage.role)} : </strong>${esc(t.delivery)}</p>` : '';
   const highlights = t.highlights ? `<ul class="mt-5 grid gap-3 sm:grid-cols-3" aria-label="${esc(l.caseStudyPage.highlights)}">${t.highlights.map((item) => `<li class="rounded-xl border border-border bg-secondary/20 p-4 text-sm leading-relaxed">${esc(item)}</li>`).join('')}</ul>` : '';
   const status = t.status ? `<p class="mt-4 rounded-lg border border-border bg-secondary/20 px-4 py-3 text-sm text-muted-foreground">${esc(t.status)}</p>` : '';
-  const media = status + role + video + highlights;
+  const professionalRole = study.professionalRole ? `<p lang="en" dir="ltr" class="mt-4 text-sm font-semibold text-[#483dfb] dark:text-[#9b87f5]">${esc(study.professionalRole)}</p>` : '';
+  const media = professionalRole + status + role + video + highlights;
   const parts = [
     breadcrumb([
       { label: l.caseStudyPage.home, href: pathFor(lng) },
@@ -230,6 +231,7 @@ const articleHtml = (
   if (study.secondaryVideo && t.secondaryVideoTitle) {
     parts.push(`<h2>${esc(t.secondaryVideoTitle)}</h2>`, videoFigure(study.secondaryVideo, t.secondaryVideoTitle, l));
   }
+  if (t.resultHeading) parts.push(`<h2>${esc(t.resultHeading)}</h2>`);
   parts.push(`<p>${esc(t.result)}</p>`);
   const services = SERVICES.filter((service) => service.caseStudies.includes(slug));
   parts.push(`<nav><h2>${esc(conversionCopy[lng].related)}</h2><ul>${services.map((service) => `<li><a href="${servicePath(lng, service.slug)}">${esc(service.text[lng].title)}</a></li>`).join('')}</ul></nav>`);

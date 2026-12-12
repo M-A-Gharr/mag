@@ -86,15 +86,19 @@
     },
     {
       "kind": "bullet",
-      "text": "Designed and built a B2B lead intelligence platform (SLI) integrated with the CRM: prospect and contact identification, plus tracking of the sales teams' daily activity."
+      "text": "Full-Stack Developer & Product Owner - AI-Powered Sales Intelligence & CRM | Proposed the project to the managing director and independently built the CRM with React, TypeScript and PostgreSQL. Integrated GPT-4 qualification, contact verification, role-based reporting and an API used by the reporting team for Power BI."
     },
     {
       "kind": "bullet",
-      "text": "Built Simtis Studio, an in-house AI studio that turns product photos into model visuals (OpenAI, FASHN AI): shared generation queue with store quotas, approval workflow, product sheets in 3 languages and a French / English / Arabic interface."
+      "text": "AI Application Developer | Independently designed and built a PrestaShop module and a React and Node.js app with OpenAI and FASHN AI. The workflow takes about two minutes from photo selection to approved image assignment. Automated PDF catalogue layouts adapt to product and variant counts."
     },
     {
       "kind": "bullet",
-      "text": "Built a multilingual export showcase website connected to a B2B prospecting CRM: prospect search on social networks, rule-based scoring, duplicate detection, a 7-stage pipeline and follow-ups."
+      "text": "Full-Stack Developer - Export Website & B2B CRM | Built a multilingual export showcase website connected to a B2B prospecting CRM: prospect search on social networks, rule-based scoring, duplicate detection, a 7-stage pipeline and follow-ups."
+    },
+    {
+      "kind": "bullet",
+      "text": "Web Developer - Industrial Website | Designed and launched a trilingual WordPress site for custom bags and nonwoven PP rolls, guiding buyers from product specifications to quote requests."
     },
     {
       "kind": "bullet",
@@ -114,7 +118,7 @@
     },
     {
       "kind": "bullet",
-      "text": "Led the complete redesign of a multilingual PrestaShop website (new theme and user experience, custom back-office modules, daily maintenance and security) and its SEO: from page 10 of Google to page 1 in all 3 of the site's languages, with limited resources."
+      "text": "E-commerce Developer - PrestaShop, ERP & Multilingual SEO | Led the complete redesign of a multilingual PrestaShop website (new theme and user experience, custom back-office modules, daily maintenance and security) and its SEO: from page 10 of Google to page 1 in all 3 of the site's languages, with limited resources."
     },
     {
       "kind": "bullet",
@@ -360,15 +364,19 @@
     },
     {
       "kind": "bullet",
-      "text": "Conçu et développé une plateforme de lead intelligence B2B (SLI) intégrée au CRM : identification des prospects et de leurs contacts, suivi de l'activité quotidienne des équipes commerciales."
+      "text": "Full-Stack Developer & Product Owner - AI-Powered Sales Intelligence & CRM | Projet proposé au DG, conçu et développé seul avec React, TypeScript et PostgreSQL. Qualification GPT-4, vérification des contacts, suivi par rôle et API de reporting exploitée par le service gestion dans Power BI."
     },
     {
       "kind": "bullet",
-      "text": "Conçu et développé Simtis Studio, studio IA interne qui transforme des photos produit en visuels mannequin (OpenAI, FASHN AI) : file de génération partagée avec quotas par magasin, circuit de validation, fiches produits en 3 langues et interface en français, anglais et arabe."
+      "text": "AI Application Developer | Conçu et développé seul un module PrestaShop et une application React et Node.js avec OpenAI et FASHN AI. Environ deux minutes de la sélection à l’attribution du visuel validé. Génération automatique de catalogues PDF adaptés au nombre de produits et de variantes."
     },
     {
       "kind": "bullet",
-      "text": "Conçu un site vitrine export multilingue relié à un CRM de prospection B2B : recherche de prospects sur les réseaux sociaux, scoring par règles, détection des doublons, pipeline en 7 étapes et relances."
+      "text": "Full-Stack Developer - Export Website & B2B CRM | Conçu un site vitrine export multilingue relié à un CRM de prospection B2B : recherche de prospects sur les réseaux sociaux, scoring par règles, détection des doublons, pipeline en 7 étapes et relances."
+    },
+    {
+      "kind": "bullet",
+      "text": "Web Developer - Industrial Website | Conception et mise en production d’un site WordPress en trois langues pour les sacs personnalisés et rouleaux de non-tissé PP, avec un parcours de demande de devis."
     },
     {
       "kind": "bullet",
@@ -388,7 +396,7 @@
     },
     {
       "kind": "bullet",
-      "text": "Pilotage de la refonte complète d'un site PrestaShop multilingue (nouveau thème et nouvelle expérience utilisateur, modules back-office sur mesure, maintenance quotidienne et sécurité) et de son SEO : de la 10e page de Google à la 1re page dans les 3 langues du site, avec des moyens limités."
+      "text": "E-commerce Developer - PrestaShop, ERP & Multilingual SEO | Pilotage de la refonte complète d'un site PrestaShop multilingue (nouveau thème et nouvelle expérience utilisateur, modules back-office sur mesure, maintenance quotidienne et sécurité) et de son SEO : de la 10e page de Google à la 1re page dans les 3 langues du site, avec des moyens limités."
     },
     {
       "kind": "bullet",

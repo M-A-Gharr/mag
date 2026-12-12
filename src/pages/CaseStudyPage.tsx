@@ -165,6 +165,7 @@ const CaseStudyPage = () => {
               </div>
 
               {compact && <p className="mt-4 text-lg leading-relaxed text-foreground/80">{text.lead}</p>}
+              {study?.professionalRole && <p lang="en" dir="ltr" className="mt-4 text-sm font-semibold text-[#483dfb] dark:text-[#9b87f5]">{study.professionalRole}</p>}
               {text.status && <p className="mt-4 rounded-lg border border-border bg-secondary/20 px-4 py-3 text-sm text-muted-foreground">{text.status}</p>}
               {text.delivery && <p className="mt-3 text-sm leading-relaxed text-muted-foreground"><strong className="font-semibold text-foreground">{t('caseStudyPage.role')} : </strong>{text.delivery}</p>}
               {presentationVideo}
@@ -318,7 +319,7 @@ const CaseStudyPage = () => {
               <ArticleReveal className="mt-14 rounded-2xl border border-[#483dfb]/25 bg-gradient-to-br from-[#483dfb]/10 to-[#9b87f5]/5 p-6 md:p-8">
                 <div className="mb-3 flex items-center gap-2 text-sm font-semibold uppercase tracking-wider text-[#483dfb] dark:text-[#9b87f5]">
                   <Trophy className="h-4 w-4" aria-hidden />
-                  {t('bonus.caseStudies.result')}
+                  {text.resultHeading ? <h2>{text.resultHeading}</h2> : t('bonus.caseStudies.result')}
                 </div>
                 <p className="text-lg font-medium leading-relaxed md:text-xl">{text.result}</p>
               </ArticleReveal>

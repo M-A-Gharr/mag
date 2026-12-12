@@ -243,12 +243,12 @@
       "ai": "AI"
     },
     "featuredSummaries": {
-      "6": "AI-assisted qualification, export and domestic portfolios, pipeline and follow-ups in one application.",
-      "8": "From page 10 to page 1 of Google in all three languages. I still maintain and secure the store every day.",
-      "11": "On-brand model shots in a few clicks instead of a photo shoot, ready for the website, social media and customer catalogues.",
-      "12": "A collections website in three languages and a CRM for reviewing candidates and planning next actions.",
+      "6": "I combined AI-assisted prospecting, customer follow-up and sales reporting in a CRM used daily.",
+      "8": "I developed over 20 modules and automated ERP stock updates. The store moved from page 10 to page 1 of Google in all three languages.",
+      "11": "I integrated OpenAI and FASHN AI into a studio where stores generate images, track quotas and submit visuals for approval before publication.",
+      "12": "I connected the WordPress catalogue to a CRM so teams can review website enquiries, spot duplicates and schedule follow-ups.",
       "13": "A clean switch: order totals match the source, every old link still works, and the team has deployment guides.",
-      "14": "An industrial catalogue in three languages, clear product ranges and a journey from product to quote request.",
+      "14": "I structured product ranges and specifications so buyers can request quotes in French, English or Spanish.",
       "19": "Mobile architecture design, custom PrestaShop module development and integration of accounts, orders and loyalty rules across an ecosystem connecting web, mobile and stores."
     },
     "title": "Projects",
@@ -309,14 +309,17 @@
         }
       },
       "6": {
-        "title": "AI prospecting platform & B2B CRM",
-        "description": "AI-assisted qualification, export and domestic portfolios, pipeline and follow-ups in one application.",
+        "title": "International prospecting, B2B CRM and sales reporting",
+        "description": "I combined AI-assisted prospecting, customer follow-up and sales reporting in a CRM used daily.",
         "technologies": [
           "React",
+          "TypeScript",
           "TanStack Start",
           "Supabase",
+          "PostgreSQL",
           "Vercel",
-          "OpenAI",
+          "GPT-4",
+          "TailorData",
           "Hunter.io"
         ],
         "features": [
@@ -345,7 +348,7 @@
         ]
       },
       "8": {
-        "title": "E-commerce Redesign, SEO & Custom PrestaShop Modules",
+        "title": "PrestaShop redesign, ERP inventory and multilingual SEO",
         "description": "A scarf and shawl brand with its own stores had an online shop few people found, with no link to the stock in its stores. I rebuilt it in French, English and Arabic, wrote more than 20 custom modules, connected it to the store stock and reworked the SEO. It went from page 10 to page 1 of Google in all three languages, and I still look after it every day.",
         "technologies": [
           "PrestaShop",
@@ -397,7 +400,7 @@
         ]
       },
       "11": {
-        "title": "Simtis Studio - AI Fashion Visuals",
+        "title": "AI platform for product content and sales catalogues",
         "description": "Before this tool, showing a new shawl on a model meant a photo shoot. Now a store uploads a product photo and gets model shots for the website, social media and customer catalogues in a few clicks. Built in-house at SIMTIS.",
         "technologies": [
           "OpenAI",
@@ -416,8 +419,8 @@
         ]
       },
       "12": {
-        "title": "International showcase website & B2B CRM",
-        "description": "A collections website in three languages and a CRM for reviewing candidates and planning next actions.",
+        "title": "Multilingual export catalogue and prospecting CRM",
+        "description": "I connected the WordPress catalogue to a CRM so teams can review website enquiries, spot duplicates and schedule follow-ups.",
         "technologies": [
           "WordPress",
           "CRM",
@@ -456,8 +459,8 @@
         ]
       },
       "14": {
-        "title": "Multilingual industrial showcase website",
-        "description": "An industrial catalogue in three languages, clear product ranges and a journey from product to quote request.",
+        "title": "Multilingual industrial catalogue and quote requests",
+        "description": "I structured product ranges and specifications so buyers can request quotes in French, English or Spanish.",
         "technologies": [
           "WordPress"
         ],
@@ -632,7 +635,7 @@
             "Added a shared queue, quotas per store and an approval step to protect the brand",
             "Completed it with product sheets in three languages and short video clips"
           ],
-          "result": "On-brand model shots in a few clicks instead of a photo shoot, ready for the website, social media and customer catalogues."
+          "result": "I integrated OpenAI and FASHN AI into a studio where stores generate images, track quotas and submit visuals for approval before publication."
         },
         {
           "projectId": 8,
@@ -644,7 +647,7 @@
             "Synced stock from the ERP twice a day and showed in-store availability on every product page",
             "Reworked the multilingual SEO: structure, content, metadata and redirects"
           ],
-          "result": "From page 10 to page 1 of Google in all three languages. I still maintain and secure the store every day."
+          "result": "I developed over 20 modules and automated ERP stock updates. The store moved from page 10 to page 1 of Google in all three languages."
         },
         {
           "projectId": 6,
@@ -656,7 +659,7 @@
             "Had AI score each prospect: buying intent and a suggested first message",
             "Set up a Kanban pipeline with follow-ups and reports, where a person approves every contact"
           ],
-          "result": "AI-assisted qualification, export and domestic portfolios, pipeline and follow-ups in one application."
+          "result": "I built a CRM with separate export and Morocco portfolios. Sales teams review AI suggestions and track follow-ups in one application."
         },
         {
           "projectId": 12,
@@ -668,7 +671,7 @@
             "Candidates from searches, imports and forms, subject to human review",
             "Portfolio, opportunities with 7 statuses, tasks and follow-ups"
           ],
-          "result": "A collections website in three languages and a CRM for reviewing candidates and planning next actions."
+          "result": "I connected the WordPress catalogue to a CRM so teams can review website enquiries, spot duplicates and schedule follow-ups."
         },
         {
           "projectId": 14,
@@ -680,7 +683,7 @@
             "Quote request journey",
             "French, English and Spanish; desktop and mobile navigation"
           ],
-          "result": "An industrial catalogue in three languages, clear product ranges and a journey from product to quote request."
+          "result": "I structured product ranges and specifications so buyers can request quotes in French, English or Spanish."
         },
         {
           "projectId": 13,

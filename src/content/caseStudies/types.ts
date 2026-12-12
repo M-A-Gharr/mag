@@ -23,6 +23,7 @@ export type CaseStudyText = {
   metaDescription: string;
   sector: string;
   lead: string;
+  resultHeading?: string;
   status?: string;
   /** Three short deliverables for the first reading level. */
   highlights?: string[];
@@ -59,6 +60,7 @@ export type CaseStudy = {
   slug: string;
   /** Matching card in the projects section (its technologies are shown on the page). */
   projectId: number;
+  professionalRole?: string;
   /** ISO date for the structured data. The modification date comes from git (build/lastModified.ts). */
   published: string;
   /** Explicitly related work, before general service recommendations. */

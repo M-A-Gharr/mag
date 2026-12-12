@@ -243,12 +243,12 @@
       "ai": "IA"
     },
     "featuredSummaries": {
-      "6": "Qualification assistée par IA, portefeuilles Export et Maroc, pipeline et relances dans une même application.",
-      "8": "De la page 10 à la page 1 de Google dans les trois langues. J'assure toujours la maintenance et la sécurité de la boutique au quotidien.",
-      "11": "Des visuels portés, fidèles à la marque, en quelques clics au lieu d'une séance photo, prêts pour le site, les réseaux sociaux et les catalogues clients.",
-      "12": "Un site de collections en trois langues et un CRM pour valider les candidats et organiser les prochaines actions.",
+      "6": "J’ai relié la prospection assistée par IA, le suivi client et les indicateurs commerciaux dans un CRM utilisé au quotidien.",
+      "8": "J’ai développé plus de 20 modules et automatisé la mise à jour des stocks depuis l’ERP. Le site est passé de la page 10 à la page 1 de Google dans ses trois langues.",
+      "11": "J’ai intégré OpenAI et FASHN AI dans un studio où chaque boutique peut produire des visuels, contrôler son quota et faire valider les images avant publication.",
+      "12": "J’ai relié le catalogue WordPress au CRM pour que les équipes puissent examiner les demandes du site, repérer les doublons et planifier les relances.",
       "13": "Une bascule propre : les totaux des commandes correspondent à la source, chaque ancien lien fonctionne toujours, et l'équipe dispose de guides de déploiement.",
-      "14": "Un catalogue industriel en trois langues, des gammes lisibles et un parcours du produit à la demande de devis.",
+      "14": "J’ai structuré les gammes et les fiches produit pour guider les acheteurs vers une demande de devis en français, anglais ou espagnol.",
       "19": "Conception de l’architecture mobile, développement des modules PrestaShop sur mesure et intégration des comptes, commandes et règles de fidélité dans un écosystème reliant web, mobile et magasins."
     },
     "title": "Projets",
@@ -309,14 +309,17 @@
         }
       },
       "6": {
-        "title": "Plateforme de prospection IA & CRM B2B",
-        "description": "Qualification assistée par IA, portefeuilles Export et Maroc, pipeline et relances dans une même application.",
+        "title": "Prospection internationale, CRM B2B et pilotage commercial",
+        "description": "J’ai relié la prospection assistée par IA, le suivi client et les indicateurs commerciaux dans un CRM utilisé au quotidien.",
         "technologies": [
           "React",
+          "TypeScript",
           "TanStack Start",
           "Supabase",
+          "PostgreSQL",
           "Vercel",
-          "OpenAI",
+          "GPT-4",
+          "TailorData",
           "Hunter.io"
         ],
         "features": [
@@ -345,7 +348,7 @@
         ]
       },
       "8": {
-        "title": "Refonte e-commerce, SEO & modules PrestaShop sur mesure",
+        "title": "Refonte PrestaShop, stocks ERP et SEO multilingue",
         "description": "Une marque de châles et de foulards, avec son propre réseau de magasins, avait une boutique en ligne peu visible et sans lien avec le stock en point de vente. Je l'ai refondue en français, en anglais et en arabe, j'ai développé plus de 20 modules sur mesure, relié le stock des boutiques physiques et repris le SEO. Elle est passée de la page 10 à la page 1 de Google dans les trois langues, et j'en assure toujours la maintenance au quotidien.",
         "technologies": [
           "PrestaShop",
@@ -397,7 +400,7 @@
         ]
       },
       "11": {
-        "title": "Simtis Studio - visuels mode par IA",
+        "title": "Plateforme IA de création de contenus et de catalogues commerciaux",
         "description": "Avant cet outil, montrer un nouveau châle porté demandait une séance photo. Aujourd'hui, une boutique envoie une photo produit et récupère en quelques clics des visuels portés, prêts pour le site, les réseaux sociaux et les catalogues clients. Développé en interne chez SIMTIS.",
         "technologies": [
           "OpenAI",
@@ -416,8 +419,8 @@
         ]
       },
       "12": {
-        "title": "Site vitrine international & CRM B2B",
-        "description": "Un site de collections en trois langues et un CRM pour valider les candidats et organiser les prochaines actions.",
+        "title": "Catalogue export multilingue et CRM de prospection",
+        "description": "J’ai relié le catalogue WordPress au CRM pour que les équipes puissent examiner les demandes du site, repérer les doublons et planifier les relances.",
         "technologies": [
           "WordPress",
           "CRM",
@@ -456,8 +459,8 @@
         ]
       },
       "14": {
-        "title": "Site vitrine industriel multilingue",
-        "description": "Un catalogue industriel en trois langues, des gammes lisibles et un parcours du produit à la demande de devis.",
+        "title": "Site vitrine industriel multilingue et demandes de devis",
+        "description": "J’ai structuré les gammes et les fiches produit pour guider les acheteurs vers une demande de devis en français, anglais ou espagnol.",
         "technologies": [
           "WordPress"
         ],
@@ -628,7 +631,7 @@
             "J'ai ajouté une file partagée, des quotas par boutique et une étape de validation pour protéger l'image de la marque",
             "J'ai complété l'outil avec des fiches produit en trois langues et de courts clips vidéo"
           ],
-          "result": "Des visuels portés, fidèles à la marque, en quelques clics au lieu d'une séance photo, prêts pour le site, les réseaux sociaux et les catalogues clients."
+          "result": "J’ai intégré OpenAI et FASHN AI dans un studio où chaque boutique peut produire des visuels, contrôler son quota et faire valider les images avant publication."
         },
         {
           "projectId": 8,
@@ -640,7 +643,7 @@
             "J'ai synchronisé le stock depuis l'ERP deux fois par jour, avec la disponibilité en magasin sur chaque fiche produit",
             "J'ai repris le SEO multilingue : structure, contenus, métadonnées et redirections"
           ],
-          "result": "De la page 10 à la page 1 de Google dans les trois langues. J'assure toujours la maintenance et la sécurité de la boutique au quotidien."
+          "result": "J’ai développé plus de 20 modules et automatisé la mise à jour des stocks depuis l’ERP. Le site est passé de la page 10 à la page 1 de Google dans ses trois langues."
         },
         {
           "projectId": 6,
@@ -652,7 +655,7 @@
             "J'ai fait noter chaque prospect par l'IA : intention d'achat et premier message suggéré",
             "J'ai mis en place un pipeline Kanban avec relances et rapports, où une personne valide chaque prise de contact"
           ],
-          "result": "Qualification assistée par IA, portefeuilles Export et Maroc, pipeline et relances dans une même application."
+          "result": "J’ai conçu un CRM qui sépare les portefeuilles Export et Maroc. Les commerciaux valident les suggestions de l’IA et suivent les relances dans la même application."
         },
         {
           "projectId": 12,
@@ -664,7 +667,7 @@
             "Candidats issus des recherches, imports et formulaires, soumis à une revue humaine",
             "Portefeuille, opportunités en 7 statuts, tâches et relances"
           ],
-          "result": "Un site de collections en trois langues et un CRM pour valider les candidats et organiser les prochaines actions."
+          "result": "J’ai relié le catalogue WordPress au CRM pour que les équipes puissent examiner les demandes du site, repérer les doublons et planifier les relances."
         },
         {
           "projectId": 14,
@@ -676,7 +679,7 @@
             "Parcours de demande de devis",
             "Français, anglais et espagnol ; navigation sur ordinateur et mobile"
           ],
-          "result": "Un catalogue industriel en trois langues, des gammes lisibles et un parcours du produit à la demande de devis."
+          "result": "J’ai structuré les gammes et les fiches produit pour guider les acheteurs vers une demande de devis en français, anglais ou espagnol."
         },
         {
           "projectId": 13,

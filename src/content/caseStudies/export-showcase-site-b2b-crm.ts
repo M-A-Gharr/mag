@@ -2,6 +2,7 @@
 import type { CaseStudy } from './types';
 
 const study: CaseStudy = {
+  professionalRole: 'Full-Stack Developer - Export Website & B2B CRM',
   "slug": "export-showcase-site-b2b-crm",
   "projectId": 12,
   "published": "2026-11-10",
@@ -19,7 +20,8 @@ const study: CaseStudy = {
   },
   "text": {
     "fr": {
-      "title": "Un site international et son CRM B2B",
+      title: "Catalogue export multilingue et CRM de prospection",
+      resultHeading: 'Résultats et valeur métier',
       "metaTitle": "Site vitrine international & CRM B2B · Étude de cas",
       "metaDescription": "Un site de collections en anglais, arabe et russe, associé à un CRM de prospection, de validation des candidats et de suivi commercial.",
       "sector": "Textile · Site export & CRM B2B",
@@ -51,6 +53,29 @@ const study: CaseStudy = {
         ]
       },
       "sections": [
+        {
+          "heading": "Mes contributions",
+          "contributions": {
+            "headers": [
+              "Domaine",
+              "Réalisation"
+            ],
+            "rows": [
+              [
+                "Site export",
+                "Développement du site WordPress en anglais, arabe et russe, avec lecture de droite à gauche."
+              ],
+              [
+                "Intégration",
+                "Acheminement des demandes du site vers la file de revue du CRM distinct."
+              ],
+              [
+                "Prospection",
+                "Détection des doublons, notation par règles et planification des relances."
+              ]
+            ]
+          }
+        },
         {
           "heading": "Le besoin",
           "paragraphs": [
@@ -115,7 +140,8 @@ const study: CaseStudy = {
       "secondaryVideoTitle": "Le CRM B2B — extrait de la démonstration précédente"
     },
     "en": {
-      "title": "An international website and its B2B CRM",
+      title: "Multilingual export catalogue and prospecting CRM",
+      resultHeading: 'Results and business value',
       "metaTitle": "International showcase website & B2B CRM · Case study",
       "metaDescription": "A collections website in English, Arabic and Russian, paired with a CRM for prospecting, candidate review and sales follow-up.",
       "sector": "Textiles · Export website & B2B CRM",
@@ -147,6 +173,29 @@ const study: CaseStudy = {
         ]
       },
       "sections": [
+        {
+          "heading": "My contributions",
+          "contributions": {
+            "headers": [
+              "Area",
+              "What I built"
+            ],
+            "rows": [
+              [
+                "Export site",
+                "Developed the WordPress site in English, Arabic and Russian with right-to-left support."
+              ],
+              [
+                "Integration",
+                "Routed enquiries to the separate CRM review queue."
+              ],
+              [
+                "Prospecting",
+                "Implemented duplicate detection, rule-based scoring and follow-ups."
+              ]
+            ]
+          }
+        },
         {
           "heading": "The need",
           "paragraphs": [
@@ -211,7 +260,8 @@ const study: CaseStudy = {
       "secondaryVideoTitle": "The B2B CRM — excerpt from the previous walkthrough"
     },
     "ar": {
-      "title": "موقع دولي ونظام CRM للشركات",
+      title: "كتالوج تصدير متعدد اللغات ونظام لإدارة العملاء المحتملين",
+      resultHeading: 'النتائج والقيمة التجارية',
       "metaTitle": "موقع عرض دولي ونظام CRM للشركات · دراسة حالة",
       "metaDescription": "موقع مجموعات بالإنجليزية والعربية والروسية، مرتبط بنظام CRM للتنقيب ومراجعة المرشحين والمتابعة التجارية.",
       "sector": "النسيج · موقع للتصدير ونظام CRM",
@@ -243,6 +293,29 @@ const study: CaseStudy = {
         ]
       },
       "sections": [
+        {
+          "heading": "مساهماتي",
+          "contributions": {
+            "headers": [
+              "المجال",
+              "ما أنجزته"
+            ],
+            "rows": [
+              [
+                "الموقع",
+                "طورت موقع WordPress بالإنجليزية والعربية والروسية مع دعم الكتابة من اليمين."
+              ],
+              [
+                "التكامل",
+                "ربطت طلبات الموقع بقائمة المراجعة في نظام مستقل لإدارة العملاء."
+              ],
+              [
+                "الاستقطاب",
+                "طورت كشف التكرار والتقييم بقواعد محددة وجدولة المتابعة."
+              ]
+            ]
+          }
+        },
         {
           "heading": "الحاجة",
           "paragraphs": [

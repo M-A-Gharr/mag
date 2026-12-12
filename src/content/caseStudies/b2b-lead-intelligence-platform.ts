@@ -2,6 +2,7 @@
 import type { CaseStudy } from './types';
 
 const study: CaseStudy = {
+  "professionalRole": "Full-Stack Developer & Product Owner - AI-Powered Sales Intelligence & CRM",
   "slug": "b2b-lead-intelligence-platform",
   "projectId": 6,
   "relatedSlugs": [
@@ -19,12 +20,13 @@ const study: CaseStudy = {
   },
   "text": {
     "fr": {
-      "title": "Une plateforme de prospection IA et de suivi commercial",
-      "metaTitle": "Prospection B2B automatisée par l'IA et CRM",
-      "metaDescription": "Une plateforme qui trouve des entreprises cibles, les qualifie avec l'IA et suit chaque opportunité jusqu'à la vente, avec une personne qui valide chaque étape.",
+      "title": "Prospection internationale, CRM B2B et pilotage commercial",
+      "resultHeading": "Résultats et valeur métier",
+      "metaTitle": "Prospection internationale, CRM B2B et pilotage commercial",
+      "metaDescription": "J’ai relié la prospection assistée par IA, le suivi client et les indicateurs commerciaux dans un CRM utilisé au quotidien.",
       "sector": "B2B · Export et marché local",
       "mediaCaption": "Présentation anonymisée : qualification, pipeline et suivi des prospects.",
-      "lead": "Recherche d’entreprises, qualification assistée par IA et suivi des prospects dans une application commune aux équipes Export et Maroc.",
+      "lead": "J’ai proposé ce projet à la direction générale pour remplacer le suivi sur Excel. Après validation, j’ai recueilli les besoins des commerciaux et de la direction, puis conçu, développé et déployé seul la plateforme.",
       "brief": {
         "mission": "Conception et développement d'une plateforme de prospection et d'un CRM, pour l'export et le marché local",
         "result": "Des portefeuilles Export et Maroc, avec qualification, pipeline et relances"
@@ -34,7 +36,7 @@ const study: CaseStudy = {
         "groups": [
           {
             "heading": "Stack utilisée",
-            "text": "React, TanStack Start, Supabase, Vercel, OpenAI, Hunter.io"
+            "text": "React, TypeScript, TanStack Start, Supabase, PostgreSQL, Vercel, GPT-4, TailorData, Hunter.io"
           },
           {
             "heading": "Architecture et fonctionnement",
@@ -55,6 +57,29 @@ const study: CaseStudy = {
         ]
       },
       "sections": [
+        {
+          "heading": "Mes contributions",
+          "contributions": {
+            "headers": [
+              "Domaine",
+              "Réalisation"
+            ],
+            "rows": [
+              [
+                "Architecture",
+                "Développement du CRM avec React, TanStack Start et Supabase, avec des vues distinctes pour les équipes Export et Maroc."
+              ],
+              [
+                "Qualification",
+                "Intégration de Hunter.io et d’OpenAI pour enrichir les contacts et soumettre les suggestions aux commerciaux."
+              ],
+              [
+                "Suivi",
+                "Organisation du pipeline, des relances et des tableaux de bord par période."
+              ]
+            ]
+          }
+        },
         {
           "heading": "Le contexte",
           "paragraphs": [
@@ -79,7 +104,7 @@ const study: CaseStudy = {
             {
               "heading": "Des recherches ciblées par activité et par produit",
               "paragraphs": [
-                "Chaque recherche se définit par activité, offre, produit du catalogue et type d'acheteur visé. Elle tourne dans plusieurs langues, et ses résultats arrivent dans une file de revue. Chaque source affiche son statut, sa dernière exécution et ce qu'elle a trouvé."
+                "Les commerciaux lancent une recherche TailorData selon leur disponibilité. Ils filtrent par pays, secteur, activité, capacité, taille et mots-clés. Des filtres SQL écartent les entreprises déjà connues. Les suggestions restent hors de la base tant que le commercial ne les a pas sélectionnées."
               ]
             },
             {
@@ -91,8 +116,7 @@ const study: CaseStudy = {
             {
               "heading": "Une qualification par IA, un prospect ou un lot à la fois",
               "paragraphs": [
-                "Pour les prospects retenus, l'IA rédige une synthèse de l'intérêt commercial, une évaluation par activité, les critères de qualification et un premier message recommandé, que le commercial peut reprendre. Il note la qualité de chaque synthèse, ce qui aide à ajuster l'analyse.",
-                "Les contacts sont enrichis en commençant par les décideurs, et la plateforme signale les dossiers où il en manque encore un."
+                "La sélection crée automatiquement la fiche. Les fonctions serveur utilisent Hunter.io pour rechercher les décideurs par rôle et vérifier les emails. Les fiches peuvent aussi inclure un téléphone et un profil LinkedIn. GPT-4 évalue la pertinence par activité et propose un premier email que le commercial envoie depuis sa propre messagerie."
               ]
             },
             {
@@ -108,9 +132,22 @@ const study: CaseStudy = {
               ]
             }
           ]
+        },
+        {
+          "heading": "Du premier contact au suivi client",
+          "paragraphs": [
+            "Les demandes du site vitrine sont proposées à l’équipe concernée selon le pays. Le CRM suit les étapes de la découverte à la qualification, puis au contact, au rendez-vous et à l’opportunité gagnée ou perdue. Un espace dédié permet de poursuivre le suivi des clients."
+          ]
+        },
+        {
+          "heading": "Des indicateurs adaptés à chaque rôle",
+          "paragraphs": [
+            "Chaque commercial consulte ses résultats, chaque administrateur ceux de son équipe et la direction générale l’ensemble de l’activité. Les vues couvrent la journée, la semaine, le mois et l’année. Des défis quotidiens mettent en avant les actions réalisées.",
+            "J’ai développé une API qui transmet les indicateurs au service gestion. Cette équipe les intègre à Power BI pour ses analyses. La plateforme suit également les coûts des API."
+          ]
         }
       ],
-      "result": "Une application en production qui réunit les portefeuilles Export et Maroc, la qualification, le pipeline et les relances. Les tableaux de bord distinguent les statuts actuels des résultats sur une période.",
+      "result": "Les équipes Maroc et Export utilisent le CRM au quotidien pour choisir leurs prospects, organiser leurs relances et retrouver l’historique des échanges. La direction suit les actions de prospection et le suivi client à partir des mêmes données.",
       "highlights": [
         "Recherche et qualification assistée par IA",
         "Portefeuilles Export et Maroc",
@@ -119,12 +156,13 @@ const study: CaseStudy = {
       "delivery": "Conception, développement et mise en production, de bout en bout."
     },
     "en": {
-      "title": "An AI prospecting and sales follow-up platform",
-      "metaTitle": "AI-powered B2B lead generation platform and CRM",
-      "metaDescription": "A platform that finds target companies, qualifies them with AI and follows each opportunity to the sale, with a person approving every step.",
+      "title": "International prospecting, B2B CRM and sales reporting",
+      "resultHeading": "Results and business value",
+      "metaTitle": "International prospecting, B2B CRM and sales reporting",
+      "metaDescription": "I combined AI-assisted prospecting, customer follow-up and sales reporting in a CRM used daily.",
       "sector": "B2B · Export and local market",
       "mediaCaption": "Anonymised presentation: qualification, pipeline and prospect follow-up.",
-      "lead": "Company research, AI-assisted qualification and prospect follow-up in one application for export and domestic teams.",
+      "lead": "I proposed replacing spreadsheet tracking to the managing director. After approval, I gathered requirements from sales and management, then designed, built and deployed the platform independently.",
       "brief": {
         "mission": "Design and development of a prospecting platform and CRM, for export and the local market",
         "result": "Export and domestic portfolios with qualification, pipeline and follow-ups"
@@ -134,7 +172,7 @@ const study: CaseStudy = {
         "groups": [
           {
             "heading": "Technology stack",
-            "text": "React, TanStack Start, Supabase, Vercel, OpenAI, Hunter.io"
+            "text": "React, TypeScript, TanStack Start, Supabase, PostgreSQL, Vercel, GPT-4, TailorData, Hunter.io"
           },
           {
             "heading": "Architecture and workflows",
@@ -155,6 +193,29 @@ const study: CaseStudy = {
         ]
       },
       "sections": [
+        {
+          "heading": "My contributions",
+          "contributions": {
+            "headers": [
+              "Area",
+              "What I built"
+            ],
+            "rows": [
+              [
+                "Architecture",
+                "Built the CRM with React, TanStack Start and Supabase, separating export and Morocco portfolios."
+              ],
+              [
+                "Qualification",
+                "Integrated Hunter.io and OpenAI for contact enrichment and sales team review."
+              ],
+              [
+                "Reporting",
+                "Built pipeline tracking, follow-ups and period-based dashboards."
+              ]
+            ]
+          }
+        },
         {
           "heading": "The context",
           "paragraphs": [
@@ -179,7 +240,7 @@ const study: CaseStudy = {
             {
               "heading": "Searches targeted by business unit and product",
               "paragraphs": [
-                "Each search is defined by business unit, offer, catalogue product and the type of buyer sought. It runs in several languages, and its results land in a review queue. Each source shows its status, its last run and what it found."
+                "Sales reps run TailorData searches on demand by country, sector, activity, capacity, company size and keywords. SQL filters exclude known companies. Suggestions stay out of the database until selected."
               ]
             },
             {
@@ -191,8 +252,7 @@ const study: CaseStudy = {
             {
               "heading": "AI qualification, one prospect or a batch at a time",
               "paragraphs": [
-                "For the prospects kept, the AI writes a summary of the commercial interest, an assessment per business unit, the qualification criteria and a suggested first message the salesperson can reuse. They rate each summary, which helps tune the analysis.",
-                "Contacts are enriched starting with the decision-makers, and the platform flags accounts that still lack one."
+                "Selection creates a lead record. Server functions use Hunter.io to find decision-makers by role and verify email addresses. Records can include phone numbers and LinkedIn profiles. GPT-4 assesses fit by business unit and drafts a first email that the rep sends from their own mailbox."
               ]
             },
             {
@@ -208,9 +268,22 @@ const study: CaseStudy = {
               ]
             }
           ]
+        },
+        {
+          "heading": "From first contact to customer follow-up",
+          "paragraphs": [
+            "Website enquiries are routed for review by country. Leads progress through analysis, qualification, contact, meetings and opportunities marked won or lost. A dedicated customer view supports ongoing follow-up."
+          ]
+        },
+        {
+          "heading": "Reporting by role",
+          "paragraphs": [
+            "Reps see personal performance, administrators see their team and the managing director sees all activity. Daily, weekly, monthly and yearly views complement shared daily challenges.",
+            "I built an API that supplies metrics to the management reporting team. That team integrates the data into Power BI. The platform also tracks API costs."
+          ]
         }
       ],
-      "result": "A production application combining export and domestic portfolios, qualification, pipeline and follow-ups. Dashboards distinguish current statuses from results over a period.",
+      "result": "Domestic and export teams use the CRM daily to review leads, schedule follow-ups and retrieve contact history. Management monitors prospecting and client activity from the same records.",
       "highlights": [
         "AI-assisted research and qualification",
         "Export and domestic portfolios",
@@ -219,12 +292,13 @@ const study: CaseStudy = {
       "delivery": "End-to-end design, development and production deployment."
     },
     "ar": {
-      "title": "منصة تنقيب بالذكاء الاصطناعي ومتابعة تجارية",
-      "metaTitle": "منصة تنقيب عن عملاء B2B بالذكاء الاصطناعي مع CRM",
-      "metaDescription": "منصة تجد الشركات المستهدفة وتؤهلها بالذكاء الاصطناعي وتتابع كل فرصة حتى البيع، مع شخص يوافق على كل خطوة.",
+      "title": "التنقيب الدولي وإدارة عملاء الشركات ومتابعة المبيعات",
+      "resultHeading": "النتائج والقيمة التجارية",
+      "metaTitle": "التنقيب الدولي وإدارة عملاء الشركات ومتابعة المبيعات",
+      "metaDescription": "جمعت البحث عن العملاء بمساعدة الذكاء الاصطناعي ومتابعة العملاء ومؤشرات المبيعات في نظام يُستخدم يومياً.",
       "sector": "B2B · التصدير والسوق المحلية",
       "mediaCaption": "عرض مع إخفاء الهوية: التأهيل ومسار الفرص ومتابعة العملاء المحتملين.",
-      "lead": "البحث عن الشركات والتأهيل بمساعدة الذكاء الاصطناعي ومتابعة العملاء المحتملين في تطبيق مشترك لفرق التصدير والسوق المحلي.",
+      "lead": "اقترحت على المدير العام استبدال المتابعة عبر Excel. بعد الموافقة جمعت احتياجات فريق المبيعات والإدارة وصممت المنصة وطورتها وأطلقتها بمفردي.",
       "brief": {
         "mission": "تصميم وتطوير منصة للتنقيب ونظام CRM للتصدير وللسوق المحلية",
         "result": "محافظ للتصدير والسوق المحلي مع التأهيل ومسار الفرص والمتابعة"
@@ -234,7 +308,7 @@ const study: CaseStudy = {
         "groups": [
           {
             "heading": "التقنيات المستخدمة",
-            "text": "React, TanStack Start, Supabase, Vercel, OpenAI, Hunter.io"
+            "text": "React, TypeScript, TanStack Start, Supabase, PostgreSQL, Vercel, GPT-4, TailorData, Hunter.io"
           },
           {
             "heading": "البنية ومسارات العمل",
@@ -255,6 +329,29 @@ const study: CaseStudy = {
         ]
       },
       "sections": [
+        {
+          "heading": "مساهماتي",
+          "contributions": {
+            "headers": [
+              "المجال",
+              "ما أنجزته"
+            ],
+            "rows": [
+              [
+                "البنية",
+                "طورت النظام باستخدام React وTanStack Start وSupabase مع فصل محافظ المغرب والتصدير."
+              ],
+              [
+                "التأهيل",
+                "دمجت Hunter.io وOpenAI لإثراء بيانات العملاء ومراجعة الاقتراحات."
+              ],
+              [
+                "المتابعة",
+                "طورت مراحل البيع والتذكيرات ولوحات المتابعة حسب الفترة."
+              ]
+            ]
+          }
+        },
         {
           "heading": "السياق",
           "paragraphs": [
@@ -279,7 +376,7 @@ const study: CaseStudy = {
             {
               "heading": "عمليات بحث موجهة حسب النشاط والمنتج",
               "paragraphs": [
-                "يُحدَّد كل بحث بالنشاط والعرض ومنتج الكتالوج ونوع المشتري المستهدف. ويعمل بعدة لغات، وتصل نتائجه إلى طابور مراجعة. ويعرض كل مصدر حالته وآخر تشغيل له وما وجده."
+                "يبحث الموظف عند الحاجة عبر TailorData حسب البلد والقطاع والنشاط والقدرة وحجم الشركة والكلمات المفتاحية. تستبعد فلاتر SQL الشركات المعروفة وتبقى الاقتراحات خارج قاعدة البيانات حتى اختيارها."
               ]
             },
             {
@@ -291,8 +388,7 @@ const study: CaseStudy = {
             {
               "heading": "تأهيل بالذكاء الاصطناعي، لعميل واحد أو لمجموعة",
               "paragraphs": [
-                "بالنسبة للعملاء المحتملين المقبولين، يكتب الذكاء الاصطناعي ملخصاً للاهتمام التجاري، وتقييماً حسب النشاط، ومعايير التأهيل، ورسالة أولى مقترحة يمكن للمستشار اعتمادها. ويقيّم المستشار جودة كل ملخص، مما يساعد على ضبط التحليل.",
-                "وتُثرى جهات الاتصال بدءاً بصناع القرار، وتنبّه المنصة إلى الملفات التي ما زال ينقصها واحد منهم."
+                "يؤدي الاختيار إلى إنشاء ملف تلقائياً. تستخدم وظائف الخادم Hunter.io للبحث عن أصحاب القرار حسب الدور والتحقق من البريد. يمكن إضافة الهاتف وLinkedIn. يقيّم GPT-4 ملاءمة الشركة لكل وحدة أعمال ويقترح رسالة يرسلها الموظف من بريده الخاص."
               ]
             },
             {
@@ -308,9 +404,22 @@ const study: CaseStudy = {
               ]
             }
           ]
+        },
+        {
+          "heading": "من التواصل الأول إلى متابعة العميل",
+          "paragraphs": [
+            "تُوجّه طلبات الموقع حسب البلد. ينتقل الملف من التحليل والتأهيل إلى التواصل والموعد ثم فرصة ناجحة أو خاسرة. تتيح مساحة العملاء مواصلة المتابعة."
+          ]
+        },
+        {
+          "heading": "مؤشرات حسب الدور",
+          "paragraphs": [
+            "يرى الموظف نتائجه والمشرف نتائج فريقه والمدير العام النشاط كاملاً. تتوفر مؤشرات يومية وأسبوعية وشهرية وسنوية وتحديات يومية مشتركة.",
+            "طورت واجهة API لنقل المؤشرات إلى قسم التسيير الذي يدمجها في Power BI. تتابع المنصة أيضاً تكاليف الواجهات."
+          ]
         }
       ],
-      "result": "تطبيق منشور يجمع محافظ التصدير والسوق المحلي والتأهيل ومسار الفرص والمتابعة. تميّز لوحات القيادة الحالات الحالية عن النتائج خلال فترة محددة.",
+      "result": "تستخدم فرق المغرب والتصدير النظام يومياً لاختيار العملاء وجدولة المتابعة ومراجعة سجل التواصل. تتابع الإدارة نشاط المبيعات وخدمة العملاء من البيانات نفسها.",
       "highlights": [
         "بحث وتأهيل بمساعدة الذكاء الاصطناعي",
         "محافظ للتصدير والسوق المحلي",
