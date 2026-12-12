@@ -46,6 +46,7 @@ const CaseStudyPage = () => {
   const text = study?.text[lang];
   const rtl = lang === 'ar';
   const compact = !!text?.highlights;
+  const mobileCommerce = slug === 'prestashop-mobile-app';
 
   // Title, description, canonical and share tags of this page, in the current language.
   useEffect(() => {
@@ -120,7 +121,7 @@ const CaseStudyPage = () => {
     <div className="relative min-h-screen bg-background text-foreground" dir={rtl ? 'rtl' : 'ltr'}>
       <Header />
       <main>
-        <article key={`${slug}:${lang}`} className="mx-auto max-w-3xl px-4 pb-16 pt-28 sm:px-6 md:pb-24 md:pt-32">
+        <article key={`${slug}:${lang}`} className={`mx-auto ${mobileCommerce ? 'max-w-5xl' : 'max-w-3xl'} px-4 pb-16 pt-28 sm:px-6 md:pb-24 md:pt-32`}>
           {!text ? (
             <div className="space-y-4" aria-busy="true">
               <div className="h-4 w-48 animate-pulse rounded bg-secondary/40" />
@@ -219,7 +220,7 @@ const CaseStudyPage = () => {
               {/* Short reveals keep the reading pace independent of section length. */}
               <div className="mt-14 space-y-12">
                 {text.technical && (
-                  <details open={!compact} className="rounded-xl border border-border p-5">
+                  <details open={mobileCommerce || !compact} className="rounded-xl border border-border p-5">
                     <summary className="cursor-pointer font-semibold">{text.technical.heading}</summary>
                     <dl className="mt-6 grid gap-4 sm:grid-cols-2">
                       {text.technical.groups.map((group, index) => (
@@ -232,17 +233,31 @@ const CaseStudyPage = () => {
                   </details>
                 )}
                 {text.sections.map((section, s) => (
-                  <section key={s}>
+                  <section key={s} className={mobileCommerce ? "border-t border-border pt-8 md:pt-12" : undefined}>
+                    {mobileCommerce && <span aria-hidden className="mb-3 block font-mono text-sm text-[#483dfb] dark:text-[#9b87f5]">{String(s + 1).padStart(2, '0')}</span>}
                     <ArticleReveal as="h2" className="text-2xl font-semibold md:text-3xl">{section.heading}</ArticleReveal>
                     {section.paragraphs?.map((p, i) => (
                       <ArticleReveal as="p" key={i} className="mt-4 text-lg leading-relaxed text-foreground/85">
                         {p}
                       </ArticleReveal>
                     ))}
+                    {section.architecture && (
+                      <figure className="mt-6 rounded-2xl border border-[#483dfb]/25 bg-gradient-to-br from-[#483dfb]/10 to-background p-5 md:p-8">
+                        <ol className="grid gap-4 md:grid-cols-3">
+                          {section.architecture.nodes.map((node, index) => (
+                            <li key={node} className="rounded-xl border border-border bg-background p-5">
+                              <span aria-hidden className="mb-4 block font-mono text-sm text-[#483dfb] dark:text-[#9b87f5]">0{index + 1}</span>
+                              <p className="font-semibold leading-relaxed">{node}</p>
+                            </li>
+                          ))}
+                        </ol>
+                        <figcaption className="mt-6 rounded-xl border border-dashed border-[#483dfb]/40 p-5 text-center font-medium leading-loose">{section.architecture.bridge}</figcaption>
+                      </figure>
+                    )}
                     {section.list && (
-                      <ul className="mt-4 space-y-2">
+                      <ul className={mobileCommerce ? "mt-6 grid gap-3 sm:grid-cols-2" : "mt-4 space-y-2"}>
                         {section.list.map((item, i) => (
-                          <li key={i} className="flex gap-3 text-lg leading-relaxed text-foreground/85">
+                          <li key={i} className={`flex gap-3 text-lg leading-relaxed text-foreground/85 ${mobileCommerce ? 'rounded-xl border border-border bg-secondary/20 p-5' : ''}`}>
                             <span className="mt-3 h-1.5 w-1.5 shrink-0 rounded-full bg-[#483dfb]" aria-hidden />
                             {item}
                           </li>

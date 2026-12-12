@@ -5,6 +5,8 @@ export type CaseStudyLang = 'en' | 'fr' | 'ar';
 
 export type CaseStudySection = {
   heading: string;
+  /** Conceptual integration boundaries; no invented direct POS connection. */
+  architecture?: { nodes: string[]; bridge: string };
   paragraphs?: string[];
   list?: string[];
   /** Numbered steps, each with its own heading (used for "What I did"). */

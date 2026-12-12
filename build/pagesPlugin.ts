@@ -120,8 +120,8 @@ const PLAY = svg('relative ms-1 h-7 w-7 fill-current', '<polygon points="6 3 20 
 const CLOCK = svg('h-4 w-4 text-[#483dfb] dark:text-[#9b87f5]', '<circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline>');
 
 /** Root wrapper of the reading pages (CaseStudyPage, ServicePage). */
-const readingPage = (dir: 'ltr' | 'rtl', article: string) =>
-  `<div class="relative min-h-screen bg-background text-foreground" dir="${dir}"><main><article class="mx-auto max-w-3xl px-4 pb-16 pt-28 sm:px-6 md:pb-24 md:pt-32">${article}</article></main></div>`;
+const readingPage = (dir: 'ltr' | 'rtl', article: string, wide = false) =>
+  `<div class="relative min-h-screen bg-background text-foreground" dir="${dir}"><main><article class="mx-auto ${wide ? 'max-w-5xl' : 'max-w-3xl'} px-4 pb-16 pt-28 sm:px-6 md:pb-24 md:pt-32">${article}</article></main></div>`;
 
 const breadcrumb = (items: { label: string; href?: string }[]) =>
   `<nav aria-label="Breadcrumb" class="mb-8 text-sm text-muted-foreground"><ol class="flex flex-wrap items-center gap-1.5">${items
@@ -214,6 +214,7 @@ const articleHtml = (
   for (const s of t.sections) {
     parts.push(`<h2>${esc(s.heading)}</h2>`);
     s.paragraphs?.forEach((p) => parts.push(`<p>${esc(p)}</p>`));
+    if (s.architecture) parts.push(`<figure><ol>${s.architecture.nodes.map((node) => `<li>${esc(node)}</li>`).join('')}</ol><figcaption>${esc(s.architecture.bridge)}</figcaption></figure>`);
     if (s.list) parts.push(`<ul>${s.list.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>`);
     if (s.steps) {
       parts.push(
@@ -232,7 +233,7 @@ const articleHtml = (
     parts.push(`<nav><h2>${esc(l.caseStudyPage.related)}</h2><ul>${related.map((r) => `<li><a href="${r.href}">${esc(r.title)}</a></li>`).join('')}</ul></nav>`);
   }
   parts.push(`</div>`);
-  return readingPage(dir, parts.join(''));
+  return readingPage(dir, parts.join(''), slug === 'prestashop-mobile-app');
 };
 
 /** An expertise page as plain HTML, for crawlers that do not run JavaScript. */
