@@ -156,7 +156,7 @@ const CaseStudyPage = () => {
                 <span className="rounded-full bg-[#483dfb]/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-[#483dfb] dark:text-[#9b87f5]">
                   {text.sector}
                 </span>
-                {study?.comingSoon && (
+                {study?.comingSoon && !text.status && (
                   <span className="ms-2 rounded-full bg-[#483dfb] px-3 py-1 text-xs font-semibold uppercase tracking-wider text-white">
                     {t('projects.comingSoon')}
                   </span>
@@ -165,6 +165,7 @@ const CaseStudyPage = () => {
               </div>
 
               {compact && <p className="mt-4 text-lg leading-relaxed text-foreground/80">{text.lead}</p>}
+              {text.status && <p className="mt-4 rounded-lg border border-border bg-secondary/20 px-4 py-3 text-sm text-muted-foreground">{text.status}</p>}
               {text.delivery && <p className="mt-3 text-sm leading-relaxed text-muted-foreground"><strong className="font-semibold text-foreground">{t('caseStudyPage.role')} : </strong>{text.delivery}</p>}
               {presentationVideo}
               {presentationImage}
@@ -243,16 +244,33 @@ const CaseStudyPage = () => {
                     ))}
                     {section.architecture && (
                       <figure className="mt-6 rounded-2xl border border-[#483dfb]/25 bg-gradient-to-br from-[#483dfb]/10 to-background p-5 md:p-8">
-                        <ol className="grid gap-4 md:grid-cols-3">
-                          {section.architecture.nodes.map((node, index) => (
-                            <li key={node} className="rounded-xl border border-border bg-background p-5">
-                              <span aria-hidden className="mb-4 block font-mono text-sm text-[#483dfb] dark:text-[#9b87f5]">0{index + 1}</span>
-                              <p className="font-semibold leading-relaxed">{node}</p>
-                            </li>
+                        <div className="grid gap-4 sm:grid-cols-2">
+                          {section.architecture.nodes.map((node) => (
+                            <div key={node} className="rounded-xl border border-border bg-background p-5 text-center font-semibold">{node}</div>
                           ))}
-                        </ol>
-                        <figcaption className="mt-6 rounded-xl border border-dashed border-[#483dfb]/40 p-5 text-center font-medium leading-loose">{section.architecture.bridge}</figcaption>
+                        </div>
+                        <p className="mt-4 text-center text-sm text-muted-foreground">{section.architecture.shared}</p>
+                        {[section.architecture.module, section.architecture.central, section.architecture.pos].map((node, index) => (
+                          <div key={node}>
+                            <div aria-hidden="true" className="py-2 text-center text-2xl text-[#483dfb] dark:text-[#9b87f5]">↕</div>
+                            <div className={`mx-auto max-w-xl rounded-xl border p-5 text-center font-medium ${index === 0 ? 'border-[#483dfb]/40 bg-[#483dfb]/10' : 'border-border bg-background'}`}>{node}</div>
+                          </div>
+                        ))}
+                        <figcaption className="mt-6 border-t border-border pt-5 text-sm leading-relaxed text-muted-foreground">{section.architecture.scan}</figcaption>
                       </figure>
+                    )}
+                    {section.contributions && (
+                      <div className="mt-6 overflow-x-auto rounded-xl border border-border">
+                        <table className="w-full text-start text-sm md:text-base">
+                          <thead className="bg-secondary/30"><tr>{section.contributions.headers.map((header) => <th key={header} scope="col" className="p-4 text-start font-semibold">{header}</th>)}</tr></thead>
+                          <tbody>{section.contributions.rows.map(([domain, contribution]) => (
+                            <tr key={domain} className="border-t border-border">
+                              <th scope="row" className="p-4 text-start align-top font-semibold text-[#483dfb] dark:text-[#9b87f5]">{domain}</th>
+                              <td className="p-4 leading-relaxed text-foreground/85">{contribution}</td>
+                            </tr>
+                          ))}</tbody>
+                        </table>
+                      </div>
                     )}
                     {section.list && (
                       <ul className={mobileCommerce ? "mt-6 grid gap-3 sm:grid-cols-2" : "mt-4 space-y-2"}>

@@ -195,7 +195,8 @@ const articleHtml = (
     : study.image ? imageFigure(study.image, t.imageAlt ?? '') : '';
   const role = t.delivery ? `<p class="mt-3 text-sm leading-relaxed text-muted-foreground"><strong class="font-semibold text-foreground">${esc(l.caseStudyPage.role)} : </strong>${esc(t.delivery)}</p>` : '';
   const highlights = t.highlights ? `<ul class="mt-5 grid gap-3 sm:grid-cols-3" aria-label="${esc(l.caseStudyPage.highlights)}">${t.highlights.map((item) => `<li class="rounded-xl border border-border bg-secondary/20 p-4 text-sm leading-relaxed">${esc(item)}</li>`).join('')}</ul>` : '';
-  const media = role + video + highlights;
+  const status = t.status ? `<p class="mt-4 rounded-lg border border-border bg-secondary/20 px-4 py-3 text-sm text-muted-foreground">${esc(t.status)}</p>` : '';
+  const media = status + role + video + highlights;
   const parts = [
     breadcrumb([
       { label: l.caseStudyPage.home, href: pathFor(lng) },
@@ -214,7 +215,11 @@ const articleHtml = (
   for (const s of t.sections) {
     parts.push(`<h2>${esc(s.heading)}</h2>`);
     s.paragraphs?.forEach((p) => parts.push(`<p>${esc(p)}</p>`));
-    if (s.architecture) parts.push(`<figure><ol>${s.architecture.nodes.map((node) => `<li>${esc(node)}</li>`).join('')}</ol><figcaption>${esc(s.architecture.bridge)}</figcaption></figure>`);
+    if (s.architecture) {
+      const a = s.architecture;
+      parts.push(`<figure><ul>${a.nodes.map((node) => `<li>${esc(node)}</li>`).join('')}</ul><p>${esc(a.shared)}</p><ol>${[a.module, a.central, a.pos].map((node) => `<li>${esc(node)}</li>`).join('')}</ol><figcaption>${esc(a.scan)}</figcaption></figure>`);
+    }
+    if (s.contributions) parts.push(`<table><thead><tr>${s.contributions.headers.map((header) => `<th scope="col">${esc(header)}</th>`).join('')}</tr></thead><tbody>${s.contributions.rows.map(([domain, contribution]) => `<tr><th scope="row">${esc(domain)}</th><td>${esc(contribution)}</td></tr>`).join('')}</tbody></table>`);
     if (s.list) parts.push(`<ul>${s.list.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>`);
     if (s.steps) {
       parts.push(

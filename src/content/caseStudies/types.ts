@@ -6,7 +6,8 @@ export type CaseStudyLang = 'en' | 'fr' | 'ar';
 export type CaseStudySection = {
   heading: string;
   /** Conceptual integration boundaries; no invented direct POS connection. */
-  architecture?: { nodes: string[]; bridge: string };
+  architecture?: { nodes: string[]; shared: string; module: string; central: string; pos: string; scan: string };
+  contributions?: { headers: [string, string]; rows: [string, string][] };
   paragraphs?: string[];
   list?: string[];
   /** Numbered steps, each with its own heading (used for "What I did"). */
@@ -22,6 +23,7 @@ export type CaseStudyText = {
   metaDescription: string;
   sector: string;
   lead: string;
+  status?: string;
   /** Three short deliverables for the first reading level. */
   highlights?: string[];
   /** Confirmed end-to-end responsibility, including production deployment. */
