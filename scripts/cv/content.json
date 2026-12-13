@@ -5,12 +5,8 @@
       "text": "Mohamed Amine Gharrab"
     },
     {
-      "kind": "text",
-      "text": "Full-Stack Developer | AI Automation | E-commerce"
-    },
-    {
-      "kind": "heading",
-      "text": "Contact"
+      "kind": "job",
+      "text": "Full-Stack Developer | AI Integration, Mobile & Business Applications"
     },
     {
       "kind": "text",
@@ -42,35 +38,7 @@
     },
     {
       "kind": "text",
-      "text": "Full-Stack Developer specializing in web applications, AI-powered automation, e-commerce and digital transformation. Builds custom platforms, integrates CRM systems and optimizes business workflows. Also supports teams in adopting generative AI (Claude training and Skills)."
-    },
-    {
-      "kind": "heading",
-      "text": "Skills"
-    },
-    {
-      "kind": "text",
-      "text": "Languages: JavaScript, TypeScript, Python, Java, C#, PHP, HTML, CSS"
-    },
-    {
-      "kind": "text",
-      "text": "Frameworks and tools: React.js, React Native, Expo, Node.js, ASP.NET, Vite"
-    },
-    {
-      "kind": "text",
-      "text": "E-commerce and CMS: PrestaShop, WordPress, Shopify"
-    },
-    {
-      "kind": "text",
-      "text": "Databases: PostgreSQL, MSSQL"
-    },
-    {
-      "kind": "text",
-      "text": "AI and automation: Claude (Skills, training), Make, workflow automation, AI content generation"
-    },
-    {
-      "kind": "text",
-      "text": "Domains: CRM integration, lead intelligence, business process automation"
+      "text": "I work with business teams to define requirements and independently build web and mobile applications, from prototype to production support. I can also coordinate a team by giving each contributor a clearly defined area of responsibility."
     },
     {
       "kind": "heading",
@@ -85,28 +53,61 @@
       "text": "Casablanca | 2026 - Present"
     },
     {
-      "kind": "bullet",
-      "text": "Full-Stack Developer & Product Owner - AI-Powered Sales Intelligence & CRM | Proposed the project to the managing director and independently built the CRM with React, TypeScript and PostgreSQL. Integrated GPT-4 qualification, contact verification, role-based reporting and an API used by the reporting team for Power BI."
+      "kind": "project",
+      "text": "B2B prospecting and CRM",
+      "slug": "b2b-lead-intelligence-platform"
     },
     {
-      "kind": "bullet",
-      "text": "AI Application Developer | Independently designed and built a PrestaShop module and a React and Node.js app with OpenAI and FASHN AI. The workflow takes about two minutes from photo selection to approved image assignment. Automated PDF catalogue layouts adapt to product and variant counts."
+      "kind": "text",
+      "text": "I proposed replacing spreadsheets and independently built the CRM used daily by sales teams. I integrated GPT-4 qualification, contact verification and a reporting API used by the reporting team for Power BI."
     },
     {
-      "kind": "bullet",
-      "text": "Full-Stack Developer & Product Owner - Social Prospecting & B2B CRM | Independently built an Apify-powered CRM with weighted scoring, SQL deduplication and campaign cost tracking. Connected a trilingual WordPress site via API for country-specific enquiry review."
+      "kind": "project",
+      "text": "AI product content",
+      "slug": "ai-fashion-visuals-studio"
     },
     {
-      "kind": "bullet",
-      "text": "Full-Stack Developer - Industrial Website & CRM Integration | Independently rebuilt a trilingual WordPress site with a custom theme and PHP plugins. Developed both sides of the quote request integration with regional routing, notifications and duplicate detection. Managed international SEO and Hostinger deployment."
+      "kind": "text",
+      "text": "I developed a PrestaShop module and a React and Node.js app following a Make prototype. Selecting, generating, approving and assigning a product image takes about two minutes. PDF catalogues adapt to product variants."
+    },
+    {
+      "kind": "project",
+      "text": "International sales prospecting",
+      "slug": "export-showcase-site-b2b-crm"
+    },
+    {
+      "kind": "text",
+      "text": "I built a social prospecting CRM with Apify, weighted scoring and campaign cost tracking, then connected a trilingual WordPress site via API."
+    },
+    {
+      "kind": "project",
+      "text": "Industrial website and quote requests",
+      "slug": "industrial-multilingual-showcase"
+    },
+    {
+      "kind": "text",
+      "text": "I developed the WordPress theme, PHP plugins and both sides of the CRM integration for regional classification and duplicate detection."
+    },
+    {
+      "kind": "heading",
+      "text": "Team training"
     },
     {
       "kind": "bullet",
       "text": "Led the group-wide AI training program (Claude): shared sessions, department-specific workshops, and custom Skills created from each department's needs assessment."
     },
     {
-      "kind": "bullet",
-      "text": "Developed and maintained e-commerce websites on PrestaShop and WordPress: custom modules, new features, updates and ongoing support."
+      "kind": "page",
+      "text": "E-commerce projects"
+    },
+    {
+      "kind": "project",
+      "text": "PrestaShop redesign and automation",
+      "slug": "prestashop-redesign-multilingual-seo"
+    },
+    {
+      "kind": "text",
+      "text": "I restored checkout by fixing module conflicts and PHP errors. The store moved from Google page 10 to page 1 in one month for tracked searches across three languages."
     },
     {
       "kind": "bullet",
@@ -117,136 +118,61 @@
       "text": "Migrated a fashion store from WooCommerce to PrestaShop 9: catalogue, customers and order history, 301 redirects, a replayable import and automated browser tests."
     },
     {
-      "kind": "bullet",
-      "text": "Full-Stack E-commerce Engineer - PrestaShop | Restored checkout after diagnosing PHP errors and module conflicts. Orders resumed immediately. Redesigned the trilingual store and improved SEO from Google page 10 to page 1 in one month for tracked searches."
-    },
-    {
-      "kind": "bullet",
-      "text": "Customized themes and websites and improved user experience (UX)."
-    },
-    {
-      "kind": "bullet",
-      "text": "Built AI automation workflows for content generation."
-    },
-    {
-      "kind": "bullet",
-      "text": "Contributed to the SIMTIS promotional video (script, structure and communication content)."
+      "kind": "project",
+      "text": "Mobile commerce and omnichannel loyalty",
+      "slug": "prestashop-mobile-app"
     },
     {
       "kind": "text",
-      "text": "Technologies: PrestaShop, PHP, WordPress, React, TanStack Start, Supabase, Python, OpenAI, FASHN AI, Make, Claude"
-    },
-    {
-      "kind": "job",
-      "text": "Full-Stack & Mobile Developer - Omnichannel E-commerce Platform"
+      "text": "I built the iOS and Android app with React Native and Expo and developed PHP modules for accounts, orders and loyalty. The existing central system connects stores to online services."
     },
     {
       "kind": "text",
-      "text": "Confidential brand project | Mobile e-commerce and omnichannel loyalty"
+      "text": "Integrated CMI payments and Sendit shipping. Final testing before release."
     },
     {
-      "kind": "bullet",
-      "text": "Designed the architecture and developed an iOS and Android app with React Native, Expo and TypeScript, sharing customer accounts and orders with the PrestaShop store."
-    },
-    {
-      "kind": "bullet",
-      "text": "Developed custom PHP PrestaShop modules: business APIs and loyalty with points, history, a barcode card and points redemption."
-    },
-    {
-      "kind": "bullet",
-      "text": "Integrated omnichannel loyalty through the group’s existing central system connecting to store tills. Centralized business rules without duplicating them in the app."
-    },
-    {
-      "kind": "bullet",
-      "text": "Integrated CMI payments and Sendit shipping; testing, debugging and preparation for publication. Reusable technical foundation for other brands in the group."
+      "kind": "heading",
+      "text": "Skills"
     },
     {
       "kind": "text",
-      "text": "Status: development complete, final testing before publication. Push notifications in development."
-    },
-    {
-      "kind": "job",
-      "text": "Founder - M.A.G Store (Shopify store)"
+      "text": "Web & mobile | TypeScript, JavaScript, React, React Native, Expo, TanStack Start"
     },
     {
       "kind": "text",
-      "text": "Casablanca | Personal project"
-    },
-    {
-      "kind": "bullet",
-      "text": "Built, developed and maintain a Shopify store focused on home comfort (cocooning), with delivery across Morocco and cash on delivery."
-    },
-    {
-      "kind": "bullet",
-      "text": "Developed the brand's visual identity (logo, positioning)."
+      "text": "Backend & API | Node.js, PHP, Symfony, Python, Java, C#, ASP.NET, REST"
     },
     {
       "kind": "text",
-      "text": "Technologies: Shopify"
-    },
-    {
-      "kind": "job",
-      "text": "Creator - VR Showroom (immersive real estate platform)"
+      "text": "SQL | PostgreSQL, Supabase, MySQL, MSSQL"
     },
     {
       "kind": "text",
-      "text": "Casablanca | Personal project"
-    },
-    {
-      "kind": "bullet",
-      "text": "Designed and built a web-based immersive real estate showroom: project catalogue, interactive floor plans, 3D models, immersive walkthroughs and 360° panoramas."
-    },
-    {
-      "kind": "bullet",
-      "text": "Integrated a built-in CRM: automatic lead scoring and assignment, sales pipeline, and analytics on visits and leads."
+      "text": "E-commerce & CMS | PrestaShop, Smarty, WordPress, Shopify"
     },
     {
       "kind": "text",
-      "text": "Technologies: React, Three.js, WebGL"
+      "text": "AI and automation | OpenAI, FASHN AI, Claude, Make, Airtable, Apify"
     },
     {
-      "kind": "job",
-      "text": "Full-Stack Developer - SaaS Inventory Platform"
-    },
-    {
-      "kind": "text",
-      "text": "Casablanca | Oct - Dec 2024"
-    },
-    {
-      "kind": "bullet",
-      "text": "Developed an inventory, order and sales management platform."
-    },
-    {
-      "kind": "bullet",
-      "text": "Created dashboards and automated alerts."
-    },
-    {
-      "kind": "bullet",
-      "text": "Improved business workflows through automation."
+      "kind": "heading",
+      "text": "Other projects"
     },
     {
       "kind": "text",
-      "text": "Technologies: React.js, Node.js, Vite, PostgreSQL"
-    },
-    {
-      "kind": "job",
-      "text": "Web Developer - Responsive Business Website"
+      "text": "Founder - M.A.G Store (Shopify store) | Personal project"
     },
     {
       "kind": "text",
-      "text": "Casablanca | Aug - Sep 2024"
-    },
-    {
-      "kind": "bullet",
-      "text": "Developed a multilingual, responsive website."
-    },
-    {
-      "kind": "bullet",
-      "text": "Integrated analytics and social media tools."
+      "text": "Creator - VR Showroom (immersive real estate platform) | Personal project"
     },
     {
       "kind": "text",
-      "text": "Technologies: React.js, HTML, CSS, JavaScript"
+      "text": "Full-Stack Developer - SaaS Inventory Platform | Casablanca | Oct - Dec 2024"
+    },
+    {
+      "kind": "text",
+      "text": "Web Developer - Responsive Business Website | Casablanca | Aug - Sep 2024"
     },
     {
       "kind": "heading",
@@ -266,15 +192,7 @@
     },
     {
       "kind": "text",
-      "text": "French: fluent"
-    },
-    {
-      "kind": "text",
-      "text": "English: fluent"
-    },
-    {
-      "kind": "text",
-      "text": "Arabic: native"
+      "text": "French fluent · English fluent · Arabic native"
     }
   ],
   "FR": [
@@ -283,12 +201,8 @@
       "text": "Mohamed Amine Gharrab"
     },
     {
-      "kind": "text",
-      "text": "Développeur Full-Stack | Automatisation IA | E-commerce"
-    },
-    {
-      "kind": "heading",
-      "text": "Contact"
+      "kind": "job",
+      "text": "Développeur Full-Stack | IA, mobile et applications métier"
     },
     {
       "kind": "text",
@@ -320,35 +234,7 @@
     },
     {
       "kind": "text",
-      "text": "Développeur Full-Stack spécialisé dans les applications web, l'automatisation par l'IA, l'e-commerce et la transformation digitale. Conçoit des plateformes sur mesure, intègre des systèmes CRM et optimise les processus métier. Accompagne également les équipes dans l'adoption de l'IA générative (formation et Skills Claude)."
-    },
-    {
-      "kind": "heading",
-      "text": "Compétences"
-    },
-    {
-      "kind": "text",
-      "text": "Langages : JavaScript, TypeScript, Python, Java, C#, PHP, HTML, CSS"
-    },
-    {
-      "kind": "text",
-      "text": "Frameworks et outils : React.js, React Native, Expo, Node.js, ASP.NET, Vite"
-    },
-    {
-      "kind": "text",
-      "text": "E-commerce et CMS : PrestaShop, WordPress, Shopify"
-    },
-    {
-      "kind": "text",
-      "text": "Bases de données : PostgreSQL, MSSQL"
-    },
-    {
-      "kind": "text",
-      "text": "IA et automatisation : Claude (Skills, formation), Make, workflows d'automatisation, génération de contenu par IA"
-    },
-    {
-      "kind": "text",
-      "text": "Domaines : intégration CRM, Lead Intelligence, automatisation des processus métier"
+      "text": "Je définis les besoins avec les équipes métier et développe en autonomie des applications web et mobiles, du prototype à la maintenance. Je peux aussi coordonner une équipe en confiant à chacun un périmètre précis."
     },
     {
       "kind": "heading",
@@ -363,28 +249,61 @@
       "text": "Casablanca | 2026 - Présent"
     },
     {
-      "kind": "bullet",
-      "text": "Full-Stack Developer & Product Owner - AI-Powered Sales Intelligence & CRM | Projet proposé au DG, conçu et développé seul avec React, TypeScript et PostgreSQL. Qualification GPT-4, vérification des contacts, suivi par rôle et API de reporting exploitée par le service gestion dans Power BI."
+      "kind": "project",
+      "text": "Prospection B2B et CRM",
+      "slug": "b2b-lead-intelligence-platform"
     },
     {
-      "kind": "bullet",
-      "text": "AI Application Developer | Conçu et développé seul un module PrestaShop et une application React et Node.js avec OpenAI et FASHN AI. Environ deux minutes de la sélection à l’attribution du visuel validé. Génération automatique de catalogues PDF adaptés au nombre de produits et de variantes."
+      "kind": "text",
+      "text": "J’ai proposé au DG une alternative à Excel et développé seul le CRM utilisé au quotidien. Qualification avec GPT-4, vérification des contacts et API de reporting exploitée par le service gestion dans Power BI."
     },
     {
-      "kind": "bullet",
-      "text": "Full-Stack Developer & Product Owner - Social Prospecting & B2B CRM | Conçu et développé seul un CRM de prospection via Apify, avec scoring pondéré, dédoublonnage SQL et suivi des coûts par campagne. Relié par API le site WordPress trilingue au CRM pour la validation des demandes par pays."
+      "kind": "project",
+      "text": "Création de contenus par IA",
+      "slug": "ai-fashion-visuals-studio"
     },
     {
-      "kind": "bullet",
-      "text": "Full-Stack Developer - WordPress & CRM | Refonte trilingue en autonomie, thème et extensions PHP sur mesure, SEO et intégration des devis au CRM par API avec classement régional et détection des doublons."
+      "kind": "text",
+      "text": "J’ai remplacé le prototype Make par un module PrestaShop et une application React et Node.js. Environ deux minutes suffisent pour sélectionner, générer, valider et attribuer un visuel. Les catalogues PDF s’adaptent aux variantes."
+    },
+    {
+      "kind": "project",
+      "text": "Prospection internationale",
+      "slug": "export-showcase-site-b2b-crm"
+    },
+    {
+      "kind": "text",
+      "text": "J’ai conçu le CRM de prospection sociale avec Apify, notation pondérée et suivi des coûts par campagne, puis relié le site WordPress trilingue par API."
+    },
+    {
+      "kind": "project",
+      "text": "Site industriel et demandes de devis",
+      "slug": "industrial-multilingual-showcase"
+    },
+    {
+      "kind": "text",
+      "text": "J’ai développé le thème WordPress, les extensions PHP et les deux côtés de l’intégration au CRM pour classer les demandes par région et repérer les doublons."
+    },
+    {
+      "kind": "heading",
+      "text": "Formation des équipes"
     },
     {
       "kind": "bullet",
       "text": "Piloté la formation des collaborateurs du groupe à l'IA (Claude) : sessions communes, ateliers par service et création de Skills personnalisés à partir du recueil des besoins de chaque département."
     },
     {
-      "kind": "bullet",
-      "text": "Développement et maintenance de sites e-commerce sous PrestaShop et WordPress : modules sur mesure, nouvelles fonctionnalités, mises à jour et support continu."
+      "kind": "page",
+      "text": "Projets e-commerce"
+    },
+    {
+      "kind": "project",
+      "text": "Refonte PrestaShop et automatisation",
+      "slug": "prestashop-redesign-multilingual-seo"
+    },
+    {
+      "kind": "text",
+      "text": "J’ai rétabli les commandes en corrigeant les conflits de modules et les erreurs PHP. Sur les recherches suivies, le site est passé de la page 10 à la page 1 de Google en un mois dans trois langues."
     },
     {
       "kind": "bullet",
@@ -395,136 +314,61 @@
       "text": "Migré une boutique de mode de WooCommerce vers PrestaShop 9 : catalogue, clients et historique des commandes, redirections 301, import rejouable et tests navigateur automatisés."
     },
     {
-      "kind": "bullet",
-      "text": "Full-Stack E-commerce Engineer - PrestaShop | Rétabli le tunnel de commande après diagnostic des conflits de modules et erreurs PHP. Reprise immédiate des commandes. Refonte trilingue et SEO, de la page 10 à la page 1 de Google en un mois sur les recherches suivies."
-    },
-    {
-      "kind": "bullet",
-      "text": "Personnalisé des thèmes et des sites et amélioré l'expérience utilisateur (UX)."
-    },
-    {
-      "kind": "bullet",
-      "text": "Conçu des workflows d'automatisation IA pour la génération de contenu."
-    },
-    {
-      "kind": "bullet",
-      "text": "Participé à la création de la vidéo promotionnelle SIMTIS (script, structure, contenu de communication)."
+      "kind": "project",
+      "text": "Application mobile et fidélité omnicanale",
+      "slug": "prestashop-mobile-app"
     },
     {
       "kind": "text",
-      "text": "Technologies : PrestaShop, PHP, WordPress, React, TanStack Start, Supabase, Python, OpenAI, FASHN AI, Make, Claude"
-    },
-    {
-      "kind": "job",
-      "text": "Full-Stack & Mobile Developer - Omnichannel E-commerce Platform"
+      "text": "J’ai développé l’application iOS et Android avec React Native et Expo ainsi que les modules PHP pour les comptes, les commandes et la fidélité. Le système central existant relie les caisses aux services en ligne."
     },
     {
       "kind": "text",
-      "text": "Projet de marque confidentiel | Application mobile e-commerce et fidélité omnicanale"
+      "text": "Paiement CMI et livraison Sendit intégrés. Tests finaux avant publication."
     },
     {
-      "kind": "bullet",
-      "text": "Conception de l’architecture et développement iOS et Android avec React Native, Expo et TypeScript, en partageant les comptes clients et les commandes de la boutique PrestaShop."
-    },
-    {
-      "kind": "bullet",
-      "text": "Développement en PHP de modules PrestaShop sur mesure : API métier et fidélité avec points, historique, carte à code-barres et utilisation des points."
-    },
-    {
-      "kind": "bullet",
-      "text": "Intégration de la fidélité omnicanale via le système central préexistant du groupe, qui assure la liaison avec les caisses des magasins. Règles métier centralisées sans duplication dans l’application."
-    },
-    {
-      "kind": "bullet",
-      "text": "Intégration du paiement CMI et de la livraison Sendit, tests, débogage et préparation à la publication. Base technique réutilisable pour d’autres marques du groupe."
+      "kind": "heading",
+      "text": "Compétences"
     },
     {
       "kind": "text",
-      "text": "Statut : développement terminé, derniers tests avant publication. Notifications push en cours de développement."
-    },
-    {
-      "kind": "job",
-      "text": "Fondateur - M.A.G Store (boutique Shopify)"
+      "text": "Web & mobile | TypeScript, JavaScript, React, React Native, Expo, TanStack Start"
     },
     {
       "kind": "text",
-      "text": "Casablanca | Projet personnel"
-    },
-    {
-      "kind": "bullet",
-      "text": "Création, développement et maintenance d'une boutique Shopify dédiée à l'univers cocooning, avec livraison au Maroc et paiement à la livraison."
-    },
-    {
-      "kind": "bullet",
-      "text": "Travail sur l'identité visuelle de la marque (logo, positionnement)."
+      "text": "Backend & API | Node.js, PHP, Symfony, Python, Java, C#, ASP.NET, REST"
     },
     {
       "kind": "text",
-      "text": "Technologies : Shopify"
-    },
-    {
-      "kind": "job",
-      "text": "Créateur - VR Showroom (plateforme immobilière immersive)"
+      "text": "SQL | PostgreSQL, Supabase, MySQL, MSSQL"
     },
     {
       "kind": "text",
-      "text": "Casablanca | Projet personnel"
-    },
-    {
-      "kind": "bullet",
-      "text": "Conception et développement d'un showroom immobilier immersif sur le web : catalogue de projets, plans interactifs, maquettes 3D, visites immersives et panoramas 360°."
-    },
-    {
-      "kind": "bullet",
-      "text": "Intégration d'un CRM : scoring et attribution automatiques des leads, pipeline commercial et statistiques sur les visites et les leads."
+      "text": "E-commerce & CMS | PrestaShop, Smarty, WordPress, Shopify"
     },
     {
       "kind": "text",
-      "text": "Technologies : React, Three.js, WebGL"
+      "text": "IA et automatisation | OpenAI, FASHN AI, Claude, Make, Airtable, Apify"
     },
     {
-      "kind": "job",
-      "text": "Développeur Full-Stack - Plateforme SaaS de gestion de stock"
-    },
-    {
-      "kind": "text",
-      "text": "Casablanca | Oct. - Déc. 2024"
-    },
-    {
-      "kind": "bullet",
-      "text": "Développé une plateforme de gestion des stocks, des commandes et des ventes."
-    },
-    {
-      "kind": "bullet",
-      "text": "Créé des tableaux de bord et des alertes automatisées."
-    },
-    {
-      "kind": "bullet",
-      "text": "Amélioré les processus métier grâce à l'automatisation."
+      "kind": "heading",
+      "text": "Autres réalisations"
     },
     {
       "kind": "text",
-      "text": "Technologies : React.js, Node.js, Vite, PostgreSQL"
-    },
-    {
-      "kind": "job",
-      "text": "Développeur Web - Site vitrine multilingue responsive"
+      "text": "Fondateur - M.A.G Store (boutique Shopify) | Projet personnel"
     },
     {
       "kind": "text",
-      "text": "Casablanca | Août - Sept. 2024"
-    },
-    {
-      "kind": "bullet",
-      "text": "Développé un site web multilingue et responsive."
-    },
-    {
-      "kind": "bullet",
-      "text": "Intégré des outils d'analytique et de réseaux sociaux."
+      "text": "Créateur - VR Showroom (plateforme immobilière immersive) | Projet personnel"
     },
     {
       "kind": "text",
-      "text": "Technologies : React.js, HTML, CSS, JavaScript"
+      "text": "Développeur Full-Stack - Plateforme SaaS de gestion de stock | Casablanca | Oct. - Déc. 2024"
+    },
+    {
+      "kind": "text",
+      "text": "Développeur Web - Site vitrine multilingue responsive | Casablanca | Août - Sept. 2024"
     },
     {
       "kind": "heading",
@@ -544,15 +388,7 @@
     },
     {
       "kind": "text",
-      "text": "Français : courant"
-    },
-    {
-      "kind": "text",
-      "text": "Anglais : courant"
-    },
-    {
-      "kind": "text",
-      "text": "Arabe : langue maternelle"
+      "text": "Français courant · Anglais courant · Arabe langue maternelle"
     }
   ]
 }
