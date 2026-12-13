@@ -2,7 +2,7 @@
 import type { CaseStudy } from './types';
 
 const study: CaseStudy = {
-  professionalRole: 'Web Developer - Multilingual Industrial Catalogue',
+  "professionalRole": "Full-Stack Developer - Industrial Website & CRM Integration",
   "slug": "industrial-multilingual-showcase",
   "projectId": 14,
   "published": "2026-11-28",
@@ -20,12 +20,12 @@ const study: CaseStudy = {
   },
   "text": {
     "fr": {
-      title: "Site vitrine industriel multilingue et demandes de devis",
-      resultHeading: 'Résultats et valeur métier',
-      "metaTitle": "Site vitrine industriel multilingue · Étude de cas",
-      "metaDescription": "Refonte WordPress pour un fabricant de non-tissés : gammes, catalogue, personnalisation et demandes de devis en français, anglais et espagnol.",
+      "title": "Site vitrine industriel trilingue connecté au CRM",
+      "resultHeading": "Résultats et valeur métier",
+      "metaTitle": "Site vitrine industriel trilingue connecté au CRM",
+      "metaDescription": "J’ai reconstruit le site WordPress d’un fabricant de non-tissés et relié les demandes de devis au CRM pour que les équipes les traitent par région.",
       "sector": "Industrie textile · B2B",
-      "lead": "Un catalogue B2B en trois langues pour explorer les gammes, personnaliser un produit et préparer une demande de devis.",
+      "lead": "J’ai reconstruit le site WordPress d’un fabricant de non-tissés et relié les demandes de devis au CRM pour que les équipes les traitent par région.",
       "mediaCaption": "Nouvelle direction artistique : montage de captures du site actuel, avec identités et données de démonstration. Accueil, catalogue, produit, formulaire et mobile.",
       "brief": {
         "mission": "Refonte du site vitrine, organisation du catalogue et parcours de devis FR / EN / ES",
@@ -36,11 +36,11 @@ const study: CaseStudy = {
         "groups": [
           {
             "heading": "Stack utilisée",
-            "text": "WordPress · Catalogue B2B · Français, anglais, espagnol"
+            "text": "WordPress · PHP · API · Hostinger · Google Search Console · Bing Webmaster Tools"
           },
           {
             "heading": "Architecture et parcours",
-            "text": "Pages de gammes, fiches produit et formulaire de demande de devis ; navigation adaptée aux ordinateurs et aux mobiles."
+            "text": "Intégration par API, classement régional, limitation des envois et détection des doublons dans le CRM."
           },
           {
             "heading": "Mon rôle",
@@ -48,11 +48,17 @@ const study: CaseStudy = {
           },
           {
             "heading": "SEO et performance",
-            "text": "Prise en compte du SEO du site vitrine multilingue et de la performance des interfaces jusqu’à la mise en production."
+            "text": "SEO par marché, optimisation mobile et suivi des sauvegardes."
           }
         ]
       },
       "sections": [
+        {
+          "heading": "Pourquoi repartir de zéro",
+          "paragraphs": [
+            "L’ancien site WordPress était lent. À l’échéance de l’hébergement sous Plesk, la direction m’a confié la refonte sur Hostinger. Après des échanges avec les commerciaux et le directeur général, j’ai conçu seul les interfaces, les contenus et les visuels, puis développé le thème et les extensions PHP sur mesure."
+          ]
+        },
         {
           "heading": "Mes contributions",
           "contributions": {
@@ -63,24 +69,18 @@ const study: CaseStudy = {
             "rows": [
               [
                 "Catalogue",
-                "Organisation des sacs personnalisés et des rouleaux de non-tissé PP par gamme et par usage."
+                "Développement du thème et des extensions PHP, gestion des produits et des variantes dans WordPress."
               ],
               [
                 "Devis",
-                "Conception du parcours entre les options de personnalisation, la fiche produit et le formulaire."
+                "Intégration par API, classement régional, limitation des envois et détection des doublons dans le CRM."
               ],
               [
                 "International",
-                "Mise en production du site WordPress en français, anglais et espagnol sur mobile et ordinateur."
+                "SEO par marché, optimisation mobile et suivi des sauvegardes."
               ]
             ]
           }
-        },
-        {
-          "heading": "Le besoin",
-          "paragraphs": [
-            "Le fabricant propose des rouleaux de non-tissé et des produits finis pour plusieurs usages. Un acheteur professionnel doit pouvoir identifier la bonne gamme, comprendre les possibilités de personnalisation et contacter l’équipe avec un besoin précis."
-          ]
         },
         {
           "heading": "Rendre l’offre industrielle lisible",
@@ -97,34 +97,41 @@ const study: CaseStudy = {
           ]
         },
         {
-          "heading": "Adapter le parcours aux marchés et aux écrans",
+          "heading": "Du formulaire WordPress au suivi commercial",
           "paragraphs": [
-            "Le site est disponible en français, en anglais et en espagnol. La navigation, le catalogue et les accès aux demandes de devis sont prévus pour les ordinateurs et les mobiles."
+            "J’ai développé les deux côtés de l’intégration. Le formulaire impose les champs nécessaires au classement régional et limite la fréquence des envois. Une API transmet les données au CRM, qui signale les doublons et notifie l’équipe à chaque nouvelle demande."
           ]
         },
         {
-          "heading": "Le site et le suivi commercial",
+          "heading": "Adapter le parcours aux marchés et aux écrans",
           "paragraphs": [
-            "Le site vitrine présente l’offre et recueille les demandes. Une plateforme de prospection distincte organise les portefeuilles, la qualification et les relances ; son interface comprend une rubrique de réception des demandes du site.",
-            "L’étude de cas du CRM détaille cet autre périmètre. Je distingue ici le parcours visible du site du traitement commercial des dossiers."
+            "Le site est disponible en français, en anglais et en espagnol. La navigation, le catalogue et les accès aux demandes de devis sont prévus pour les ordinateurs et les mobiles.",
+            "L’équipe gère les produits, leurs variantes et les contenus dans WordPress. Les traductions proposées par IA sont relues et validées avant publication."
+          ]
+        },
+        {
+          "heading": "Référencement et exploitation du site",
+          "paragraphs": [
+            "J’ai étudié les mots-clés par marché et configuré les données structurées, les balises hreflang et le sitemap. J’ai optimisé les images, le cache et l’affichage mobile. Je suis la visibilité du site avec Google Search Console et Bing Webmaster Tools.",
+            "J’ai configuré le domaine et l’hébergement, assuré le déploiement et pris en charge la sécurité. Je contrôle chaque jour les sauvegardes automatiques."
           ]
         }
       ],
-      "result": "Un site en production en français, anglais et espagnol, avec un catalogue structuré, des fiches produit et un parcours de demande de devis.",
+      "result": "Le site reçoit des demandes internationales en français, anglais et espagnol. Les commerciaux retrouvent les informations du formulaire directement dans le CRM et peuvent repérer les demandes déjà reçues. Depuis la refonte, j’observe une meilleure visibilité dans les recherches et les réponses générées par IA.",
       "highlights": [
-        "Catalogue par gamme et application",
-        "Fiches produit et personnalisation",
-        "Parcours de devis en FR / EN / ES"
+        "Site en français, anglais et espagnol",
+        "Demandes de devis transmises par API",
+        "Suivi régional dans le CRM"
       ],
       "delivery": "Conception, développement et mise en production, de bout en bout."
     },
     "en": {
-      title: "Multilingual industrial catalogue and quote requests",
-      resultHeading: 'Results and business value',
-      "metaTitle": "Multilingual industrial website · Case study",
-      "metaDescription": "A WordPress redesign for a nonwoven manufacturer: product ranges, catalogue, customisation and quote requests in French, English and Spanish.",
+      "title": "Trilingual industrial website with CRM integration",
+      "resultHeading": "Results and business value",
+      "metaTitle": "Trilingual industrial website with CRM integration",
+      "metaDescription": "I rebuilt a nonwoven manufacturer’s WordPress site and connected quote requests to the CRM so sales teams can handle enquiries by region.",
       "sector": "Textile manufacturing · B2B",
-      "lead": "A B2B catalogue in three languages for exploring ranges, customising a product and preparing a quote request.",
+      "lead": "I rebuilt a nonwoven manufacturer’s WordPress site and connected quote requests to the CRM so sales teams can handle enquiries by region.",
       "mediaCaption": "Updated art direction: an animated presentation of current website captures, using fictional identities and demonstration data. Home, catalogue, product, enquiry form and mobile.",
       "brief": {
         "mission": "Website redesign, catalogue structure and quote journey in FR / EN / ES",
@@ -135,11 +142,11 @@ const study: CaseStudy = {
         "groups": [
           {
             "heading": "Technology stack",
-            "text": "WordPress · B2B catalogue · French, English, Spanish"
+            "text": "WordPress · PHP · API · Hostinger · Google Search Console · Bing Webmaster Tools"
           },
           {
             "heading": "Architecture and journeys",
-            "text": "Range pages, product sheets and a quote request form, with navigation for desktop and mobile."
+            "text": "Integrated regional classification, submission limits and CRM duplicate detection via API."
           },
           {
             "heading": "My role",
@@ -147,11 +154,17 @@ const study: CaseStudy = {
           },
           {
             "heading": "SEO and performance",
-            "text": "SEO for the multilingual website and interface performance considered through production deployment."
+            "text": "Handled market-specific SEO, mobile optimization and backup checks."
           }
         ]
       },
       "sections": [
+        {
+          "heading": "Why rebuild the site",
+          "paragraphs": [
+            "The original WordPress site was slow. When the Plesk hosting term ended, management asked me to rebuild it on Hostinger. After meeting sales staff and the managing director, I independently designed the interfaces, content and visuals and built a custom theme and PHP plugins."
+          ]
+        },
         {
           "heading": "My contributions",
           "contributions": {
@@ -162,24 +175,18 @@ const study: CaseStudy = {
             "rows": [
               [
                 "Catalogue",
-                "Organized custom bags and nonwoven PP rolls by range and use."
+                "Built a custom WordPress theme and PHP plugins for the product catalogue and variants."
               ],
               [
                 "Quotes",
-                "Connected customization options and product pages to the quote form."
+                "Integrated regional classification, submission limits and CRM duplicate detection via API."
               ],
               [
                 "Markets",
-                "Launched the responsive WordPress site in French, English and Spanish."
+                "Handled market-specific SEO, mobile optimization and backup checks."
               ]
             ]
           }
-        },
-        {
-          "heading": "The need",
-          "paragraphs": [
-            "The manufacturer offers nonwoven rolls and finished products for several applications. Trade buyers need to identify a suitable range, understand customisation options and contact the team with a specific requirement."
-          ]
         },
         {
           "heading": "Making the industrial offering understandable",
@@ -196,34 +203,41 @@ const study: CaseStudy = {
           ]
         },
         {
-          "heading": "Adapting to markets and devices",
+          "heading": "From WordPress form to sales follow-up",
           "paragraphs": [
-            "The website is available in French, English and Spanish. Navigation, catalogue browsing and quote entry points are designed for desktop and mobile."
+            "I developed both sides of the integration. Required fields support regional classification and submission limits prevent repeated requests. An API passes form data to the CRM, which flags duplicates and notifies the team of new enquiries."
           ]
         },
         {
-          "heading": "The website and sales follow-up",
+          "heading": "Adapting to markets and devices",
           "paragraphs": [
-            "The website presents the offering and collects enquiries. A separate prospecting platform organises portfolios, qualification and follow-ups; its interface includes a website enquiry inbox.",
-            "The CRM case study covers that separate scope. This study distinguishes the public website journey from the sales team’s processing of enquiries."
+            "The website is available in French, English and Spanish. Navigation, catalogue browsing and quote entry points are designed for desktop and mobile.",
+            "The team manages products, variants and content in WordPress. AI-assisted translations are reviewed and approved before publication."
+          ]
+        },
+        {
+          "heading": "Search visibility and operations",
+          "paragraphs": [
+            "I researched keywords by market, configured structured data, hreflang and the sitemap, and optimized images, caching and mobile performance. I monitor visibility with Google Search Console and Bing Webmaster Tools.",
+            "I configured the domain and hosting, deployed the site and manage security. I check automated backups daily."
           ]
         }
       ],
-      "result": "A production website in French, English and Spanish, with a structured catalogue, product sheets and a quote request journey.",
+      "result": "The site receives international enquiries through its French, English and Spanish pages. Sales teams can review submitted details and identify duplicate requests in the CRM. I have observed better visibility in search and AI-generated answers since the rebuild.",
       "highlights": [
-        "Catalogue by range and application",
-        "Product sheets and customisation",
-        "Quote journey in FR / EN / ES"
+        "French, English and Spanish",
+        "Quote requests via API",
+        "Regional CRM follow-up"
       ],
       "delivery": "End-to-end design, development and production deployment."
     },
     "ar": {
-      title: "كتالوج صناعي متعدد اللغات وطلبات عروض الأسعار",
-      resultHeading: 'النتائج والقيمة التجارية',
-      "metaTitle": "موقع صناعي متعدد اللغات · دراسة حالة",
-      "metaDescription": "إعادة تصميم موقع WordPress لمصنّع أقمشة غير منسوجة: مجموعات المنتجات والكتالوج والتخصيص وطلبات الأسعار بالفرنسية والإنجليزية والإسبانية.",
+      "title": "موقع صناعي بثلاث لغات مرتبط بنظام إدارة العملاء",
+      "resultHeading": "النتائج والقيمة التجارية",
+      "metaTitle": "موقع صناعي بثلاث لغات مرتبط بنظام إدارة العملاء",
+      "metaDescription": "أعدت بناء موقع WordPress لمصنّع أقمشة غير منسوجة وربطت طلبات عروض الأسعار بنظام إدارة العملاء لمتابعتها حسب المنطقة.",
       "sector": "صناعة النسيج · أعمال بين الشركات",
-      "lead": "كتالوج للشركات بثلاث لغات لاستكشاف المجموعات وتخصيص المنتج وإعداد طلب عرض سعر.",
+      "lead": "أعدت بناء موقع WordPress لمصنّع أقمشة غير منسوجة وربطت طلبات عروض الأسعار بنظام إدارة العملاء لمتابعتها حسب المنطقة.",
       "mediaCaption": "التوجه البصري الجديد: مونتاج لقطات من الموقع الحالي بهويات وبيانات توضيحية، يشمل الرئيسية والكتالوج والمنتج والنموذج والهاتف.",
       "brief": {
         "mission": "إعادة تصميم الموقع وتنظيم الكتالوج ومسار طلب السعر بالفرنسية والإنجليزية والإسبانية",
@@ -234,11 +248,11 @@ const study: CaseStudy = {
         "groups": [
           {
             "heading": "التقنيات المستخدمة",
-            "text": "WordPress · كتالوج للشركات · الفرنسية والإنجليزية والإسبانية"
+            "text": "WordPress · PHP · API · Hostinger · Google Search Console · Bing Webmaster Tools"
           },
           {
             "heading": "البنية ومسارات الاستخدام",
-            "text": "صفحات للمجموعات والمنتجات ونموذج طلب عرض سعر، مع تنقل ملائم للحاسوب والهاتف."
+            "text": "ربطت النموذج بالنظام عبر API مع التصنيف الجغرافي وتقييد الإرسال وكشف التكرار."
           },
           {
             "heading": "دوري",
@@ -246,11 +260,17 @@ const study: CaseStudy = {
           },
           {
             "heading": "تحسين محركات البحث والأداء",
-            "text": "مراعاة تحسين محركات البحث للموقع متعدد اللغات وأداء الواجهات حتى الإطلاق في بيئة الإنتاج."
+            "text": "حسنت البحث لكل سوق وأداء الجوال وتابعت النسخ الاحتياطية."
           }
         ]
       },
       "sections": [
+        {
+          "heading": "لماذا أعدت بناء الموقع",
+          "paragraphs": [
+            "كان موقع WordPress السابق بطيئاً. عند انتهاء الاستضافة عبر Plesk كلفتني الإدارة بإعادة بنائه على Hostinger. بعد لقاءات مع فريق المبيعات والمدير العام صممت الواجهات والمحتوى والمرئيات وطورت القالب وإضافات PHP بمفردي."
+          ]
+        },
         {
           "heading": "مساهماتي",
           "contributions": {
@@ -261,24 +281,18 @@ const study: CaseStudy = {
             "rows": [
               [
                 "الكتالوج",
-                "نظمت الأكياس المخصصة ولفائف القماش غير المنسوج حسب الفئة والاستخدام."
+                "طورت القالب وإضافات PHP وأتحت إدارة المنتجات وخياراتها في WordPress."
               ],
               [
                 "عروض الأسعار",
-                "ربطت خيارات التخصيص وصفحات المنتجات بنموذج طلب السعر."
+                "ربطت النموذج بالنظام عبر API مع التصنيف الجغرافي وتقييد الإرسال وكشف التكرار."
               ],
               [
                 "الأسواق",
-                "أطلقت موقع WordPress بالفرنسية والإنجليزية والإسبانية للجوال والحاسوب."
+                "حسنت البحث لكل سوق وأداء الجوال وتابعت النسخ الاحتياطية."
               ]
             ]
           }
-        },
-        {
-          "heading": "الحاجة",
-          "paragraphs": [
-            "يقدّم المصنّع لفائف غير منسوجة ومنتجات نهائية لعدة استخدامات. يحتاج المشتري المحترف إلى تحديد المجموعة المناسبة وفهم خيارات التخصيص والتواصل مع الفريق بطلب واضح."
-          ]
         },
         {
           "heading": "توضيح العرض الصناعي",
@@ -295,24 +309,31 @@ const study: CaseStudy = {
           ]
         },
         {
-          "heading": "لغات وأجهزة متعددة",
+          "heading": "من نموذج WordPress إلى المتابعة التجارية",
           "paragraphs": [
-            "الموقع متاح بالفرنسية والإنجليزية والإسبانية، مع تنقل وتصفح للكتالوج ومداخل لطلب السعر على الحاسوب والهاتف."
+            "طورت طرفي التكامل. يفرض النموذج حقولاً للتصنيف حسب المنطقة ويحد من تكرار الإرسال. تنقل واجهة API البيانات إلى نظام إدارة العملاء الذي يرصد التكرار وينبه الفريق عند وصول طلب جديد."
           ]
         },
         {
-          "heading": "الموقع والمتابعة التجارية",
+          "heading": "لغات وأجهزة متعددة",
           "paragraphs": [
-            "يعرض الموقع المنتجات ويستقبل الطلبات. وتنظم منصة تنقيب مستقلة المحافظ والتأهيل والمتابعة، وتتضمن واجهتها مساحة لاستقبال طلبات الموقع.",
-            "تفصّل دراسة CRM هذا النطاق الآخر. أميّز هنا بين مسار الموقع العام ومعالجة الطلبات لدى الفريق التجاري."
+            "الموقع متاح بالفرنسية والإنجليزية والإسبانية، مع تنقل وتصفح للكتالوج ومداخل لطلب السعر على الحاسوب والهاتف.",
+            "يدير الفريق المنتجات وخياراتها والمحتوى في WordPress. تخضع الترجمات المقترحة بالذكاء الاصطناعي للمراجعة والاعتماد قبل النشر."
+          ]
+        },
+        {
+          "heading": "الظهور في البحث وتشغيل الموقع",
+          "paragraphs": [
+            "بحثت الكلمات المفتاحية لكل سوق وأعددت البيانات المنظمة ووسوم hreflang وخريطة الموقع وحسنت الصور والتخزين المؤقت وأداء الجوال. أتابع الظهور عبر Google Search Console وBing Webmaster Tools.",
+            "أعددت النطاق والاستضافة ونشرت الموقع وأتولى حمايته وأراجع النسخ الاحتياطية التلقائية يومياً."
           ]
         }
       ],
-      "result": "موقع منشور بالفرنسية والإنجليزية والإسبانية، مع كتالوج منظم وبطاقات منتجات ومسار لطلب عرض السعر.",
+      "result": "يستقبل الموقع طلبات دولية عبر صفحاته الفرنسية والإنجليزية والإسبانية. يراجع الفريق بيانات الطلب ويكتشف التكرار داخل نظام إدارة العملاء. لاحظت تحسناً في الظهور ضمن نتائج البحث وإجابات الذكاء الاصطناعي بعد إعادة البناء.",
       "highlights": [
-        "كتالوج حسب المجموعة والاستخدام",
-        "بطاقات منتجات وخيارات تخصيص",
-        "طلب سعر بالفرنسية والإنجليزية والإسبانية"
+        "الفرنسية والإنجليزية والإسبانية",
+        "طلبات عروض الأسعار عبر API",
+        "متابعة حسب المنطقة"
       ],
       "delivery": "التصميم والتطوير والإطلاق في بيئة الإنتاج، من البداية إلى النهاية."
     }

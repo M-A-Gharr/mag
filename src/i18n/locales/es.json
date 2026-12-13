@@ -244,11 +244,11 @@
     },
     "featuredSummaries": {
       "6": "Integré la prospección asistida por IA, el seguimiento de clientes y los informes comerciales en un CRM de uso diario.",
-      "8": "De la página 10 a la página 1 de Google en los tres idiomas. Sigo manteniendo y protegiendo la tienda cada día.",
+      "8": "Restablecí el proceso de compra, desarrollé más de 20 módulos y automaticé las actualizaciones de inventario y entregas.",
       "11": "Imágenes con modelo, fieles a la marca, en pocos clics en lugar de una sesión de fotos, listas para la web, las redes y los catálogos de clientes.",
       "12": "Desarrollé un CRM con puntuación ajustable y costes por campaña, conectado por API a un sitio WordPress multilingüe.",
       "13": "Un cambio limpio: los totales de pedidos coinciden con el origen, todos los enlaces antiguos siguen funcionando y el equipo tiene guías de despliegue.",
-      "14": "Un catálogo industrial en tres idiomas, gamas claras y un recorrido del producto a la solicitud de presupuesto.",
+      "14": "Reconstruí el sitio en WordPress y conecté las solicitudes de presupuesto al CRM mediante una API para su gestión por región.",
       "19": "Diseño de la arquitectura móvil, desarrollo de módulos PrestaShop a medida e integración de cuentas, pedidos y reglas de fidelidad en un ecosistema que conecta web, móvil y tiendas."
     },
     "title": "Proyectos",
@@ -348,15 +348,20 @@
         ]
       },
       "8": {
-        "title": "Rediseño PrestaShop, inventario ERP y SEO multilingüe",
-        "description": "Una marca de chales y pañuelos con su propia red de tiendas tenía una tienda online que poca gente encontraba, sin conexión con el stock de sus locales. La rehíce en francés, inglés y árabe, desarrollé más de 20 módulos a medida, la conecté al stock de las tiendas y rehíce el SEO. Pasó de la página 10 a la página 1 de Google en los tres idiomas, y sigo ocupándome de ella cada día.",
+        "title": "Rediseño PrestaShop y automatización del comercio electrónico",
+        "description": "Restablecí el proceso de compra, desarrollé más de 20 módulos y automaticé las actualizaciones de inventario y entregas.",
         "technologies": [
-          "PrestaShop",
+          "PrestaShop 8.x",
           "PHP",
-          "Módulos a medida",
-          "SEO multilingüe",
-          "FASHN AI",
-          "Cron / CSV"
+          "Smarty",
+          "Symfony",
+          "JavaScript",
+          "AJAX",
+          "MySQL",
+          "Sendit",
+          "Cron / CSV",
+          "Webhooks",
+          "FASHN AI"
         ],
         "features": [
           "Rediseño en francés, inglés y árabe: tema, páginas y recorrido del cliente",
@@ -463,10 +468,15 @@
         ]
       },
       "14": {
-        "title": "Catálogo industrial multilingüe y solicitudes de presupuesto",
-        "description": "Un catálogo industrial en tres idiomas, gamas claras y un recorrido del producto a la solicitud de presupuesto.",
+        "title": "Sitio industrial trilingüe conectado al CRM",
+        "description": "Reconstruí el sitio en WordPress y conecté las solicitudes de presupuesto al CRM mediante una API para su gestión por región.",
         "technologies": [
-          "WordPress"
+          "WordPress",
+          "PHP",
+          "API",
+          "Hostinger",
+          "Google Search Console",
+          "Bing Webmaster Tools"
         ],
         "features": [
           "Gamas prioritarias y catálogo por aplicación",

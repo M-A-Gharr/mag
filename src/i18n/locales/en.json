@@ -244,11 +244,11 @@
     },
     "featuredSummaries": {
       "6": "I combined AI-assisted prospecting, customer follow-up and sales reporting in a CRM used daily.",
-      "8": "I developed over 20 modules and automated ERP stock updates. The store moved from page 10 to page 1 of Google in all three languages.",
+      "8": "I restored checkout, built over 20 custom modules and automated stock and delivery updates.",
       "11": "I integrated OpenAI and FASHN AI into a studio where stores generate images, track quotas and submit visuals for approval before publication.",
       "12": "I independently built a social prospecting CRM, then a multilingual WordPress site that sends buyer enquiries to the CRM via an API.",
       "13": "A clean switch: order totals match the source, every old link still works, and the team has deployment guides.",
-      "14": "I structured product ranges and specifications so buyers can request quotes in French, English or Spanish.",
+      "14": "I rebuilt a nonwoven manufacturer’s WordPress site and connected quote requests to the CRM so sales teams can handle enquiries by region.",
       "19": "Mobile architecture design, custom PrestaShop module development and integration of accounts, orders and loyalty rules across an ecosystem connecting web, mobile and stores."
     },
     "title": "Projects",
@@ -348,15 +348,20 @@
         ]
       },
       "8": {
-        "title": "PrestaShop redesign, ERP inventory and multilingual SEO",
-        "description": "A scarf and shawl brand with its own stores had an online shop few people found, with no link to the stock in its stores. I rebuilt it in French, English and Arabic, wrote more than 20 custom modules, connected it to the store stock and reworked the SEO. It went from page 10 to page 1 of Google in all three languages, and I still look after it every day.",
+        "title": "PrestaShop redesign, custom modules and commerce automation",
+        "description": "I restored checkout, built over 20 custom modules and automated stock and delivery updates.",
         "technologies": [
-          "PrestaShop",
+          "PrestaShop 8.x",
           "PHP",
-          "Custom modules",
-          "Multilingual SEO",
-          "FASHN AI",
-          "Cron / CSV"
+          "Smarty",
+          "Symfony",
+          "JavaScript",
+          "AJAX",
+          "MySQL",
+          "Sendit",
+          "Cron / CSV",
+          "Webhooks",
+          "FASHN AI"
         ],
         "features": [
           "Redesign in French, English and Arabic: theme, pages and customer journey",
@@ -463,10 +468,15 @@
         ]
       },
       "14": {
-        "title": "Multilingual industrial catalogue and quote requests",
-        "description": "I structured product ranges and specifications so buyers can request quotes in French, English or Spanish.",
+        "title": "Trilingual industrial website with CRM integration",
+        "description": "I rebuilt a nonwoven manufacturer’s WordPress site and connected quote requests to the CRM so sales teams can handle enquiries by region.",
         "technologies": [
-          "WordPress"
+          "WordPress",
+          "PHP",
+          "API",
+          "Hostinger",
+          "Google Search Console",
+          "Bing Webmaster Tools"
         ],
         "features": [
           "Priority ranges and catalogue navigation by application",

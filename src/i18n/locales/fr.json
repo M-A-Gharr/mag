@@ -244,11 +244,11 @@
     },
     "featuredSummaries": {
       "6": "J’ai relié la prospection assistée par IA, le suivi client et les indicateurs commerciaux dans un CRM utilisé au quotidien.",
-      "8": "J’ai développé plus de 20 modules et automatisé la mise à jour des stocks depuis l’ERP. Le site est passé de la page 10 à la page 1 de Google dans ses trois langues.",
+      "8": "J’ai rétabli le tunnel de commande, développé plus de 20 modules sur mesure et automatisé le suivi des stocks et des livraisons.",
       "11": "J’ai intégré OpenAI et FASHN AI dans un studio où chaque boutique peut produire des visuels, contrôler son quota et faire valider les images avant publication.",
       "12": "J’ai conçu et développé seul un CRM de prospection sociale, puis un site WordPress multilingue qui lui transmet les demandes des acheteurs par API.",
       "13": "Une bascule propre : les totaux des commandes correspondent à la source, chaque ancien lien fonctionne toujours, et l'équipe dispose de guides de déploiement.",
-      "14": "J’ai structuré les gammes et les fiches produit pour guider les acheteurs vers une demande de devis en français, anglais ou espagnol.",
+      "14": "J’ai reconstruit le site WordPress d’un fabricant de non-tissés et relié les demandes de devis au CRM pour que les équipes les traitent par région.",
       "19": "Conception de l’architecture mobile, développement des modules PrestaShop sur mesure et intégration des comptes, commandes et règles de fidélité dans un écosystème reliant web, mobile et magasins."
     },
     "title": "Projets",
@@ -348,15 +348,20 @@
         ]
       },
       "8": {
-        "title": "Refonte PrestaShop, stocks ERP et SEO multilingue",
-        "description": "Une marque de châles et de foulards, avec son propre réseau de magasins, avait une boutique en ligne peu visible et sans lien avec le stock en point de vente. Je l'ai refondue en français, en anglais et en arabe, j'ai développé plus de 20 modules sur mesure, relié le stock des boutiques physiques et repris le SEO. Elle est passée de la page 10 à la page 1 de Google dans les trois langues, et j'en assure toujours la maintenance au quotidien.",
+        "title": "Refonte PrestaShop, modules métier et automatisation e-commerce",
+        "description": "J’ai rétabli le tunnel de commande, développé plus de 20 modules sur mesure et automatisé le suivi des stocks et des livraisons.",
         "technologies": [
-          "PrestaShop",
+          "PrestaShop 8.x",
           "PHP",
-          "Modules sur mesure",
-          "SEO multilingue",
-          "FASHN AI",
-          "Cron / CSV"
+          "Smarty",
+          "Symfony",
+          "JavaScript",
+          "AJAX",
+          "MySQL",
+          "Sendit",
+          "Cron / CSV",
+          "Webhooks",
+          "FASHN AI"
         ],
         "features": [
           "Refonte en français, anglais et arabe : thème, pages et parcours client",
@@ -463,10 +468,15 @@
         ]
       },
       "14": {
-        "title": "Site vitrine industriel multilingue et demandes de devis",
-        "description": "J’ai structuré les gammes et les fiches produit pour guider les acheteurs vers une demande de devis en français, anglais ou espagnol.",
+        "title": "Site vitrine industriel trilingue connecté au CRM",
+        "description": "J’ai reconstruit le site WordPress d’un fabricant de non-tissés et relié les demandes de devis au CRM pour que les équipes les traitent par région.",
         "technologies": [
-          "WordPress"
+          "WordPress",
+          "PHP",
+          "API",
+          "Hostinger",
+          "Google Search Console",
+          "Bing Webmaster Tools"
         ],
         "features": [
           "Gammes prioritaires et accès au catalogue par application",

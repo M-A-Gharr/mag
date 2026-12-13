@@ -4,38 +4,36 @@
 import type { CaseStudy } from './types';
 
 const study: CaseStudy = {
-  professionalRole: 'E-commerce Developer - PrestaShop, ERP & Multilingual SEO',
-  slug: 'prestashop-redesign-multilingual-seo',
-  projectId: 8,
-  published: '2026-11-10',
-  video: {
-    src: '/videos/projects/prestashop-redesign.mp4',
-    poster: '/videos/projects/prestashop-redesign-poster.webp',
-    width: 1920,
-    height: 1080,
-    duration: 60,
-    uploadDate: '2026-11-15',
+  "professionalRole": "Full-Stack E-commerce Engineer - PrestaShop Development & Business Automation",
+  "slug": "prestashop-redesign-multilingual-seo",
+  "projectId": 8,
+  "published": "2026-11-10",
+  "video": {
+    "src": "/videos/projects/prestashop-redesign.mp4",
+    "poster": "/videos/projects/prestashop-redesign-poster.webp",
+    "width": 1920,
+    "height": 1080,
+    "duration": 60,
+    "uploadDate": "2026-11-15"
   },
-  text: {
-    fr: {
-      title: "Refonte PrestaShop, stocks ERP et SEO multilingue",
-      resultHeading: 'Résultats et valeur métier',
-      metaTitle: 'Refonte PrestaShop multilingue : de la page 10 à la page 1',
-      metaDescription:
-        'Refonte d’une boutique PrestaShop en trois langues : plus de 20 modules sur mesure, stock relié aux magasins, et de la page 10 à la page 1 de Google.',
-      sector: 'Mode · E-commerce multilingue',
-      lead:
-        "Une marque de châles et de foulards, présente dans de nombreux magasins, avait une boutique en ligne peu visible sur Google et coupée du stock réel. Je l'ai refondue en français, en anglais et en arabe, enrichie de modules sur mesure et reliée aux magasins. Elle est passée de la page 10 à la page 1 de Google dans ses trois langues.",
-      brief: {
-        mission: 'Refonte complète, SEO multilingue, modules sur mesure et maintenance au quotidien',
-        result: 'De la page 10 à la page 1 de Google dans les trois langues',
+  "text": {
+    "fr": {
+      "title": "Refonte PrestaShop, modules métier et automatisation e-commerce",
+      "resultHeading": "Résultats et valeur métier",
+      "metaTitle": "Refonte PrestaShop multilingue : de la page 10 à la page 1",
+      "metaDescription": "J’ai rétabli le tunnel de commande, développé plus de 20 modules sur mesure et automatisé le suivi des stocks et des livraisons.",
+      "sector": "Mode · E-commerce multilingue",
+      "lead": "J’ai rétabli le tunnel de commande, développé plus de 20 modules sur mesure et automatisé le suivi des stocks et des livraisons.",
+      "brief": {
+        "mission": "Refonte complète, SEO multilingue, modules sur mesure et maintenance au quotidien",
+        "result": "De la page 10 à la page 1 de Google dans les trois langues"
       },
-      technical: {
+      "technical": {
         "heading": "Fiche technique du projet",
         "groups": [
           {
             "heading": "Stack utilisée",
-            "text": "PrestaShop, PHP, Modules sur mesure, SEO multilingue, FASHN AI, Cron / CSV"
+            "text": "PrestaShop 8.x · PHP · Smarty · Symfony · JavaScript · AJAX · MySQL · Sendit · Cron / CSV · Webhooks · FASHN AI"
           },
           {
             "heading": "Architecture et fonctionnement",
@@ -51,7 +49,14 @@ const study: CaseStudy = {
           }
         ]
       },
-      sections: [
+      "sections": [
+        {
+          "heading": "Rétablir les commandes en ligne",
+          "paragraphs": [
+            "La boutique était lente et les clients ne pouvaient plus finaliser leurs achats. En déboguant le tunnel de commande, j’ai identifié des erreurs PHP et des conflits entre modules impliquant une extension personnalisée.",
+            "J’ai corrigé les erreurs et restauré le tunnel existant. Les commandes ont repris immédiatement. J’ai ensuite amélioré le parcours et contribué à l’intégration du paiement et des transporteurs."
+          ]
+        },
         {
           "heading": "Mes contributions",
           "contributions": {
@@ -76,81 +81,68 @@ const study: CaseStudy = {
           }
         },
         {
-          heading: 'Le contexte',
-          paragraphs: [
-            "La marque vend dans un réseau de magasins physiques et en ligne, sur PrestaShop. La boutique fonctionnait, mais elle était difficile à trouver sur Google, peu pensée pour le téléphone, et elle ignorait ce qui se passait en magasin : un client ne pouvait pas savoir si un article était disponible près de chez lui.",
-          ],
-        },
-        {
-          heading: 'Le défi',
-          paragraphs: ['Il ne s’agissait pas seulement de changer le design. La boutique devait :'],
-          list: [
-            'être trouvée sur Google en français, en anglais et en arabe ;',
-            'vendre davantage à chaque visite, avec des mécanismes adaptés à sa clientèle ;',
-            'refléter le stock réel, pour ne jamais vendre un article épuisé ;',
-            'rester stable et sûre au quotidien.',
-          ],
-        },
-        {
-          heading: "Ce que j'ai fait",
-          steps: [
+          "heading": "Ce que j'ai fait",
+          "steps": [
             {
-              heading: 'Une refonte pensée pour trois langues',
-              paragraphs: [
-                "J'ai refait le thème, les pages et le parcours d'achat en français, en anglais et en arabe, avec une version arabe qui se lit de droite à gauche. La page d'accueil met en avant les meilleures ventes du mois et les nouveautés, et chaque page a été conçue d'abord pour le téléphone.",
-              ],
+              "heading": "Une refonte pensée pour trois langues",
+              "paragraphs": [
+                "J'ai refait le thème, les pages et le parcours d'achat en français, en anglais et en arabe, avec une version arabe qui se lit de droite à gauche. La page d'accueil met en avant les meilleures ventes du mois et les nouveautés, et chaque page a été conçue d'abord pour le téléphone."
+              ]
             },
             {
-              heading: 'Plus de 20 modules sur mesure',
-              paragraphs: [
-                "Plutôt que d'empiler des modules du marché, j'ai développé ceux dont la boutique avait vraiment besoin : ventes additionnelles au bon moment, récompenses dans le panier, remises par paliers, suivi des affiliés, notifications de ventes en direct (« plus que quelques exemplaires disponibles »), et un tableau de bord des ventes par canal (accès direct, Instagram, Facebook, TikTok) avec les produits les plus vus et les recherches les plus fréquentes.",
-                "Un module intègre aussi la création de visuels portés par IA directement dans l'administration de la boutique.",
-              ],
+              "heading": "Des modules administrables et réutilisables",
+              "paragraphs": [
+                "J’ai développé ces modules de zéro avec des interfaces dédiées dans le back-office, des tables MySQL personnalisées et les hooks de PrestaShop. Plusieurs boutiques du groupe réutilisent certains de ces modules.",
+                "Les équipes suivent les commandes par canal et gèrent les ventes additionnelles, les remises par palier, les alertes de seuil dans le panier, les notifications de vente et l’affiliation. D’autres modules couvrent la fidélité et la création de contenus par IA."
+              ]
             },
             {
-              heading: 'Le stock des magasins sur chaque fiche produit',
-              paragraphs: [
-                "Le logiciel de gestion du groupe dépose un fichier de stock deux fois par jour. Un module le lit, ne garde que les lignes de la marque et retrouve chaque produit par son code-barres. Le stock vendable du site est mis à jour, ce qui évite de vendre un article épuisé, et chaque fiche produit indique dans quels magasins l'article est disponible, sans jamais afficher les quantités.",
-                "Les règles sont prudentes : une référence inconnue est écartée et notée dans un journal, jamais créée ; les prix du fichier sont ignorés ; si le fichier n'arrive pas, le dernier stock connu est conservé.",
-              ],
+              "heading": "Le stock des magasins sur chaque fiche produit",
+              "paragraphs": [
+                "Deux fois par jour, une tâche cron importe le CSV de l’ERP. Le module filtre les références de la marque, identifie les déclinaisons par code-barres et met à jour les stocks par coloris et par magasin. Les fiches affichent la disponibilité sans publier les quantités.",
+                "Les règles sont prudentes : une référence inconnue est écartée et notée dans un journal, jamais créée ; les prix du fichier sont ignorés ; si le fichier n'arrive pas, le dernier stock connu est conservé."
+              ]
             },
             {
-              heading: 'Un SEO repris langue par langue',
-              paragraphs: [
-                "J'ai repris la structure des pages, les contenus, les titres et descriptions, les adresses et les redirections, dans chacune des trois langues. C'est ce travail qui a fait passer la boutique de la page 10 à la page 1 de Google, en français, en anglais et en arabe.",
-              ],
+              "heading": "Automatiser le suivi des livraisons",
+              "paragraphs": [
+                "J’ai adapté le module Sendit existant pour synchroniser les statuts de livraison via son API, avec des tâches cron et des webhooks."
+              ]
             },
             {
-              heading: 'Maintenance et sécurité au quotidien',
-              paragraphs: [
-                "J'assure la maintenance de la boutique au jour le jour : mises à jour, surveillance de la sécurité, corrections et nouvelles fonctionnalités au fil des besoins de l'équipe.",
-              ],
+              "heading": "Un SEO repris langue par langue",
+              "paragraphs": [
+                "J’ai retravaillé les descriptions produit, les titres et les méta-descriptions selon les mots-clés de chaque marché. J’ai aussi simplifié les URL et repris les redirections en français, anglais et arabe."
+              ]
             },
-          ],
-        },
+            {
+              "heading": "Maintenance et sécurité au quotidien",
+              "paragraphs": [
+                "J’ai allégé les fichiers CSS et JavaScript, optimisé les images et revu les scripts chargés sur l’accueil, sans changer d’hébergement. J’ai renforcé les protections contre les injections SQL et j’assure la maintenance quotidienne."
+              ]
+            }
+          ]
+        }
       ],
-      result:
-        "La boutique est désormais visible sur Google dans ses trois langues, elle reflète le stock réel des magasins et dispose d'outils de vente conçus pour elle. L'équipe suit ses ventes par canal, et la boutique est maintenue et sécurisée au quotidien.",
+      "result": "Les commandes ont repris dès la correction du tunnel. En un mois, j’ai observé un passage de la dixième à la première page de Google sur les recherches suivies dans les trois langues. Les équipes peuvent désormais suivre les commandes par canal et consulter les statuts de livraison sans les ressaisir."
     },
-    en: {
-      title: "PrestaShop redesign, ERP inventory and multilingual SEO",
-      resultHeading: 'Results and business value',
-      metaTitle: 'Multilingual PrestaShop redesign: from page 10 to page 1',
-      metaDescription:
-        'A three-language PrestaShop redesign: 20+ custom modules, stock connected to the physical stores, and from page 10 to page 1 of Google.',
-      sector: 'Fashion · Multilingual e-commerce',
-      lead:
-        'A scarf and shawl brand with many stores had an online shop that was hard to find on Google and cut off from its real stock. I rebuilt it in French, English and Arabic, added custom modules and connected it to the stores. It went from page 10 to page 1 of Google in all three languages.',
-      brief: {
-        mission: 'Full redesign, multilingual SEO, custom modules and day-to-day maintenance',
-        result: 'From page 10 to page 1 of Google in all three languages',
+    "en": {
+      "title": "PrestaShop redesign, custom modules and commerce automation",
+      "resultHeading": "Results and business value",
+      "metaTitle": "Multilingual PrestaShop redesign: from page 10 to page 1",
+      "metaDescription": "I restored checkout, built over 20 custom modules and automated stock and delivery updates.",
+      "sector": "Fashion · Multilingual e-commerce",
+      "lead": "I restored checkout, built over 20 custom modules and automated stock and delivery updates.",
+      "brief": {
+        "mission": "Full redesign, multilingual SEO, custom modules and day-to-day maintenance",
+        "result": "From page 10 to page 1 of Google in all three languages"
       },
-      technical: {
+      "technical": {
         "heading": "Project technical overview",
         "groups": [
           {
             "heading": "Technology stack",
-            "text": "PrestaShop, PHP, Custom modules, Multilingual SEO, FASHN AI, Cron / CSV"
+            "text": "PrestaShop 8.x · PHP · Smarty · Symfony · JavaScript · AJAX · MySQL · Sendit · Cron / CSV · Webhooks · FASHN AI"
           },
           {
             "heading": "Architecture and workflows",
@@ -166,7 +158,14 @@ const study: CaseStudy = {
           }
         ]
       },
-      sections: [
+      "sections": [
+        {
+          "heading": "Restoring online orders",
+          "paragraphs": [
+            "The store was slow and customers could not complete purchases. Debugging revealed PHP errors and module conflicts involving a custom extension.",
+            "I fixed the errors and restored the existing checkout. Orders resumed immediately. I then improved the flow and contributed to payment and carrier integrations."
+          ]
+        },
         {
           "heading": "My contributions",
           "contributions": {
@@ -191,81 +190,68 @@ const study: CaseStudy = {
           }
         },
         {
-          heading: 'The context',
-          paragraphs: [
-            'The brand sells through a network of physical stores and online, on PrestaShop. The shop worked, but it was hard to find on Google, not designed for phones, and blind to what happened in the stores: a customer could not tell whether an item was available nearby.',
-          ],
-        },
-        {
-          heading: 'The challenge',
-          paragraphs: ['This was not just a new design. The shop had to:'],
-          list: [
-            'be found on Google in French, English and Arabic;',
-            'sell more on every visit, with mechanisms that suit its customers;',
-            'reflect the real stock, so it never sells an item that is out of stock;',
-            'stay stable and secure day to day.',
-          ],
-        },
-        {
-          heading: 'What I did',
-          steps: [
+          "heading": "What I did",
+          "steps": [
             {
-              heading: 'A redesign built for three languages',
-              paragraphs: [
-                'I rebuilt the theme, the pages and the checkout journey in French, English and Arabic, with an Arabic version that reads right to left. The homepage features the month’s best sellers and new arrivals, and every page was designed for phones first.',
-              ],
+              "heading": "A redesign built for three languages",
+              "paragraphs": [
+                "I rebuilt the theme, the pages and the checkout journey in French, English and Arabic, with an Arabic version that reads right to left. The homepage features the month’s best sellers and new arrivals, and every page was designed for phones first."
+              ]
             },
             {
-              heading: 'More than 20 custom modules',
-              paragraphs: [
-                'Rather than piling up marketplace modules, I built the ones the shop really needed: well-timed upsells, cart rewards, tiered discounts, affiliate tracking, live sales notifications (“only a few left”), and a sales dashboard by channel (direct, Instagram, Facebook, TikTok) with the most viewed products and the most frequent searches.',
-                'Another module brings AI model shots straight into the shop’s back office.',
-              ],
+              "heading": "Reusable modules with back-office controls",
+              "paragraphs": [
+                "I built the modules from scratch using custom back-office interfaces, MySQL tables and PrestaShop hooks. Several stores in the group reuse some of them.",
+                "Teams track orders by channel and manage upselling, tiered discounts, cart threshold alerts, sales notifications and affiliate tracking. Other modules support loyalty and AI content creation."
+              ]
             },
             {
-              heading: 'Store stock on every product page',
-              paragraphs: [
-                'The group’s management software drops a stock file twice a day. A module reads it, keeps only the brand’s lines and matches each product by its barcode. The shop’s sellable stock is updated, which avoids selling items that are out of stock, and each product page shows which stores have the item, without ever showing quantities.',
-                'The rules are careful: an unknown reference is set aside and logged, never created; prices in the file are ignored; if the file does not arrive, the last known stock is kept.',
-              ],
+              "heading": "Store stock on every product page",
+              "paragraphs": [
+                "A cron job imports ERP stock from CSV twice daily. It filters brand records, matches variants by barcode and updates inventory by colour and store. Product pages show availability without disclosing quantities.",
+                "The rules are careful: an unknown reference is set aside and logged, never created; prices in the file are ignored; if the file does not arrive, the last known stock is kept."
+              ]
             },
             {
-              heading: 'SEO rebuilt language by language',
-              paragraphs: [
-                'I reworked the page structure, the content, the titles and descriptions, the addresses and the redirects in each of the three languages. That work took the shop from page 10 to page 1 of Google in French, English and Arabic.',
-              ],
+              "heading": "Automating shipment tracking",
+              "paragraphs": [
+                "I adapted the existing Sendit module to sync delivery statuses through its API using cron jobs and webhooks."
+              ]
             },
             {
-              heading: 'Day-to-day maintenance and security',
-              paragraphs: [
-                'I maintain the shop day to day: updates, security monitoring, fixes and new features as the team needs them.',
-              ],
+              "heading": "SEO rebuilt language by language",
+              "paragraphs": [
+                "I revised product descriptions, titles and meta descriptions around local keywords, simplified URLs and updated redirects in French, English and Arabic."
+              ]
             },
-          ],
-        },
+            {
+              "heading": "Day-to-day maintenance and security",
+              "paragraphs": [
+                "I trimmed CSS and JavaScript, optimized images and reviewed homepage scripts on the existing hosting plan. I strengthened SQL injection protections and maintain the store daily."
+              ]
+            }
+          ]
+        }
       ],
-      result:
-        'The shop is now visible on Google in its three languages, reflects the stores’ real stock and has sales tools built for it. The team follows its sales by channel, and the shop is maintained and secured every day.',
+      "result": "Orders resumed as soon as checkout was restored. Over one month, I observed a move from page ten to page one of Google for tracked searches in all three languages. Teams can track orders by channel and see delivery updates without re-entering them."
     },
-    ar: {
-      title: "تجديد متجر PrestaShop وربط مخزون ERP وتحسين البحث بعدة لغات",
-      resultHeading: 'النتائج والقيمة التجارية',
-      metaTitle: 'إعادة تصميم PrestaShop متعدد اللغات: من الصفحة 10 إلى الأولى',
-      metaDescription:
-        'إعادة تصميم متجر PrestaShop بثلاث لغات: أكثر من 20 وحدة مخصصة، ومخزون مرتبط بالمتاجر، ومن الصفحة 10 إلى الصفحة 1 في Google.',
-      sector: 'الأزياء · تجارة إلكترونية متعددة اللغات',
-      lead:
-        'كان لعلامة شالات ووشاحات حاضرة في متاجر عديدة متجرٌ إلكتروني يصعب العثور عليه في Google ومنفصل عن المخزون الحقيقي. أعدت بناءه بالفرنسية والإنجليزية والعربية، وأضفت إليه وحدات مخصصة، وربطته بالمتاجر. فانتقل من الصفحة 10 إلى الصفحة 1 في Google باللغات الثلاث.',
-      brief: {
-        mission: 'إعادة تصميم كاملة، وSEO متعدد اللغات، ووحدات مخصصة، وصيانة يومية',
-        result: 'من الصفحة 10 إلى الصفحة 1 في Google باللغات الثلاث',
+    "ar": {
+      "title": "تجديد متجر PrestaShop وتطوير وحدات مخصصة وأتمتة العمليات",
+      "resultHeading": "النتائج والقيمة التجارية",
+      "metaTitle": "إعادة تصميم PrestaShop متعدد اللغات: من الصفحة 10 إلى الأولى",
+      "metaDescription": "أصلحت مسار إتمام الطلب وطورت أكثر من 20 وحدة مخصصة وأتمتّ تحديث المخزون وحالات التوصيل.",
+      "sector": "الأزياء · تجارة إلكترونية متعددة اللغات",
+      "lead": "أصلحت مسار إتمام الطلب وطورت أكثر من 20 وحدة مخصصة وأتمتّ تحديث المخزون وحالات التوصيل.",
+      "brief": {
+        "mission": "إعادة تصميم كاملة، وSEO متعدد اللغات، ووحدات مخصصة، وصيانة يومية",
+        "result": "من الصفحة 10 إلى الصفحة 1 في Google باللغات الثلاث"
       },
-      technical: {
+      "technical": {
         "heading": "الملف التقني للمشروع",
         "groups": [
           {
             "heading": "التقنيات المستخدمة",
-            "text": "PrestaShop, PHP, وحدات مخصصة, SEO متعدد اللغات, FASHN AI, Cron / CSV"
+            "text": "PrestaShop 8.x · PHP · Smarty · Symfony · JavaScript · AJAX · MySQL · Sendit · Cron / CSV · Webhooks · FASHN AI"
           },
           {
             "heading": "البنية ومسارات العمل",
@@ -281,7 +267,14 @@ const study: CaseStudy = {
           }
         ]
       },
-      sections: [
+      "sections": [
+        {
+          "heading": "استعادة الطلبات عبر الإنترنت",
+          "paragraphs": [
+            "كان المتجر بطيئاً وتعذر إتمام الشراء. كشفت أثناء التشخيص أخطاء PHP وتعارضات بين الوحدات شملت إضافة مخصصة.",
+            "أصلحت الأخطاء واستعدت مسار الطلب القائم فعادت الطلبات فوراً. حسنت المسار لاحقاً وساهمت في دمج الدفع وشركات النقل."
+          ]
+        },
         {
           "heading": "مساهماتي",
           "contributions": {
@@ -306,63 +299,56 @@ const study: CaseStudy = {
           }
         },
         {
-          heading: 'السياق',
-          paragraphs: [
-            'تبيع العلامة عبر شبكة من المتاجر الفعلية وعلى الإنترنت بمنصة PrestaShop. كان المتجر يعمل، لكن العثور عليه في Google كان صعباً، ولم يكن مصمماً للهاتف، ولا يعرف ما يجري في المتاجر: لم يكن بوسع الزبون معرفة إن كان المنتج متوفراً قربه.',
-          ],
-        },
-        {
-          heading: 'التحدي',
-          paragraphs: ['لم يكن الأمر مجرد تغيير للتصميم. كان على المتجر أن:'],
-          list: [
-            'يظهر في Google بالفرنسية والإنجليزية والعربية؛',
-            'يبيع أكثر في كل زيارة، بآليات تناسب زبائنه؛',
-            'يعكس المخزون الحقيقي، حتى لا يبيع أبداً منتجاً نفد؛',
-            'يبقى مستقراً وآمناً يوماً بعد يوم.',
-          ],
-        },
-        {
-          heading: 'ما قمت به',
-          steps: [
+          "heading": "ما قمت به",
+          "steps": [
             {
-              heading: 'إعادة تصميم مبنية لثلاث لغات',
-              paragraphs: [
-                'أعدت بناء القالب والصفحات ومسار الشراء بالفرنسية والإنجليزية والعربية، مع نسخة عربية تُقرأ من اليمين إلى اليسار. تبرز الصفحة الرئيسية الأكثر مبيعاً هذا الشهر والمنتجات الجديدة، وصُمّمت كل صفحة للهاتف أولاً.',
-              ],
+              "heading": "إعادة تصميم مبنية لثلاث لغات",
+              "paragraphs": [
+                "أعدت بناء القالب والصفحات ومسار الشراء بالفرنسية والإنجليزية والعربية، مع نسخة عربية تُقرأ من اليمين إلى اليسار. تبرز الصفحة الرئيسية الأكثر مبيعاً هذا الشهر والمنتجات الجديدة، وصُمّمت كل صفحة للهاتف أولاً."
+              ]
             },
             {
-              heading: 'أكثر من 20 وحدة مخصصة',
-              paragraphs: [
-                'بدل تكديس وحدات جاهزة من السوق، طوّرت ما يحتاجه المتجر فعلاً: بيع إضافي في الوقت المناسب، ومكافآت في السلة، وخصومات متدرجة، وتتبع الشركاء، وإشعارات مبيعات مباشرة («لم يتبقَّ سوى قطع قليلة»)، ولوحة متابعة للمبيعات حسب القناة (مباشر، Instagram، Facebook، TikTok) مع المنتجات الأكثر مشاهدة وعمليات البحث الأكثر تكراراً.',
-                'وتُدمج وحدة أخرى إنشاء الصور الملبوسة بالذكاء الاصطناعي مباشرة في لوحة إدارة المتجر.',
-              ],
+              "heading": "وحدات قابلة لإعادة الاستخدام والإدارة",
+              "paragraphs": [
+                "طورت الوحدات من الصفر بواجهات إدارة وجداول MySQL مخصصة وآليات hooks في PrestaShop. تستخدم عدة متاجر في المجموعة بعض هذه الوحدات.",
+                "تتابع الفرق الطلبات حسب القناة وتدير البيع الإضافي والخصومات المتدرجة وتنبيهات السلة وإشعارات البيع والتسويق بالعمولة. تدعم وحدات أخرى الوفاء وإنشاء المحتوى بالذكاء الاصطناعي."
+              ]
             },
             {
-              heading: 'مخزون المتاجر على كل صفحة منتج',
-              paragraphs: [
-                'يضع برنامج التسيير الخاص بالمجموعة ملف مخزون مرتين يومياً. تقرأه وحدة مخصصة، وتحتفظ بأسطر العلامة وحدها، وتتعرف على كل منتج من رمزه الشريطي. يُحدَّث المخزون القابل للبيع على الموقع، فلا يُباع منتج نفد، وتُظهر كل صفحة منتج المتاجر التي يتوفر فيها، دون عرض الكميات أبداً.',
-                'والقواعد حذرة: يُستبعد كل مرجع غير معروف ويُسجَّل في سجل، ولا يُنشأ أبداً؛ وتُتجاهل الأسعار الواردة في الملف؛ وإذا لم يصل الملف يُحتفظ بآخر مخزون معروف.',
-              ],
+              "heading": "مخزون المتاجر على كل صفحة منتج",
+              "paragraphs": [
+                "تستورد مهمة cron ملف CSV من نظام ERP مرتين يومياً وتصفّي بيانات العلامة وتطابق المتغيرات بالرمز الشريطي لتحديث المخزون حسب اللون والمتجر. تعرض الصفحات التوفر دون الكميات.",
+                "والقواعد حذرة: يُستبعد كل مرجع غير معروف ويُسجَّل في سجل، ولا يُنشأ أبداً؛ وتُتجاهل الأسعار الواردة في الملف؛ وإذا لم يصل الملف يُحتفظ بآخر مخزون معروف."
+              ]
             },
             {
-              heading: 'SEO أُعيد بناؤه لغة بلغة',
-              paragraphs: [
-                'أعدت العمل على بنية الصفحات والمحتوى والعناوين والأوصاف والروابط وإعادة التوجيه في كل لغة من اللغات الثلاث. وهذا العمل هو ما نقل المتجر من الصفحة 10 إلى الصفحة 1 في Google بالفرنسية والإنجليزية والعربية.',
-              ],
+              "heading": "أتمتة متابعة الشحن",
+              "paragraphs": [
+                "عدّلت وحدة Sendit القائمة لمزامنة حالات التوصيل عبر API باستخدام مهام cron وwebhooks."
+              ]
             },
             {
-              heading: 'صيانة وأمان يومياً',
-              paragraphs: [
-                'أتولى صيانة المتجر يوماً بيوم: التحديثات، ومراقبة الأمان، والتصحيحات، والوظائف الجديدة حسب حاجات الفريق.',
-              ],
+              "heading": "SEO أُعيد بناؤه لغة بلغة",
+              "paragraphs": [
+                "راجعت أوصاف المنتجات والعناوين والأوصاف التعريفية حسب الكلمات المفتاحية وبسطت الروابط وحدثت عمليات إعادة التوجيه بالفرنسية والإنجليزية والعربية."
+              ]
             },
-          ],
-        },
+            {
+              "heading": "صيانة وأمان يومياً",
+              "paragraphs": [
+                "خففت ملفات CSS وJavaScript وحسنت الصور وراجعت نصوص الصفحة الرئيسية دون تغيير الاستضافة. عززت الحماية من حقن SQL وأتولى الصيانة اليومية."
+              ]
+            }
+          ]
+        }
       ],
-      result:
-        'أصبح المتجر ظاهراً في Google بلغاته الثلاث، ويعكس المخزون الحقيقي للمتاجر، ويملك أدوات بيع صُمّمت له. ويتابع الفريق مبيعاته حسب القناة، ويُصان المتجر ويُؤمَّن كل يوم.',
-    },
+      "result": "عادت الطلبات فور إصلاح المسار. خلال شهر لاحظت انتقال المتجر من الصفحة العاشرة إلى الأولى في Google لعمليات البحث المتابعة باللغات الثلاث. يتابع الفريق الطلبات حسب القناة وحالات التوصيل دون إعادة إدخالها."
+    }
   },
+  "relatedSlugs": [
+    "prestashop-mobile-app",
+    "ai-fashion-visuals-studio"
+  ]
 };
 
 export default study;

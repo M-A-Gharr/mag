@@ -98,7 +98,7 @@
     },
     {
       "kind": "bullet",
-      "text": "Web Developer - Industrial Website | Designed and launched a trilingual WordPress site for custom bags and nonwoven PP rolls, guiding buyers from product specifications to quote requests."
+      "text": "Full-Stack Developer - Industrial Website & CRM Integration | Independently rebuilt a trilingual WordPress site with a custom theme and PHP plugins. Developed both sides of the quote request integration with regional routing, notifications and duplicate detection. Managed international SEO and Hostinger deployment."
     },
     {
       "kind": "bullet",
@@ -110,7 +110,7 @@
     },
     {
       "kind": "bullet",
-      "text": "Developed 20+ custom PrestaShop modules (upsell, cart rewards, tiered discounts, affiliate tracking, sales insights) and an automated stock synchronisation from the ERP."
+      "text": "Built 20+ PrestaShop 8.x modules with custom admin screens, hooks and MySQL tables. Automated ERP stock imports via CSV and adapted Sendit to sync delivery statuses via cron and webhooks."
     },
     {
       "kind": "bullet",
@@ -118,7 +118,7 @@
     },
     {
       "kind": "bullet",
-      "text": "E-commerce Developer - PrestaShop, ERP & Multilingual SEO | Led the complete redesign of a multilingual PrestaShop website (new theme and user experience, custom back-office modules, daily maintenance and security) and its SEO: from page 10 of Google to page 1 in all 3 of the site's languages, with limited resources."
+      "text": "Full-Stack E-commerce Engineer - PrestaShop | Restored checkout after diagnosing PHP errors and module conflicts. Orders resumed immediately. Redesigned the trilingual store and improved SEO from Google page 10 to page 1 in one month for tracked searches."
     },
     {
       "kind": "bullet",
@@ -376,7 +376,7 @@
     },
     {
       "kind": "bullet",
-      "text": "Web Developer - Industrial Website | Conception et mise en production d’un site WordPress en trois langues pour les sacs personnalisés et rouleaux de non-tissé PP, avec un parcours de demande de devis."
+      "text": "Full-Stack Developer - WordPress & CRM | Refonte trilingue en autonomie, thème et extensions PHP sur mesure, SEO et intégration des devis au CRM par API avec classement régional et détection des doublons."
     },
     {
       "kind": "bullet",
@@ -388,7 +388,7 @@
     },
     {
       "kind": "bullet",
-      "text": "Développé plus de 20 modules PrestaShop sur mesure (upsell, récompenses panier, remises par palier, suivi d'affiliation, statistiques de ventes) et une synchronisation automatique du stock depuis l'ERP."
+      "text": "Développé plus de 20 modules PrestaShop 8.x avec interfaces métier, hooks et tables MySQL. Automatisé les stocks ERP par CSV et adapté Sendit pour synchroniser les livraisons par cron et webhooks."
     },
     {
       "kind": "bullet",
@@ -396,7 +396,7 @@
     },
     {
       "kind": "bullet",
-      "text": "E-commerce Developer - PrestaShop, ERP & Multilingual SEO | Pilotage de la refonte complète d'un site PrestaShop multilingue (nouveau thème et nouvelle expérience utilisateur, modules back-office sur mesure, maintenance quotidienne et sécurité) et de son SEO : de la 10e page de Google à la 1re page dans les 3 langues du site, avec des moyens limités."
+      "text": "Full-Stack E-commerce Engineer - PrestaShop | Rétabli le tunnel de commande après diagnostic des conflits de modules et erreurs PHP. Reprise immédiate des commandes. Refonte trilingue et SEO, de la page 10 à la page 1 de Google en un mois sur les recherches suivies."
     },
     {
       "kind": "bullet",
